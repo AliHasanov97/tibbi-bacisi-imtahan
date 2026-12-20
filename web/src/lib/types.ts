@@ -56,3 +56,55 @@ export interface HistoryItem {
   percent: number;
   seconds: number;
 }
+
+export interface OpenQuestion {
+  id: number;
+  nomre: number;
+  sual: string;
+  cavab: string;
+  menbe: string;
+}
+
+export interface OpenQuestionsFile {
+  basliq: string;
+  qeyd: string;
+  sual_sayi: number;
+  suallar: OpenQuestion[];
+}
+
+export interface SkillStep {
+  nomre?: string;
+  metn: string;
+  elave?: string;
+}
+
+export interface SkillBlock {
+  tip: "p" | "h" | "ul" | "ol" | "steps" | "table" | string;
+  metn?: string;
+  basliq?: string;
+  maddeler?: Array<string | SkillStep>;
+  cedvel?: string[][];
+}
+
+export interface SkillFigure {
+  src: string;
+  alt: string;
+  izah?: string;
+}
+
+export interface SkillTopic {
+  slug: string;
+  nomre: string;
+  basliq: string;
+  qisa: string;
+  menbe: string;
+  sekiller?: SkillFigure[];
+  bloklar: SkillBlock[];
+}
+
+export interface SkillsFile {
+  basliq: string;
+  altbasliq: string;
+  qeyd: string;
+  movzular: SkillTopic[];
+}

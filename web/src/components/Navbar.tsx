@@ -12,6 +12,15 @@ function SearchIcon() {
   );
 }
 
+function SkillsIcon() {
+  return (
+    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="1.8" aria-hidden="true">
+      <path d="M12 3 3 7.5 12 12l9-4.5L12 3Z" strokeLinejoin="round" />
+      <path d="M3 12.5 12 17l9-4.5M3 17 12 21.5 21 17" strokeLinejoin="round" />
+    </svg>
+  );
+}
+
 function HomeIcon() {
   return (
     <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="1.8" aria-hidden="true">
@@ -44,6 +53,7 @@ const links = [
   { href: "/", label: "Ana səhifə", icon: <HomeIcon />, exact: true },
   { href: "/exam", label: "İmtahan", icon: <ExamIcon /> },
   { href: "/browse", label: "Sual bankı", icon: <BankIcon /> },
+  { href: "/skills", label: "Peşə bacarıqları", icon: <SkillsIcon /> },
 ];
 
 export default function Navbar() {

@@ -1,0 +1,92 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="840" height="440" viewBox="0 0 840 440" role="img" aria-label="Mil arteriyası üzərində nəbzin təyini sxemi">
+  <defs>
+    <style>
+      .t { font-family: Montserrat, 'Segoe UI', Arial, sans-serif; fill: #1b1b1b; }
+      .lbl { font-size: 13px; font-weight: 600; }
+      .sm { font-size: 11.5px; fill: #6d7a73; font-weight: 500; }
+      .big { font-size: 22px; font-weight: 800; fill: #ff003c; }
+      .pt { font-size: 12px; font-weight: 600; fill: #fff; }
+    </style>
+    <marker id="arr" markerWidth="8" markerHeight="8" refX="6" refY="3" orient="auto">
+      <path d="M0 0 L6 3 L0 6 Z" fill="#ff003c"/>
+    </marker>
+  </defs>
+  <rect width="840" height="440" rx="18" fill="#f7f7f8"/>
+
+  <!-- forearm -->
+  <path d="M24 356 C 120 332, 210 300, 292 268" stroke="#d9a987" stroke-width="84" stroke-linecap="round" fill="none"/>
+  <path d="M24 356 C 120 332, 210 300, 292 268" stroke="#f4d0b5" stroke-width="74" stroke-linecap="round" fill="none"/>
+
+  <!-- palm -->
+  <ellipse cx="362" cy="246" rx="86" ry="70" transform="rotate(-20 362 246)" fill="#f4d0b5" stroke="#d9a987" stroke-width="3"/>
+  <!-- thumb -->
+  <path d="M338 196 C 350 156, 378 134, 398 118" stroke="#d9a987" stroke-width="36" stroke-linecap="round" fill="none"/>
+  <path d="M338 196 C 350 156, 378 134, 398 118" stroke="#f4d0b5" stroke-width="28" stroke-linecap="round" fill="none"/>
+  <!-- fingers -->
+  <g stroke-linecap="round" fill="none">
+    <path d="M418 212 L 520 170" stroke="#d9a987" stroke-width="33"/>
+    <path d="M418 212 L 520 170" stroke="#f4d0b5" stroke-width="25"/>
+    <path d="M430 234 L 540 202" stroke="#d9a987" stroke-width="33"/>
+    <path d="M430 234 L 540 202" stroke="#f4d0b5" stroke-width="25"/>
+    <path d="M432 258 L 536 238" stroke="#d9a987" stroke-width="31"/>
+    <path d="M432 258 L 536 238" stroke="#f4d0b5" stroke-width="23"/>
+    <path d="M424 280 L 510 268" stroke="#d9a987" stroke-width="28"/>
+    <path d="M424 280 L 510 268" stroke="#f4d0b5" stroke-width="20"/>
+  </g>
+
+  <!-- radial artery -->
+  <path d="M226 300 C 262 280, 296 262, 324 240" stroke="#ff003c" stroke-width="5" stroke-linecap="round" fill="none" opacity="0.85"/>
+  <path d="M232 298 C 264 282, 292 266, 316 248" stroke="#ff8aa5" stroke-width="2" stroke-linecap="round" fill="none" stroke-dasharray="5 5"/>
+
+  <!-- examining fingers (3) -->
+  <g transform="rotate(17 310 190)">
+    <rect x="286" y="78" width="24" height="112" rx="12" fill="#f4d0b5" stroke="#d9a987" stroke-width="3"/>
+    <rect x="316" y="70" width="24" height="122" rx="12" fill="#f4d0b5" stroke="#d9a987" stroke-width="3"/>
+    <rect x="346" y="78" width="24" height="112" rx="12" fill="#f4d0b5" stroke="#d9a987" stroke-width="3"/>
+  </g>
+  <!-- pulse mark -->
+  <circle cx="316" cy="252" r="8" fill="#ff003c" opacity="0.25"/>
+  <circle cx="316" cy="252" r="3.5" fill="#ff003c"/>
+  <path d="M268 330 L 292 330 L 302 312 L 314 346 L 326 320 L 336 330 L 356 330" fill="none" stroke="#ff003c" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round"/>
+
+  <!-- callouts -->
+  <g class="t">
+    <path d="M355 100 L 402 74 L 448 74" fill="none" stroke="#9aa39d" stroke-width="1.5"/>
+    <text x="454" y="78" class="lbl">3 barmaq</text>
+    <text x="454" y="94" class="sm">şəhadət, orta, üzük</text>
+
+    <path d="M242 216 L 214 190 L 168 190" fill="none" stroke="#9aa39d" stroke-width="1.5"/>
+    <text x="32" y="186" class="lbl">Baş barmaq</text>
+    <text x="32" y="202" class="sm">biləyin arxa səthində</text>
+
+    <path d="M300 268 L 270 384 L 222 384" fill="none" stroke="#ff003c" stroke-width="1.5"/>
+    <text x="42" y="382" class="lbl" fill="#ff003c">Mil arteriyası</text>
+    <text x="42" y="398" class="sm">nəbz burada palpasiya olunur</text>
+  </g>
+
+  <!-- info panel -->
+  <rect x="572" y="44" width="240" height="352" rx="14" fill="#ffffff" stroke="#e2e4e8"/>
+  <rect x="572" y="44" width="240" height="8" rx="4" fill="#ff003c"/>
+  <g class="t">
+    <text x="592" y="84" class="lbl" font-size="14">Nəbz göstəriciləri</text>
+    <text x="592" y="120" class="big">60–90</text>
+    <text x="592" y="138" class="sm">vurğu / dəqiqə (norma)</text>
+
+    <rect x="592" y="158" width="200" height="1" fill="#e8eaed"/>
+    <circle cx="600" cy="182" r="5" fill="#ff003c"/>
+    <text x="614" y="186" class="lbl">30 saniyə say</text>
+    <text x="614" y="202" class="sm">nəticəni 2-yə vur</text>
+
+    <circle cx="600" cy="232" r="5" fill="#ff003c"/>
+    <text x="614" y="236" class="lbl">Aritmikdirsə</text>
+    <text x="614" y="252" class="sm">1 dəqiqə ərzində say</text>
+
+    <circle cx="600" cy="282" r="5" fill="#ff003c"/>
+    <text x="614" y="286" class="lbl">Hər iki əldə təyin et</text>
+    <text x="614" y="302" class="sm">fərq yoxdursa, bir tərəfdə kifayət</text>
+
+    <rect x="592" y="324" width="200" height="52" rx="9" fill="#fff0f3" stroke="#ffc4d2"/>
+    <text x="604" y="344" class="lbl" font-size="12" fill="#c2183f">Taxikardiya &gt; 90</text>
+    <text x="604" y="364" class="lbl" font-size="12" fill="#c2183f">Bradikardiya &lt; 60</text>
+  </g>
+</svg>

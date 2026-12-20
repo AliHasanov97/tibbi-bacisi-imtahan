@@ -1,0 +1,89 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="840" height="440" viewBox="0 0 840 440" role="img" aria-label="Dərialtı inyeksiya texnikası sxemi">
+  <defs>
+    <style>
+      .t { font-family: Montserrat, 'Segoe UI', Arial, sans-serif; fill: #1b1b1b; }
+      .lbl { font-size: 13px; font-weight: 600; }
+      .sm { font-size: 11.5px; fill: #6d7a73; font-weight: 500; }
+      .layer { font-size: 12px; font-weight: 700; fill: #5a4638; }
+    </style>
+    <pattern id="fat" width="22" height="22" patternUnits="userSpaceOnUse">
+      <circle cx="6" cy="6" r="5" fill="#ffe0a8"/>
+      <circle cx="17" cy="16" r="5" fill="#ffe0a8"/>
+    </pattern>
+  </defs>
+  <rect width="840" height="440" rx="18" fill="#f7f7f8"/>
+
+  <!-- skin layers -->
+  <rect x="24" y="118" width="520" height="22" rx="4" fill="#f4d0b5" stroke="#d9a987" stroke-width="1.5"/>
+  <rect x="24" y="140" width="520" height="62" fill="#efa98b" stroke="#d98f70" stroke-width="1.5"/>
+  <rect x="24" y="202" width="520" height="104" fill="#fff3df"/>
+  <rect x="24" y="202" width="520" height="104" fill="url(#fat)"/>
+  <rect x="24" y="306" width="520" height="86" fill="#d98a80" stroke="#c2746b" stroke-width="1.5"/>
+  <g stroke="#c2746b" stroke-width="1.2" opacity="0.5">
+    <line x1="60" y1="312" x2="40" y2="388"/>
+    <line x1="160" y1="312" x2="140" y2="388"/>
+    <line x1="260" y1="312" x2="240" y2="388"/>
+    <line x1="360" y1="312" x2="340" y2="388"/>
+    <line x1="460" y1="312" x2="440" y2="388"/>
+  </g>
+
+  <g class="t">
+    <text x="34" y="134" class="layer">Epidermis</text>
+    <text x="34" y="176" class="layer" fill="#6b2f1c">Derma</text>
+    <text x="34" y="258" class="layer">Dərialtı piy toxuması</text>
+    <text x="34" y="356" class="layer" fill="#fff">Əzələ</text>
+  </g>
+
+  <!-- fat layer callout -->
+  <path d="M280 232 C 330 214, 388 228, 430 238" fill="none" stroke="#ff003c" stroke-width="4" stroke-dasharray="7 6" stroke-linecap="round"/>
+  <ellipse cx="300" cy="242" rx="34" ry="15" fill="#ff003c" opacity="0.22"/>
+  <circle cx="300" cy="244" r="4" fill="#ff003c"/>
+  <line x1="300" y1="244" x2="278" y2="286" stroke="#ff003c" stroke-width="1.5"/>
+  <text x="196" y="300" class="lbl" fill="#ff003c">Dərman burada toplanır</text>
+
+  <!-- syringe + needle at 30-40 degrees -->
+  <g transform="rotate(33 440 208)">
+    <rect x="440" y="186" width="112" height="44" rx="8" fill="#ffffff" stroke="#303030" stroke-width="3"/>
+    <rect x="446" y="192" width="70" height="32" rx="4" fill="#ffe9ef"/>
+    <rect x="552" y="196" width="18" height="24" rx="3" fill="#303030"/>
+    <rect x="570" y="198" width="56" height="20" rx="6" fill="#303030"/>
+    <rect x="552" y="202" width="8" height="12" fill="#6d7a73"/>
+    <rect x="376" y="203" width="66" height="10" rx="5" fill="#6d7a73"/>
+    <path d="M376 208 L 298 208" stroke="#303030" stroke-width="4" stroke-linecap="round"/>
+    <path d="M298 208 L 272 208" stroke="#ff003c" stroke-width="2.5" stroke-linecap="round"/>
+  </g>
+  <text x="532" y="122" class="t lbl">Şpris</text>
+  <path d="M528 128 L 520 148" stroke="#9aa39d" stroke-width="1.5"/>
+
+  <!-- angle arc -->
+  <path d="M386 214 A 58 58 0 0 1 424 182" fill="none" stroke="#0b6fd8" stroke-width="2.5"/>
+  <text x="398" y="188" class="t lbl" fill="#0b6fd8">30–40°</text>
+  <text x="430" y="274" class="t sm">İynə dərialtına 2/3 dərinliyə yeridilir</text>
+
+  <!-- info panel -->
+  <rect x="572" y="38" width="240" height="364" rx="14" fill="#ffffff" stroke="#e2e4e8"/>
+  <rect x="572" y="38" width="240" height="8" rx="4" fill="#ff003c"/>
+  <g class="t">
+    <text x="592" y="76" class="lbl" font-size="14">Dərialtı vurulma yerləri</text>
+    <g font-size="12.5" font-weight="600" fill="#35463f">
+      <circle cx="600" cy="104" r="11" fill="#fff0f3"/><text x="600" y="108" text-anchor="middle" fill="#c2183f" font-size="11">1</text>
+      <text x="620" y="108">Bazunun xarici arxa 1/3-i</text>
+      <circle cx="600" cy="134" r="11" fill="#fff0f3"/><text x="600" y="138" text-anchor="middle" fill="#c2183f" font-size="11">2</text>
+      <text x="620" y="138">Kürəkaltı sahə</text>
+      <circle cx="600" cy="164" r="11" fill="#fff0f3"/><text x="600" y="168" text-anchor="middle" fill="#c2183f" font-size="11">3</text>
+      <text x="620" y="168">Budun ön-yan 1/3 səthi</text>
+      <circle cx="600" cy="194" r="11" fill="#fff0f3"/><text x="600" y="198" text-anchor="middle" fill="#c2183f" font-size="11">4</text>
+      <text x="620" y="198">Qarnın ön-yan səthi</text>
+    </g>
+    <rect x="592" y="218" width="200" height="1" fill="#e8eaed"/>
+    <text x="592" y="242" class="lbl" font-size="12" fill="#c2183f">Qaydalar</text>
+    <text x="592" y="262" class="sm">• Bir-birindən ən azı 4 sm məsafə</text>
+    <text x="592" y="280" class="sm">• Dərinlik: 15 mm-ə qədər</text>
+    <text x="592" y="298" class="sm">• Təsir: 30 dəqiqədən sonra</text>
+    <text x="592" y="316" class="sm">• Yağlı məhlullar: 38°C-dək qızdırılır</text>
+
+    <rect x="592" y="334" width="200" height="50" rx="9" fill="#fff0f3" stroke="#ffc4d2"/>
+    <text x="604" y="354" class="lbl" font-size="12" fill="#c2183f">Yağlı məhlulu venaya</text>
+    <text x="604" y="372" class="lbl" font-size="12" fill="#c2183f">yeritmək qadağandır!</text>
+  </g>
+</svg>

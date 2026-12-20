@@ -1,7 +1,35 @@
 import raw from "@/data/questions.json";
-import type { Question, QuestionsFile, SectionInfo } from "./types";
+import rawOpen from "@/data/acik-suallar.json";
+import rawSkills from "@/data/pese-bacariqlari.json";
+import type {
+  OpenQuestion,
+  OpenQuestionsFile,
+  Question,
+  QuestionsFile,
+  SectionInfo,
+  SkillTopic,
+  SkillsFile,
+} from "./types";
 
 const file = raw as unknown as QuestionsFile;
+const openFile = rawOpen as unknown as OpenQuestionsFile;
+const skillsFile = rawSkills as unknown as SkillsFile;
+
+export const openQuestions: OpenQuestion[] = [...openFile.suallar].sort(
+  (a, b) => a.nomre - b.nomre,
+);
+export const totalOpenQuestions = openQuestions.length;
+
+export const skillsMeta = {
+  basliq: skillsFile.basliq,
+  altbasliq: skillsFile.altbasliq,
+  qeyd: skillsFile.qeyd,
+};
+export const skillTopics: SkillTopic[] = skillsFile.movzular;
+export const totalSkillTopics = skillTopics.length;
+export function getSkillTopic(slug: string): SkillTopic | undefined {
+  return skillTopics.find((t) => t.slug === slug);
+}
 
 export const questions: Question[] = [...file.suallar].sort((a, b) => a.id - b.id);
 

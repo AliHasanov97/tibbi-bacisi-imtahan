@@ -54,16 +54,33 @@ Layihə **SQL verilənlər bazası olmadan** işləyir — bütün məlumat stat
 
 ### Sual bankı (`/browse`)
 
-- 1001 sual içində tam mətn axtarışı (sual, variantlar, izah, nömrə).
-- Bölməyə görə filtr, səhifələmə (15 sual/səhifə).
-- Cavabın və izahın açılıb-yığılması; səhifədəki bütün cavabları bir kliklə göstərmək.
-- **PDF yükləmə** — cari filtrə uyğun sualları düzgün cavablar işarələnməklə PDF kimi yükləmək.
+İki sekme var:
+
+- **Test sualları (1001)** — tam mətn axtarışı (sual, variantlar, izah, nömrə), bölməyə görə filtr, səhifələmə (15 sual/səhifə), cavabın və izahın açılıb-yığılması, səhifədəki bütün cavabları bir kliklə göstərmək, **PDF yükləmə** (cari filtr üzrə, düzgün cavablar işarələnməklə).
+- **Açıq suallar (151)** — kitabın 127–140-cı səhifələrindəki açıq suallar (1–152 nömrələri, kitabda 12 nömrə buraxılıb). Hər sualın altında **nümunəvi cavab** var; axtarış sual, cavab və nömrə üzrə işləyir; səhifədəki cavabları toplu göstərmək və **açıq sualları PDF kimi yükləmək** mümkündür. Açıq suallar hələlik **imtahan rejimlərinə daxil edilməyib** — yalnız sual bankında göstərilir.
+
+### Peşə bacarıqları (`/skills`)
+
+Kitabın 141–156-cı səhifələrindəki “Tibb bacıları və feldşerlər üçün müsahibə mərhələsində soruşulacaq peşə bacarıqları” bölməsi əsasında **6 ayrı mövzu**:
+
+| № | Mövzu | Səhifələr |
+|---|---|---|
+| 1 | Mil arteriyası üzərində nəbzi təyin etmə bacarığı | 141–142 |
+| 2 | Arterial təzyiqi ölçmə bacarığı (Korotkov üsulu, ambulator və ev ölçmələri) | 142–144 |
+| 3 | Dərialtı inyeksiyaların icra edilmə texnikası | 144–145 |
+| 4 | Əzələ-daxili inyeksiyanın icra edilmə texnikası | 145–149 |
+| 5 | Vena daxili inyeksiyanın icra edilmə texnikası | 149–153 |
+| 6 | Dəriniçi inyeksiyanın icra edilmə texnikası (18.11.2014 əlavəsi) | 153–156 |
+
+- `/skills` — bütün mövzuların kart şəklində siyahısı.
+- `/skills/[slug]` — hər mövzu üçün ayrıca səhifə: **mövzuya uyğun metodiki SVG illüstrasiya**, nəzəri izah, təchizat cədvəlləri, addım-addım icra ardıcıllığı, əlavələr və qeydlər, əvvəlki/növbəti mövzu keçidləri.
+- Hər mövzu üçün ayrıca çəkilmiş 6 metodiki sxem `web/public/skills/` qovluğundadır: nəbz palpasiyası, Korotkov üsulu ilə təzyiq ölçmə, dərialtı, əzələdaxili, venadaxili və dəriniçi inyeksiya texnikaları.
 
 ### Ümumi
 
 - **1001 sualın hamısı** kitabın arxasındakı rəsmi cavab açarına uyğundur.
 - **Dizayn** — `kontakt-ui` layihəsinin vizual dili əsasında: Montserrat şrifti, tünd header (#303030 / #1b1b1b), brend qırmızısı (#ff003c), açıq boz fon, ağ kartlar.
-- **Mobil responsivlik** — 320–768 px ölçülər üçün uyğunlaşdırılmış kompakt header, hero, imtahan və nəticə ekranları.
+- **Mobil və tablet responsivliyi** — 320–1180 px ölçülər üçün uyğunlaşdırılmış kompakt header, hero, kartlar, imtahan, nəticə, sual bankı və peşə bacarıqları səhifələri (planşetlərdə 32 px kənar boşluq, telefonlarda 16 px).
 - **Xarici asılılıq yoxdur** — şriftlərdən və `jsPDF` kitabxanasından başqa heç bir UI kitabxanası, ikon paketi və ya CDN istifadə olunmur.
 
 ## Ekran görüntüləri
@@ -83,6 +100,14 @@ Layihə **SQL verilənlər bazası olmadan** işləyir — bütün məlumat stat
 | Real imtahan (60 sual alt-alta) | Real imtahan — mobil |
 |---|---|
 | ![Real imtahan](docs/screenshots/real-exam.png) | ![Real imtahan mobil](docs/screenshots/mobile-real-exam.png) |
+
+| Açıq suallar (sual bankı) | Peşə bacarıqları |
+|---|---|
+| ![Açıq suallar](docs/screenshots/open-questions.png) | ![Peşə bacarıqları](docs/screenshots/skills.png) |
+
+| Peşə bacarığı — mövzu səhifəsi | Peşə bacarıqları — mobil |
+|---|---|
+| ![Mövzu səhifəsi](docs/screenshots/skill-detail.png) | ![Peşə bacarıqları mobil](docs/screenshots/mobile-skills.png) |
 
 ## Texnologiyalar
 
@@ -104,36 +129,43 @@ Imtahan/
 ├── Dockerfile                 # Çoxmərhələli production Docker image (repo kökü)
 ├── .dockerignore
 ├── docker-compose.yml         # Docker Compose konfiqurasiyası
-├── questions.json             # Birləşdirilmiş 1001 sual (əsas məlumat faylı)
+├── questions.json             # Birləşdirilmiş 1001 test sualı (əsas məlumat faylı)
+├── acik-suallar.json          # 151 açıq sual + nümunəvi cavablar (səh. 127–140)
 ├── netice.md                  # Transkripsiya hesabatı, qeydlər və açarla tutuşdurma
 ├── data/
 │   ├── cavab_acari.json       # Rəsmi cavab açarı (1–1001)
-│   └── sehide-001.json …      # Səhifə üzrə strukturlaşdırılmış suallar (123 fayl)
+│   ├── sehide-001.json …      # Səhifə üzrə strukturlaşdırılmış test sualları (123 fayl)
+│   ├── acik-suallar-127.json …# Açıq sualların səhifə üzrə faylları (127–140)
+│   └── pese-bacariqlari.json  # 6 peşə bacarığı mövzusu (bloklar şəklində)
 ├── xam/
-│   └── sehide-001.md …        # Səhifə üzrə xam mətn (123 fayl)
+│   ├── sehide-001.md …        # Səhifə üzrə xam mətn (123 fayl)
+│   └── acik-suallar-127.md …  # Açıq sualların xam mətnləri
 ├── docs/screenshots/          # README üçün ekran görüntüləri
 └── web/                       # Next.js tətbiqi
     ├── package.json
     ├── next.config.ts         # output: "standalone"
     ├── scripts/sync-data.mjs  # ../questions.json → src/data/questions.json
+    ├── public/skills/*.svg    # 6 peşə bacarığı üçün metodiki illüstrasiyalar
     └── src/
         ├── app/
         │   ├── layout.tsx     # Kök layout, Montserrat, metadata, Navbar, Footer
         │   ├── page.tsx       # Ana səhifə
         │   ├── globals.css    # Bütün dizayn sistemi (Kontakt üslubu + mobil)
         │   ├── exam/page.tsx  # /exam marşrutu
-        │   └── browse/page.tsx# /browse marşrutu
+        │   ├── browse/page.tsx# /browse marşrutu (test + açıq suallar)
+        │   ├── skills/page.tsx# /skills — peşə bacarıqları siyahısı
+        │   └── skills/[slug]/page.tsx # hər mövzu üçün ayrıca səhifə
         ├── components/
         │   ├── Navbar.tsx     # Topbar + tünd header + axtarış + naviqasiya
         │   ├── Footer.tsx     # Xidmət kartları + tünd footer
-        │   ├── ExamClient.tsx # İmtahan məntiqi (setup / quiz / nəticə)
-        │   └── BrowseClient.tsx # Sual bankı, axtarış, PDF
+        │   ├── ExamClient.tsx # İmtahan məntiqi (öyrənmə / imtahan / real imtahan)
+        │   └── BrowseClient.tsx # Sual bankı: test sualları, açıq suallar, PDF
         ├── lib/
         │   ├── types.ts       # TypeScript tipləri
-        │   ├── data.ts        # Məlumat oxuma, bölmələr, köməkçilər
-        │   ├── pdf-export.ts  # Nəticə və sual bankı PDF generatorları
+        │   ├── data.ts        # Məlumat oxuma: test, açıq suallar, peşə bacarıqları
+        │   ├── pdf-export.ts  # Nəticə, sual bankı və açıq suallar PDF generatorları
         │   └── pdf-fonts.ts   # PDF üçün Montserrat (base64 TTF)
-        └── data/questions.json# Sinxronlaşdırılmış məlumat nüsxəsi
+        └── data/              # questions.json, acik-suallar.json, pese-bacariqlari.json
 ```
 
 ## Sürətli başlanğıc (lokal)

@@ -1,0 +1,94 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="840" height="440" viewBox="0 0 840 440" role="img" aria-label="Arterial təzyiqin Korotkov üsulu ilə ölçülməsi sxemi">
+  <defs>
+    <style>
+      .t { font-family: Montserrat, 'Segoe UI', Arial, sans-serif; fill: #1b1b1b; }
+      .lbl { font-size: 13px; font-weight: 600; }
+      .sm { font-size: 11.5px; fill: #6d7a73; font-weight: 500; }
+      .num { font-size: 20px; font-weight: 800; }
+    </style>
+  </defs>
+  <rect width="840" height="440" rx="18" fill="#f7f7f8"/>
+
+  <!-- arm -->
+  <path d="M24 232 L 520 232" stroke="#d9a987" stroke-width="86" stroke-linecap="round" fill="none"/>
+  <path d="M24 232 L 520 232" stroke="#f4d0b5" stroke-width="76" stroke-linecap="round" fill="none"/>
+  <!-- sleeve -->
+  <path d="M18 186 L 98 186 L 98 278 L 18 278 Z" fill="#303030"/>
+  <path d="M98 186 L 114 186 L 114 278 L 98 278 Z" fill="#1b1b1b"/>
+  <!-- hand hint -->
+  <ellipse cx="546" cy="232" rx="34" ry="44" fill="#f4d0b5" stroke="#d9a987" stroke-width="3"/>
+
+  <!-- cuff -->
+  <rect x="142" y="178" width="128" height="108" rx="10" fill="#1f3a5f"/>
+  <rect x="154" y="190" width="104" height="84" rx="6" fill="none" stroke="#5b83b3" stroke-width="2" stroke-dasharray="6 5"/>
+  <rect x="142" y="222" width="128" height="18" fill="#0b6fd8" opacity="0.45"/>
+  <!-- cuff tube to gauge -->
+  <path d="M190 178 C 190 130, 250 108, 330 108" fill="none" stroke="#303030" stroke-width="5" stroke-linecap="round"/>
+  <!-- manometer -->
+  <circle cx="366" cy="108" r="46" fill="#fff" stroke="#303030" stroke-width="6"/>
+  <circle cx="366" cy="108" r="35" fill="none" stroke="#e2e4e8" stroke-width="2"/>
+  <g stroke="#6d7a73" stroke-width="1.5">
+    <line x1="366" y1="73" x2="366" y2="80"/>
+    <line x1="331" y1="108" x2="338" y2="108"/>
+    <line x1="401" y1="108" x2="394" y2="108"/>
+    <line x1="343" y1="85" x2="348" y2="90"/>
+    <line x1="389" y1="85" x2="384" y2="90"/>
+  </g>
+  <line x1="366" y1="108" x2="389" y2="86" stroke="#ff003c" stroke-width="4" stroke-linecap="round"/>
+  <circle cx="366" cy="108" r="6" fill="#303030"/>
+  <text x="366" y="176" text-anchor="middle" class="t lbl">Manometr</text>
+
+  <!-- bulb -->
+  <path d="M252 286 C 300 330, 360 350, 420 342" fill="none" stroke="#303030" stroke-width="5" stroke-linecap="round"/>
+  <rect x="420" y="318" width="54" height="44" rx="16" fill="#303030" transform="rotate(10 447 340)"/>
+  <rect x="446" y="298" width="10" height="26" rx="4" fill="#6d7a73"/>
+  <text x="424" y="392" class="t lbl">Hava balonu</text>
+
+  <!-- brachial artery -->
+  <path d="M240 232 C 270 232, 300 226, 330 224" stroke="#ff003c" stroke-width="4.5" fill="none" stroke-linecap="round" stroke-dasharray="2 0"/>
+  <circle cx="332" cy="224" r="4" fill="#ff003c"/>
+
+  <!-- stethoscope chest piece -->
+  <circle cx="332" cy="278" r="19" fill="#303030"/>
+  <circle cx="332" cy="278" r="12" fill="#6d7a73"/>
+  <path d="M349 278 C 400 278, 420 262, 450 252" fill="none" stroke="#303030" stroke-width="5" stroke-linecap="round"/>
+  <text x="458" y="256" class="t lbl">Fonendoskop</text>
+
+  <!-- callouts -->
+  <g class="t">
+    <line x1="206" y1="178" x2="206" y2="134" stroke="#9aa39d" stroke-width="1.5"/>
+    <line x1="206" y1="134" x2="130" y2="134" stroke="#9aa39d" stroke-width="1.5"/>
+    <text x="36" y="128" class="lbl">Manjet</text>
+    <text x="36" y="144" class="sm">dirsək çuxurundan 2,5–3 sm yuxarı</text>
+
+    <line x1="332" y1="224" x2="300" y2="150" stroke="#ff003c" stroke-width="1.5"/>
+    <line x1="300" y1="150" x2="252" y2="150" stroke="#ff003c" stroke-width="1.5"/>
+    <text x="132" y="330" class="lbl" fill="#ff003c">Bazu arteriyası</text>
+    <text x="132" y="346" class="sm">fonendoskop burada qoyulur</text>
+    <path d="M240 314 C 250 316, 262 318, 274 302" fill="none" stroke="#ff003c" stroke-width="1.5"/>
+
+    <text x="610" y="66" class="sm">Manometr göstəricisi</text>
+    <text x="610" y="82" class="sm">0 (sıfır) nöqtəsində olmalı</text>
+  </g>
+
+  <!-- info panel -->
+  <rect x="572" y="104" width="240" height="292" rx="14" fill="#ffffff" stroke="#e2e4e8"/>
+  <rect x="572" y="104" width="240" height="8" rx="4" fill="#ff003c"/>
+  <g class="t">
+    <text x="592" y="142" class="lbl" font-size="14">Korotkov üsulu</text>
+
+    <text x="592" y="172" class="num" fill="#ff003c">I ton</text>
+    <text x="592" y="190" class="lbl">Sistolik təzyiq (SAT)</text>
+    <text x="592" y="206" class="sm">ilk vurğu zərbəsi</text>
+
+    <rect x="592" y="220" width="200" height="1" fill="#e8eaed"/>
+    <text x="592" y="248" class="num" fill="#1b1b1b">Son ton</text>
+    <text x="592" y="266" class="lbl">Diastolik təzyiq (DAT)</text>
+    <text x="592" y="282" class="sm">səslərin itdiyi an</text>
+
+    <rect x="592" y="304" width="200" height="72" rx="9" fill="#fff0f3" stroke="#ffc4d2"/>
+    <text x="604" y="326" class="lbl" font-size="12" fill="#c2183f">Normal: 120/80 mm c.süt.</text>
+    <text x="604" y="344" class="sm">Nəbz təzyiqi: 30–40 mm c.süt.</text>
+    <text x="604" y="362" class="sm">Şişirmə: +30 mm c.süt.</text>
+  </g>
+</svg>

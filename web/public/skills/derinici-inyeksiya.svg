@@ -1,0 +1,86 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="840" height="440" viewBox="0 0 840 440" role="img" aria-label="Dəriniçi inyeksiya texnikası sxemi">
+  <defs>
+    <style>
+      .t { font-family: Montserrat, 'Segoe UI', Arial, sans-serif; fill: #1b1b1b; }
+      .lbl { font-size: 13px; font-weight: 600; }
+      .sm { font-size: 11.5px; fill: #6d7a73; font-weight: 500; }
+      .layer { font-size: 12px; font-weight: 700; fill: #5a4638; }
+    </style>
+    <pattern id="fat2" width="22" height="22" patternUnits="userSpaceOnUse">
+      <circle cx="6" cy="6" r="5" fill="#ffe0a8"/>
+      <circle cx="17" cy="16" r="5" fill="#ffe0a8"/>
+    </pattern>
+  </defs>
+  <rect width="840" height="440" rx="18" fill="#f7f7f8"/>
+
+  <!-- skin layers -->
+  <rect x="24" y="126" width="520" height="22" rx="4" fill="#f4d0b5" stroke="#d9a987" stroke-width="1.5"/>
+  <rect x="24" y="148" width="520" height="88" fill="#efa98b" stroke="#d98f70" stroke-width="1.5"/>
+  <rect x="24" y="236" width="520" height="90" fill="#fff3df"/>
+  <rect x="24" y="236" width="520" height="90" fill="url(#fat2)"/>
+  <rect x="24" y="326" width="520" height="70" fill="#d98a80" stroke="#c2746b" stroke-width="1.5"/>
+
+  <g class="t">
+    <text x="34" y="142" class="layer">Epidermis</text>
+    <text x="34" y="176" class="layer" fill="#6b2f1c">Derma</text>
+    <text x="34" y="286" class="layer">Dərialtı piy toxuması</text>
+    <text x="34" y="366" class="layer" fill="#fff">Əzələ</text>
+  </g>
+
+  <!-- wheal in dermis -->
+  <path d="M240 150 C 266 122, 330 120, 358 148 C 368 158, 364 178, 350 186 C 320 200, 258 198, 238 182 C 228 172, 230 160, 240 150 Z" fill="#fff" stroke="#e2a98d" stroke-width="2.5"/>
+  <path d="M256 160 C 280 148, 318 148, 340 160" fill="none" stroke="#ff8aa5" stroke-width="3" stroke-linecap="round" opacity="0.7"/>
+  <text x="248" y="214" class="t lbl" fill="#c2183f">Qabarcıq (papula)</text>
+  <line x1="300" y1="194" x2="300" y2="204" stroke="#ff003c" stroke-width="1.5"/>
+
+  <!-- syringe at low angle into dermis -->
+  <g transform="rotate(10 430 164)">
+    <rect x="430" y="142" width="122" height="42" rx="8" fill="#fff" stroke="#303030" stroke-width="3"/>
+    <rect x="436" y="148" width="72" height="30" rx="4" fill="#ffe9ef"/>
+    <rect x="552" y="152" width="18" height="22" rx="3" fill="#303030"/>
+    <rect x="570" y="154" width="58" height="18" rx="6" fill="#303030"/>
+    <rect x="552" y="158" width="8" height="10" fill="#6d7a73"/>
+    <rect x="388" y="158" width="44" height="10" rx="5" fill="#6d7a73"/>
+    <path d="M388 163 L 332 163" stroke="#303030" stroke-width="4" stroke-linecap="round"/>
+    <path d="M332 163 L 312 163" stroke="#ff003c" stroke-width="2.5" stroke-linecap="round"/>
+  </g>
+  <text x="512" y="112" class="t lbl">Şpris (1 ml)</text>
+  <path d="M506 118 L 500 140" stroke="#9aa39d" stroke-width="1.5"/>
+
+  <!-- angle indication -->
+  <path d="M384 168 A 56 56 0 0 1 420 158" fill="none" stroke="#0b6fd8" stroke-width="2.5"/>
+  <text x="402" y="196" class="t lbl" fill="#0b6fd8">5–15°</text>
+  <text x="352" y="252" class="t sm">İynənin yalnız ucu dəriyə yeridilir</text>
+
+  <!-- info panel -->
+  <rect x="572" y="40" width="240" height="360" rx="14" fill="#ffffff" stroke="#e2e4e8"/>
+  <rect x="572" y="40" width="240" height="8" rx="4" fill="#ff003c"/>
+  <g class="t">
+    <text x="592" y="78" class="lbl" font-size="14">İynə uzunluqları</text>
+    <g>
+      <rect x="594" y="94" width="46" height="10" rx="5" fill="#ff003c"/>
+      <text x="650" y="104" class="lbl" font-size="12">5 mm</text>
+      <text x="700" y="104" class="sm">— dəriyə</text>
+
+      <rect x="594" y="118" width="70" height="10" rx="5" fill="#0b6fd8"/>
+      <text x="674" y="128" class="lbl" font-size="12">8 mm</text>
+
+      <rect x="594" y="142" width="104" height="10" rx="5" fill="#303030"/>
+      <text x="708" y="152" class="lbl" font-size="12">12,7 mm</text>
+    </g>
+
+    <rect x="592" y="170" width="200" height="1" fill="#e8eaed"/>
+    <text x="592" y="194" class="lbl" font-size="12" fill="#c2183f">Məqsəd</text>
+    <text x="592" y="212" class="sm">• Diaqnostik: tuberkulin testi,</text>
+    <text x="592" y="228" class="sm">  allergik sınaq</text>
+    <text x="592" y="246" class="sm">• Ağrısızlaşdırma</text>
+    <text x="592" y="264" class="sm">• Müalicəvi</text>
+
+    <rect x="592" y="282" width="200" height="102" rx="9" fill="#fff0f3" stroke="#ffc4d2"/>
+    <text x="604" y="302" class="lbl" font-size="12" fill="#c2183f">Yeridilmə nahiyələri</text>
+    <text x="604" y="320" class="sm">• Saidin daxili səthi (orta 1/3)</text>
+    <text x="604" y="337" class="sm">• Bazunun xarici səthi</text>
+    <text x="604" y="354" class="sm">• Budun ön-yan səthi</text>
+    <text x="604" y="371" class="sm">• Kürəkaltı və qarnın yan səthi</text>
+  </g>
+</svg>

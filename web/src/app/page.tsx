@@ -265,8 +265,43 @@ export default function HomePage() {
             <div>
               <strong>Cavab açarı:</strong> bütün 1001 sualın cavabı kitabın
               arxasındakı rəsmi cavab açarına (124–126-cı səhifələr) əsasən
-              göstərilir. Hər sualın izahı orijinal kitabdakı mətndir.
+              göstərilir. Hər sualın izahı orijinal kitabdakı mətndir. Sual
+              bankında ayrıca 151 açıq sual, yeni bölmədə isə 6 peşə bacarığı
+              mövzusu da var.
             </div>
+          </div>
+
+          <div className="extra-grid">
+            <Link href="/browse?tip=aciq" className="extra-card">
+              <span className="extra-card-icon" aria-hidden="true">
+                ?
+              </span>
+              <span className="extra-card-body">
+                <strong>Açıq suallar · 151 sual</strong>
+                <small>
+                  Kitabın 127–140-cı səhifələrindəki açıq suallar nümunəvi
+                  cavabları ilə sual bankında
+                </small>
+              </span>
+              <span className="extra-card-arrow" aria-hidden="true">
+                →
+              </span>
+            </Link>
+            <Link href="/skills" className="extra-card">
+              <span className="extra-card-icon" aria-hidden="true">
+                ✦
+              </span>
+              <span className="extra-card-body">
+                <strong>Peşə bacarıqları · 6 mövzu</strong>
+                <small>
+                  Nəbz, arterial təzyiq və inyeksiya texnikaları — addım-addım
+                  təlim materialları
+                </small>
+              </span>
+              <span className="extra-card-arrow" aria-hidden="true">
+                →
+              </span>
+            </Link>
           </div>
 
           <section className="home-section">

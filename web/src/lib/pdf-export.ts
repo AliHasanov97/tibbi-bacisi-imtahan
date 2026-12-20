@@ -3,7 +3,13 @@ import {
   MONTSERRAT_REGULAR_BASE64,
   MONTSERRAT_BOLD_BASE64,
 } from "./pdf-fonts";
-import { OPTION_KEYS, type ExamMode, type OptionKey, type Question } from "./types";
+import {
+  OPTION_KEYS,
+  type ExamMode,
+  type OpenQuestion,
+  type OptionKey,
+  type Question,
+} from "./types";
 
 type RGB = [number, number, number];
 
@@ -555,5 +561,131 @@ export function downloadQuestionBankPdf(
   meta: BankPdfMeta,
 ): void {
   const doc = createQuestionBankPdf(qs, meta);
+  doc.save(`${meta.fileName}.pdf`);
+}
+
+/* ============================================================
+ * OPEN QUESTIONS PDF
+ * ============================================================ */
+
+export type OpenBankPdfMeta = BankPdfMeta;
+
+function renderOpenQuestion(b: Builder, q: OpenQuestion) {
+  const doc = b.doc;
+  font(doc, 10.4, true, C.ink);
+  const qLines: string[] = doc.splitTextToSize(q.sual, CW - 2);
+  const qLH = 14.2;
+
+  font(doc, 9.1, false);
+  const aLines: string[] = doc.splitTextToSize(q.cavab, CW - 26);
+  const aBoxH = 12 + 11 + aLines.length * 12.6 + 10;
+  const fullH = 18 + qLines.length * qLH + 10 + aBoxH + 14;
+
+  if (fullH < BOTTOM - 60) {
+    b.ensure(fullH);
+  } else {
+    b.ensure(18 + qLines.length * qLH + 10);
+  }
+
+  const metaY = b.y + 9;
+  font(doc, 9.4, true, C.brand);
+  doc.text(`Açıq sual ${q.nomre}`, M, metaY);
+  b.y += 16;
+
+  font(doc, 10.4, true, C.ink);
+  doc.text(qLines, M, b.y + 9);
+  b.y += qLines.length * qLH + 6;
+
+  b.ensure(aBoxH + 8);
+  const top = b.y;
+  doc.setFillColor(C.greenSoft[0], C.greenSoft[1], C.greenSoft[2]);
+  doc.setDrawColor(C.greenLine[0], C.greenLine[1], C.greenLine[2]);
+  doc.setLineWidth(0.5);
+  doc.roundedRect(M, top, CW, aBoxH, 4, 4, "FD");
+  doc.setFillColor(C.green[0], C.green[1], C.green[2]);
+  doc.roundedRect(M, top, 3, aBoxH, 1.5, 1.5, "F");
+  font(doc, 6.5, true, C.greenDark);
+  doc.text("CAVAB", M + 12, top + 14);
+  font(doc, 9.1, false, C.soft);
+  doc.text(aLines, M + 12, top + 27);
+  b.y = top + aBoxH + 10;
+
+  if (b.y + 26 < BOTTOM) {
+    doc.setDrawColor(C.line[0], C.line[1], C.line[2]);
+    doc.setLineWidth(0.5);
+    doc.line(M, b.y, PAGE_W - M, b.y);
+    b.y += 14;
+  } else {
+    b.pageBreak();
+  }
+}
+
+export function createOpenQuestionsPdf(
+  qs: OpenQuestion[],
+  meta: OpenBankPdfMeta,
+): jsPDF {
+  const total = qs.length;
+  const b = new Builder(`Tibbi Bacısı İmtahan Bankı · Açıq suallar · ${meta.scopeLabel}`);
+  const doc = b.doc;
+  doc.setProperties({ title: "Açıq suallar — Tibbi Bacısı İmtahan Bankı" });
+
+  const bandH = 130;
+  doc.setFillColor(C.dark[0], C.dark[1], C.dark[2]);
+  doc.rect(0, 0, PAGE_W, bandH, "F");
+  doc.setFillColor(C.brand[0], C.brand[1], C.brand[2]);
+  doc.rect(0, 0, 6, bandH, "F");
+  doc.setFillColor(48, 30, 34);
+  doc.circle(PAGE_W - 36, 18, 84, "F");
+  doc.setFillColor(64, 30, 38);
+  doc.circle(PAGE_W - 36, 18, 56, "F");
+
+  drawBrand(doc);
+
+  const badgeText = "AÇIQ SUALLAR";
+  font(doc, 7, true, C.white);
+  const badgeW = doc.getTextWidth(badgeText) + 20;
+  doc.setFillColor(C.brand[0], C.brand[1], C.brand[2]);
+  doc.roundedRect(M, 62, badgeW, 17, 4, 4, "F");
+  doc.text(badgeText, M + badgeW / 2, 73.6, { align: "center" });
+
+  font(doc, 22, true, C.white);
+  doc.text("Açıq suallar", M, 103);
+  font(doc, 8.4, false, C.lightText);
+  doc.text(fitText(doc, meta.scopeLabel, CW - 130), M, 118);
+
+  font(doc, 28, true, C.white);
+  doc.text(String(total), PAGE_W - M, 100, { align: "right" });
+  font(doc, 6.8, true, C.lightText);
+  doc.text("SUAL", PAGE_W - M, 113, { align: "right" });
+
+  b.y = bandH + 18;
+
+  const stripH = 30;
+  doc.setFillColor(C.greenSoft[0], C.greenSoft[1], C.greenSoft[2]);
+  doc.setDrawColor(C.greenLine[0], C.greenLine[1], C.greenLine[2]);
+  doc.setLineWidth(0.6);
+  doc.roundedRect(M, b.y, CW, stripH, 5, 5, "FD");
+  drawCheck(doc, M + 12, b.y + 16, C.greenDark, 0.95);
+  font(doc, 8.1, false, C.greenDark);
+  doc.text(
+    fitText(doc, "Hər açıq sualın altında nümunəvi cavabı verilib.", CW - 42),
+    M + 28,
+    b.y + 18.5,
+  );
+  b.y += stripH + 22;
+
+  for (const q of qs) {
+    renderOpenQuestion(b, q);
+  }
+
+  drawFooter(doc, `Tibbi Bacısı İmtahan Bankı · Açıq suallar · ${meta.scopeLabel}`);
+  return doc;
+}
+
+export function downloadOpenQuestionsPdf(
+  qs: OpenQuestion[],
+  meta: OpenBankPdfMeta,
+): void {
+  const doc = createOpenQuestionsPdf(qs, meta);
   doc.save(`${meta.fileName}.pdf`);
 }

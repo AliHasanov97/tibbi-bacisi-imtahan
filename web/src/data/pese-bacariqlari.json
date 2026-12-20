@@ -1,0 +1,730 @@
+{
+  "basliq": "Peşə bacarıqları",
+  "altbasliq": "Tibb bacıları və feldşerlər üçün müsahibə mərhələsində soruşulacaq peşə bacarıqları",
+  "qeyd": "Kitabın 141–156-cı səhifələri əsasında hazırlanıb.",
+  "movzular": [
+    {
+      "slug": "nebz-teyini",
+      "nomre": "Mövzu 1",
+      "basliq": "Mil arteriyası üzərində nəbzi təyin etmə bacarığı",
+      "qisa": "Nəbzin təyini, xarakteristikası, təyin olunduğu yerlər və addım-addım icra qaydası.",
+      "menbe": "səhifə 141–142",
+      "bloklar": [
+        {
+          "tip": "p",
+          "metn": "Nəbz (Ps) ürəkdən qovulan qanın hərəkəti nəticəsində damarların divarının təkanvari hərəkətidir. Sağlam insanda nəbz 60-90/dəq təşkil edir. Nəbz vurğularının sayının normadan artıq olması – taxikardiya, normadan az olması isə – bradikardiya adlanır."
+        },
+        {
+          "tip": "ul",
+          "basliq": "Nəbzin təyin olunduğu yerlər",
+          "maddeler": [
+            "Mil arteriyası",
+            "Gicgah arteriyası",
+            "Yuxu arteriyası",
+            "Aşağı ətraflarda topuq nahiyəsi"
+          ]
+        },
+        {
+          "tip": "p",
+          "metn": "Nəbz əsasən mil arteriyası üzərində təyin olunur. Nəbzi mütləq hər iki əldə təyin etmək lazımdır və yalnız fərq olmadıqda bir tərəfdə saymaqla kifayətlənmək olar. Xəstə əlini boş saxlamalıdır, əzələ və vətər gərginliyi palpasiyaya mane olmamalıdır."
+        },
+        {
+          "tip": "p",
+          "metn": "Vəsait: saat (saniyə ölçən)."
+        },
+        {
+          "tip": "h",
+          "metn": "Mil arteriyası üzərində nəbzi təyin etmə bacarığı"
+        },
+        {
+          "tip": "steps",
+          "basliq": "Hazırlıq",
+          "maddeler": [
+            {
+              "nomre": "1",
+              "metn": "Xəstəyə oturaq və ya uzanmış rahat vəziyyət verilir. Xəstəyə əllərini boş saxlamaq təklif olunur.",
+              "elave": "Nəticələrin daha dəqiq olması üçün xəstəyə rahat vəziyyət vermək lazımdır."
+            }
+          ]
+        },
+        {
+          "tip": "steps",
+          "basliq": "Üsulun icrası",
+          "maddeler": [
+            {
+              "nomre": "1",
+              "metn": "Mil-bilək oynağını elə tutmaq lazımdır ki, 3 barmaq öndən mil arteriyasına, baş barmaq isə biləyin arxa səthinə düşsün. Mil arteriyasını azacıq sıxmaqla nəbzi hiss et.",
+              "elave": "Arteriya divarının vəziyyətini və nəbzin daha aydın hiss edildiyi arteriyanı təyin etmək üçün hər iki əldəki nəbz müqayisə edilir. 2-ci şəhadət (göstərici) barmaq daha həssas olduğundan mil arteriyası üzərinə məhz o qoyulur."
+            },
+            {
+              "nomre": "2",
+              "metn": "Sağ və sol əldə arteriya divarının dövrü hərəkətlərini müqayisə edərək ritmi təyin et.",
+              "elave": "Nəbz harada daha yaxşı hiss edilirsə, nəbzi orada təyin et."
+            },
+            {
+              "nomre": "3",
+              "metn": "Nəbz dalğaları arasındakı intervalları qiymətləndir.",
+              "elave": "Bu nəbzin ritmini təyin etmək üçün lazımdır. Əgər intervallar bərabərdirsə, deməli nəbz ritmikdir."
+            },
+            {
+              "nomre": "4",
+              "metn": "Saniyə ölçəni götür və nəbz vurğularının sayını hesabla.",
+              "elave": "Nəbz vurğularını ən azı 30 saniyə müddətində saymaq, sonra alınmış göstəricini ikiyə vurmaq lazımdır. Əgər nəbz aritmikdirsə, nəbz vurğularını ən azı 1 dəqiqə ərzində saymaq lazımdır. Sağlam şəxslərdə nəbz vurğularının sayı ürək vurğularının sayına uyğun gəlir və normada 1 dəq-də 60-90 vurğudur."
+            },
+            {
+              "nomre": "5",
+              "metn": "Nəbzin dolğunluğunu təyin et.",
+              "elave": "Nəbzin dolğunluğu nəbz dalğasını əmələ gətirən arterial qanın həcmindən asılıdır. Əgər dalğa yaxşı təyin edilirsə, deməli nəbz kifayət qədər dolğundur (qənaətbəxş gərginlikdədir)."
+            },
+            {
+              "nomre": "6",
+              "metn": "Nəbzin gərginliyini qiymətləndir. Bunun üçün mil arteriyasına nəbz itənə qədər təzyiq et.",
+              "elave": "Əgər müqavimət təzyiq etdikdə nəbz itirsə, deməli o qənaətbəxş gərginlikdədir. Güclü təzyiq etdikdə nəbz itirsə – nəbz gərgindir. Yüngül təzyiq etdikdə nəbz itirsə – nəbz sapvari adlanır."
+            },
+            {
+              "nomre": "7",
+              "metn": "Nəbz vurğularının sayını müşahidə vəziyyətində təsvir et.",
+              "elave": "Müayinə nəticələrinin səmərələşdirilməsi gələcək müşahidə və müqayisə üçün vacibdir."
+            },
+            {
+              "nomre": "8",
+              "metn": "Xəstəyə müayinənin nəticələri barədə məlumat ver."
+            }
+          ]
+        }
+      ],
+      "sekiller": [
+        {
+          "src": "/skills/nebz-teyini.svg",
+          "alt": "Mil arteriyası üzərində nəbzin təyini sxemi",
+          "izah": "Şəkil 1. Üç barmaqla mil arteriyasında nəbzin palpasiyası və əsas göstəricilər."
+        }
+      ]
+    },
+    {
+      "slug": "arterial-tezyiq",
+      "nomre": "Mövzu 2",
+      "basliq": "Arterial təzyiqi ölçmə bacarığı",
+      "qisa": "Ölçmə qaydaları, Korotkov üsulu ilə addım-addım icra, ambulator və ev şəraitində ölçmə.",
+      "menbe": "səhifə 142–144",
+      "bloklar": [
+        {
+          "tip": "ul",
+          "basliq": "Ölçmə qaydaları",
+          "maddeler": [
+            "Arterial təzyiqi mütəmadi olaraq gün ərzində 2 dəfə ölçmək, göstəriciləri qeyd etmək, həkimə göstərmək lazımdır. Arterial təzyiqi (xüsusən artırmışı olan xəstələrdə) daha dəqiq ölçmək üçün təzyiq aridicil 2-3 dəfə ölçülməlidir. 1-2 dəqiqəlik fasilə ilə arterial təzyiqi ən azı iki dəfə ölçmək lazımdır.",
+            "Arterial təzyiqi ölçməzdən əvvəl 1 saat ərzində kofe içmək, adrenomimetiklər qəbul etmək, ağır fiziki iş görmək, buruna nəfəsinə efedrin tökmək qadağandır.",
+            "Arterial təzyiqi oturaq və uzanmış vəziyyətdə ölçmək olar. Oturaq vəziyyətdə təzyiqi ölçdükdə xəstə stulda oturur, ayaqlarını rahat vəziyyətdə döşəməyə dayayır, əlini stolun üstünə (ürək səviyyəsində) qoyur. Təzyiq sakit mühitdə, xəstəyə bir neçə dəqiqə istirahət verdikdən sonra ölçülməlidir. Təzyiq ölçmə zamanı aktiv hərəkət etmək və danışmaq məsləhət deyil.",
+            "Arterial təzyiqi hər iki qolda ölçmək lazımdır.",
+            "Periferik damar xəstəliyi səbəbindən hər iki qolda AT-ın müxtəlif ola bilməsi ehtimalını nəzərə alaraq xəstənin ilkin gəlişi zamanı AT-ı hər iki qolda ölçmək lazımdır. Əgər müxtəlif rəqəmlər alınarsa, daha yüksək rəqəmi ilkin göstərici kimi götürmək lazımdır (iki qoldakı fərq 10-15 mm c.süt olduqda – bu norma sayılır).",
+            "Yaşlı adamlarda, şəkərli diabeti olan xəstələrdə, postural hipotenziya (ortostatik hipotenziya) olması ehtimalı olan xəstələrdə AT-ı həm də xəstə ayaq üstə durduqdan 1 və 5 dəqiqə sonra ölçmək lazımdır."
+          ]
+        },
+        {
+          "tip": "h",
+          "metn": "Arterial təzyiqi əl tonometri ilə ölçmə bacarığı (Korotkov üsulu)"
+        },
+        {
+          "tip": "p",
+          "metn": "Vəsait: təzyiq ölçən alət (tonometr), stetoskop."
+        },
+        {
+          "tip": "p",
+          "metn": "Xəstəyə üsul haqqında məlumat vermək (son 30 dəq ərzində xəstədən yemək yeyib-yemədiyini, kəskin hərəkət edib-etmədiyini, hərarətinin olub-olmadığını, həyəcanlı olub-olmadığını soruşmaq). Xəstə hərəkətdə olmuşsa ona 10-15 dəq. istirahət vermək lazımdır (xəstənin vəziyyətini nəzərə alaraq)."
+        },
+        {
+          "tip": "ol",
+          "maddeler": [
+            "Xəstəyə bir neçə dəqiqə rahat oturmaq imkanı vermək lazımdır.",
+            "Əlləri yumaq, 1-2 dəqiqəlik fasilə ilə arterial təzyiqi ən azı iki dəfə ölçmək.",
+            "Xəstənin qolunu qoltuq altına qədər açmaq (qol çevrəsində xarici təzyiq yaradan heç bir geyim olmamalıdır). Normal köklüyü olan xəstələrdə standart manjetlərdən istifadə etmək (uzunluğu 12-13, eni – 35 sm), qolları kök olan şəxslərdə daha böyük ölçülü, qolları arıq olan şəxslərdə və uşaqlarda kiçik ölçülü manjetlərdən istifadə etmək lazımdır.",
+            "Xəstənin oturaq və ya uzanmış vəziyyətindən asılı olmayaraq manjeti ürək səviyyəsində saxlamaq.",
+            "Xəstənin qolunun biləkdən azca daxilə doğru bükülmüş vəziyyət almasını təmin etmək.",
+            "Təzyiq ölçən alətin manjetinin tam boş olduğunu yoxlamaq (sıxılmış manjetlə qol arasına 1-2 barmaq sərbəst keçməlidir).",
+            "Təzyiq ölçən alətin manjetini qolun yuxarı hissəsinə, dirsək çuxurundan 2,5-3 sm yuxarı bağlamaq.",
+            "Manometr göstəricisini 0 (sıfır) nöqtəsinə gətirmək.",
+            "Hava balonunu bağlamaq.",
+            "Dirsək çuxurunda bazu arteriyasının döyüntüsünü tapmaq (əlin 2, 3 və 4-cü barmaqları ilə).",
+            "Fonendoskopu qulağa taxmaq.",
+            "Fonendoskopun diafraqmasını bazu arteriyasının hiss edildiyi nahiyəyə qoymaq.",
+            "Təzyiq ölçən alətin manjetini arteriyada tonlar itənə qədər, nəbzin duyulmadığı səviyyədən 30 mm c. süt. artıq şişirtmək. Arteriyada tonlar itənə qədər hava vurub, sonra klapanı açın və birinci vurğu zərbəsi hansı rəqəmin üzərinə düşürsə onu yadda saxlayın. Bu sistolik təzyiq göstəricisi hesab olunur.",
+            "Hava balonunu açıb manjeti saniyədə 2 mm sürətlə boşaltmaq. Havanı o vaxta qədər buraxmağa davam edin ki, tamamilə zərbə vurğuları itmiş olsun. Sonuncu vurğunu da yadda saxlayın – bu diastolik təzyiqdir. Beləliklə, ilk ürək döyüntüsünün hiss etdirdiyi təzyiq – sistolik təzyiq, səslərin itdiyi andakı təzyiq isə – diastolik təzyiqdir. (Tonlar çox zəif olduqda qolu bir neçə dəfə büküb-açmaq, sonra təzyiqi yenidən ölçmək lazımdır.)",
+            "Manjetin havasını tam buraxmaq, fonendoskopu və təzyiq ölçəni qoldan çıxartmaq.",
+            "Sistolik və diastolik təzyiq göstəricilərini dinamik müşahidə vəziyyətində qeyd etmək.",
+            "Xəstəyə nəticələr barədə məlumat vermək.",
+            "Təzyiq ölçən aləti yığışdırmaq, əlləri yumaq."
+          ]
+        },
+        {
+          "tip": "p",
+          "metn": "Əlavə: maksimal təzyiqlə minimal təzyiq arasındakı fərq nəbz təzyiqi adlanır və normada 30-40 mm c. süt. bərabərdir."
+        },
+        {
+          "tip": "h",
+          "metn": "Arterial təzyiqin ambulator və ev şəraitində ölçülməsi"
+        },
+        {
+          "tip": "p",
+          "metn": "Ambulator AT (UD – ürək-damar, AT – arterial təzyiq). Həkimin qəbulunda ölçülmüş AT ilkin göstərici kimi istifadə olunmalıdır. Ambulator AT müalicə olunmamış və müalicə olunan xəstələrdə ÜD (ürək-damar) riskinin qabaqcadan müəyyən edilməsinə kömək edə bilər."
+        },
+        {
+          "tip": "ol",
+          "basliq": "Aşağıdakı hallarda AT-in 24-saatlıq ambulator monitorinqi keçirilməlidir",
+          "maddeler": [
+            "həkimin qəbulunda AT əhəmiyyətli dərəcədə dəyişkən olduqda;",
+            "aşağı dərəcəli ümumi ÜD xəstəlikləri riski olan şəxslərdə həkimin qəbulu zamanı yüksək AT ölçüldükdə;",
+            "həkimin qəbulunda və evdə ölçülmüş AT göstəriciləri arasında ciddi uyğunsuzluq olduqda;",
+            "dərman müalicəsinə rezistentlik gözlənildikdə;",
+            "yaşlı və şəkərli diabeti olan xəstələrdə hipotenziv epizodlar gözlənildikdə;",
+            "yuxu zamanı apnoe (tənəffüsün dayanması) gözlənildikdə;",
+            "həkim qəbulunda olduğu zaman hamilə qadınlarda yüksək AT qeydə alındıqda və preeklampsiya gözlənilən hallarda."
+          ]
+        },
+        {
+          "tip": "p",
+          "metn": "Adətən 24-saatlıq monitorinq zamanı orta AT səviyyəsi üçün normal göstəricilər aşağıdakı kimi olur: SAT 125-130 mm c. süt. və DAT 85 mm c. süt.-dan aşağı. Gündüz vaxtı AT-in normal səviyyəsi SAT üçün 130-135, DAT üçün 85 mm c. süt.-dən aşağı olur. Bu göstəricilər həkimin qəbulunda ölçülən AT səviyyəsindən aşağı olur."
+        },
+        {
+          "tip": "ol",
+          "basliq": "Ev şəraitində AT-in ölçülməsi",
+          "maddeler": [
+            "Ev şəraitində AT-in ölçülməsi klinik cəhətdən dəyərlidir və təqdirə layiqdir. AT-in evdə ölçülməsi imkan verir: aparılan antihipertenziv müalicənin effektivliyini müəyyən etmək; təyin olunan dərmanın növbəti dozaya qədər olan müddət ərzində effekti haqda məlumat toplamaq; xəstələrin müalicə rejiminə riayət etməsini yaxşılaşdırmaq.",
+            "Ev şəraitində xəstə tərəfindən AT-in ölçülməsi aşağıdakı hallarda aparılmamalıdır: əgər AT-in ölçülməsi xəstədə narahatlığa səbəb olursa; əgər xəstənin müalicə rejiminin özbaşına dəyişməsinə səbəb olursa.",
+            "Ev şəraitində ölçülən AT-in normal səviyyəsi həkim qəbulunda ölçülən AT-in səviyyəsindən daha aşağı olur: SAT < 130-135 mm c. süt. (az) və DAT < 85 mm c. süt. (az)."
+          ]
+        },
+        {
+          "tip": "h",
+          "metn": "Xüsusi hallar"
+        },
+        {
+          "tip": "p",
+          "metn": "Təcrid olunmuş arterial hipertenziya (“ağ xalat” hipertenziyası): həkim qəbulunda stabil olaraq AT 140/90 mm c. süt. və ya çox olur. Gündüz vaxtı ambulator və ya ev şəraitində AT normativi 130-135/85 mm c. süt.-dan aşağı hesab olunur. Bu şəxslərdə ÜD xəstəlikləri riski az olur, lakin eyni şəraitdə normal təzyiqi olanlara nisbətən yüksək olur."
+        },
+        {
+          "tip": "p",
+          "metn": "Təcrid olunmuş ambulator arterial hipertenziya (“Maskalanmış hipertenziya”): bir qrup xəstələrdə həkim qəbulunda AT 140/90 mm c. süt.-dən aşağı olur, lakin ambulator şəraitdə və ev şəraitində ölçülən təzyiq ona nisbətən yüksək olur. Bu şəxslərdə ÜD xəstəlikləri riski həkim qəbulunda və ambulator şəraitdə yüksək təzyiqi olan şəxslərdəki ÜD xəstəlikləri riskinə yaxın olur."
+        }
+      ],
+      "sekiller": [
+        {
+          "src": "/skills/arterial-tezyiq.svg",
+          "alt": "Arterial təzyiqin Korotkov üsulu ilə ölçülməsi sxemi",
+          "izah": "Şəkil 2. Manjetin yerləşdirilməsi, manometr, hava balonu və fonendoskopla ölçmə."
+        }
+      ]
+    },
+    {
+      "slug": "derialti-inyeksiya",
+      "nomre": "Mövzu 3",
+      "basliq": "Dərialtı inyeksiyaların icra edilmə texnikası",
+      "qisa": "Nahiyələr, təchizat, vurulma alqoritmi və yağlı məhlulların yeridilmə qaydası.",
+      "menbe": "səhifə 144–145",
+      "bloklar": [
+        {
+          "tip": "p",
+          "metn": "Bütün inyeksiyalar həkim təyinatı ilə edilir. Dərialtı, 15 mm dərinliyə yeridilən dərmanın təsiri 30 dəqiqədən sonra başlayır. Dərinin zədələnməsi, ödəmli, sərtləşmiş sahələrinə dərialtı inyeksiya etmək olmaz."
+        },
+        {
+          "tip": "ul",
+          "basliq": "Dərialtı iynələrin vurulduğu nahiyələr",
+          "maddeler": [
+            "Bazunun xarici arxa 1/3 hissəsi",
+            "Kürəkaltı sahə",
+            "Budun ön-yan 1/3 səthi",
+            "Qarnın ön-yan səthi"
+          ]
+        },
+        {
+          "tip": "p",
+          "metn": "Dərialtı inyeksiyalar bir-birindən ən azı 4 sm məsafədə aparılmalıdır. Yaxşı sorulması üçün bütün yağlı dərman preparatları inyeksiyadan əvvəl isti olmalıdır. Bunun üçün ampulu/məhlulu 90°C temperaturlu qaynar suya salmaq lazımdır. Bütün inyeksiyalardan əvvəl xəstənin vurulacaq dərman preparatına həssaslığını öyrənin. Allergiyalı xəstə barədə həkimi məlumatlandırın və ancaq onun göstərişi olduqda dərmanı yeridin. Bütün tibb müəssisələrinin manipulyasiya otaqlarında şok əleyhinə və HIV/QİÇS əleyhinə dəstlər olmalıdır."
+        },
+        {
+          "tip": "h",
+          "metn": "Təchizat"
+        },
+        {
+          "tip": "ul",
+          "maddeler": [
+            "Lazımi ölçüdə birdəfəli istifadə olunan steril şprislər, dərman preparatı, steril pambıq və ya tənzif kürəciklər",
+            "70%-li etil spirt, sabun, dəsmal, steril əlcəklər, maska",
+            "Dezinfeksiya edici məhlul, şprisləri yığmaq üçün steril dəsmal və ya ləyən",
+            "İstifadə olunmuş materialları yığmaq üçün konteyner"
+          ]
+        },
+        {
+          "tip": "ol",
+          "basliq": "İşin ardıcıllığı",
+          "maddeler": [
+            "Xəstəni psixoloji olaraq hazırlayın, inyeksiya barədə xəstəyə məlumat verin, xəstənin razılığını alın. İynə ağrılıdırsa xəstəni xəbərdar edin. İynə vurulacaq yeri paltardan azad edin.",
+            "Xəstənin rahat vəziyyət almasına yardım edin.",
+            "Aseptika qaydalarına riayət edin (əlinizi yuyun və ya dezinfeksiya edici məhlul və ya spirtlə silin).",
+            "Üz maskası və əlcək geyinin."
+          ]
+        },
+        {
+          "tip": "ol",
+          "basliq": "Dərialtı iynənin vurulma alqoritmi",
+          "maddeler": [
+            "Şpris yerləşən steril paketin hermetikliyini və paketin üstündə yazılan yararlıq müddətini yoxlayın. Paketdə iynə şprisin üstünə taxılmayıbsa, onu ehtiyatla açıb iynəni üstündəki qoruyucu qapaqla birgə şprisə taxın və steril dəsmal üzərinə və ya ləyənə qoyun.",
+            "Dərman şprisə yığılmazdan öncə təyinat vərəqi ilə onun adını, dozasını uyğunlaşdırın və yararlıq müddətini yoxlayın.",
+            "Əlcəkli əlləri spirtlə sildikdən sonra spirtli kürəciklə ampulun kəsəcək yerini silin, sonra isə kəsib qırın. Dərmanı şprisə yığın və iynəni şaquli tutaraq oradan hava qabarcıqlarını çıxarın.",
+            "İynə vurulacaq yeri təyin edib, oranı əvvəl spirtli kürəciklə geniş silin, sonra ikinci spirtli kürəciklə bilavasitə iynə vurulacaq yeri bir istiqamətdə silin. Spirtin qurumasını gözləyin.",
+            "Bir əlin baş və şəhadət barmağı ilə dərini büküş alın və büküşün əsası tərəfdən 30-40° bucaq altında iynənin 2/3 hissəsi qədər dərialtına yeridin.",
+            "İynənin konus kəsiyinin üzü yuxarı olmasına diqqət edin. İynənin istiqaməti isə aşağıdan yuxarı olmalıdır. İnsulin vurduqda, xəstə arıqboylu olduqda dərialtı iynə yuxarıdan aşağı istiqamətdə də vurula bilər.",
+            "Dəri büküşünü buraxın. Şprisi tutub porşeni azacıq arxaya çəkin. Qan olmadıqda dərmanı yavaş-yavaş dərialtına yeridin.",
+            "İynə yerinə spirtli kürəcik qoyub yavaşca sıxın və iynəni cəld çıxarın.",
+            "İynədən sonra xəstənin özünü necə hiss etməsini soruşun.",
+            "Bütün istifadə olunmuş materialları konteynerə atın.",
+            "İnyeksiya barəsində qeydiyyat aparın."
+          ]
+        },
+        {
+          "tip": "h",
+          "metn": "Yağlı məhlulların dərialtı yeridilmə qaydası"
+        },
+        {
+          "tip": "p",
+          "metn": "Yağlı məhlullar dərialtına və əzələ daxilinə yeridilir, venadaxilinə yeridilməsi qəti qadağandır! Yağlı məhlul damcısı damar daxilinə keçərək onun mənfəzini tuta bilər. Bu halda ətraf toxumaların qidalanması pozulur, nekroz baş verir. Qan çarəyanı ilə yağ embolları ağciyər damarlarına daxil olduqda onların mənfəzinin tutulmasına səbəb ola bilər. Xəstədə belə halda kəskin boğulma, təngnəfəslik yaranır, hətta ölümə səbəb ola bilər. Yağlı məhlullar pis sorulduğundan inyeksiya yerində infiltrat əmələ gələ bilər. Yağlı məhlulları yeritməzdən əvvəl 38°C-dək istimək lazımdır (ampulu içinə qaynar su olan qaba qoyun). İynədən sonra iynə vurulan nahiyəyə isidici kompres qoyun (infiltratın əmələ gəlməsinin qarşısını almaq üçün)."
+        }
+      ],
+      "sekiller": [
+        {
+          "src": "/skills/derialti-inyeksiya.svg",
+          "alt": "Dərialtı inyeksiya texnikası sxemi",
+          "izah": "Şəkil 3. Dəri qatları, 30–40° bucaqla dərialtına yeridilmə və vurulma nahiyələri."
+        }
+      ]
+    },
+    {
+      "slug": "ezele-daxili-inyeksiya",
+      "nomre": "Mövzu 4",
+      "basliq": "Əzələ-daxili inyeksiyanın icra edilmə texnikası",
+      "qisa": "Göstəriş və əks göstərişlər, təchizat, vurulma nahiyələri və 24 addımlıq icra ardıcıllığı.",
+      "menbe": "səhifə 145–149",
+      "bloklar": [
+        {
+          "tip": "h",
+          "metn": "Professional cavabdehlik"
+        },
+        {
+          "tip": "p",
+          "metn": "Tibbi səhvlərin qarşısını almaq, təyinatı dəqiqləşdirmək məqsədilə həmişə preparatın dozasını, düzgün təyinatını yoxlamaq və eyni zamanda xəstənin adını, soyadını bir daha dəqiqləşdirmək lazımdır. Beləliklə, müvafiq preparatı müvafiq dozada, müvafiq vaxtda və lazım olan qaydada müvafiq pasiyentə yeritmək lazımdır."
+        },
+        {
+          "tip": "table",
+          "cedvel": [
+            [
+              "Məqsəd",
+              "Müalicə, profilaktika"
+            ],
+            [
+              "Göstəriş",
+              "Həkim təyin edir"
+            ],
+            [
+              "Əks göstərişlər",
+              "Dərmana qarşı xəstənin fərdi allergik reaksiyasının olması"
+            ]
+          ]
+        },
+        {
+          "tip": "h",
+          "metn": "Təchizat"
+        },
+        {
+          "tip": "table",
+          "cedvel": [
+            [
+              "1",
+              "Sabun, dəsmal"
+            ],
+            [
+              "2",
+              "Steril əlcəklər"
+            ],
+            [
+              "3",
+              "Dərman ampulları, ampul kəsən"
+            ],
+            [
+              "4",
+              "Şprislər üçün steril ləyən, steril pinset"
+            ],
+            [
+              "5",
+              "İstifadə olunmuş materialları yığmaq üçün ləyən"
+            ],
+            [
+              "6",
+              "Steril şprislər (2,5 ml; 3 ml; 5 ml; 10 ml)"
+            ],
+            [
+              "7",
+              "Steril pambıq kürəciklər, 70%-li etil spirti"
+            ],
+            [
+              "8",
+              "Dəri üçün antiseptik məhlulu (Lizərin və s.)"
+            ],
+            [
+              "9",
+              "Maska"
+            ],
+            [
+              "10",
+              "HIV/QİÇS əleyhinə dəst"
+            ],
+            [
+              "11",
+              "Dezinfeksiya edici məhlullar"
+            ],
+            [
+              "12",
+              "Şok əleyhinə dəst"
+            ]
+          ]
+        },
+        {
+          "tip": "ol",
+          "basliq": "Manipulyasiyaya hazırlıq",
+          "maddeler": [
+            "İnyeksiyanı icra etməzdən əvvəl həkimin təyinatını nəzərdən keçirin, təyinat vərəqi ilə dərmanın etiketinin uyğunluğunu yoxlayın.",
+            "Xəstəyə manipulyasiya barədə məlumat verin, razılığını alın, bildirin ki, iynə ağrılı ola bilər.",
+            "Əlləri gigiyena qaydalarına riayət edərək yuyun.",
+            "Xəstəyə lazım olan vəziyyəti almağa kömək edin: sağrıya iynə vurulacaqsa – qarnı üstə və ya bir böyrü üstə; buda vurulacaqsa – arxası üstə dizlər azacıq qatlanmış vəziyyətdə və ya oturaq vəziyyətdə; bazuya vurulacaqsa – uzanmış və ya oturaq vəziyyətdə."
+          ]
+        },
+        {
+          "tip": "p",
+          "metn": "İnyeksiya ediləcək yerin seçilməsi xəstənin ümumi vəziyyətindən, yaşından və vurulan dərmanın həcmindən asılıdır. İnyeksiya ediləcək yerdə iltihabın, ödəmin və ya infeksiyanın olub-olmadığını yoxlamaq lazımdır, dəridə zədələnmə olduqda həmin nahiyəyə inyeksiya etmək olmaz. İnyeksiyalar tez-tez təkrarlandıqda ağrını azaltmaq və ağırlaşmaların qarşısını almaq üçün iynə vurulan yerləri qeyd etmək, iynələri sağ və sol tərəfə növbə ilə vurmaq, inyeksiya yerini dəyişmək lazımdır."
+        },
+        {
+          "tip": "h",
+          "metn": "Əzələ daxili inyeksiyanın vurulduğu nahiyələr"
+        },
+        {
+          "tip": "ol",
+          "maddeler": [
+            "Sağrı nahiyəsi, böyük sağrı əzələsi (sağrı əzələsinin yuxarı bayır kvadrantı) – əzələdaxili inyeksiya adətən bu nahiyəyə vurulur. Yadda saxlamaq lazımdır ki, əzələdaxili inyeksiya düzgün aparılmadıqda oturaq sinirinin və ya yuxarı sağrı arteriyasının zədələnməsinə səbəb ola bilər. İynə təsadüfən oturaq sinirinə düşdükdə ətrafın tam və ya hissəvi iflici yarana bilər. Adətən sağrı nahiyəsinə 2-4 ml həcmdə maye yeridilir.",
+            "Ön sağrı sahəsi, orta sağrı əzələsi – iri sinir-damar dəstəsi olmadığına görə bu sahəyə əzələdaxili inyeksiya etmək daha təhlükəsiz hesab edilir (piy toxuması bərabər paylanıb və 3,75 sm təşkil edir). Bunun üçün sağ əlin ovuc hissəsini pasiyentin sol budunun böyük barmağının üzərinə qoyun (və ya əksinə). Şəhadət barmağınızla qalça sümüyünün ön yuxarı darajini təyin edin və orta barmağınızı elə aralayın ki, iki barmaq arasında V hərfi alınsın. İynə V hərfinin tam ortasına 90 dərəcəli bucaq altında vurulur.",
+            "Budun dördbaşlı əzələsinin lateral hissəsi – bud sinirinin zədələnməsinə və əzələ atrofiyasının inkişafına səbəb ola biləcəyi üçün bu sahə yalnız 7 aylığa qədər uşaqlar üçün daha təhlükəsiz hesab olunur. Daha sonra sağrının yuxarı bayır kvadrantına inyeksiya etmək məsləhətdir.",
+            "Budun düz əzələsi – budun ön səthinin orta 1/3-də yerləşir. Tibb bacıları tərəfindən budun düz əzələsinə inyeksiya nadir hallarda icra edilir. Xəstələr öz-özlərinə iynə vurduqda bu sahəyə inyeksiya edirlər.",
+            "Çiyin nahiyəsində deltayabənzər əzələ – bu zona ancaq kiçik həcmli inyeksiyaların, məsələn vaksinlərin (hepatit B) və ya anatoksinin yeridilməsi üçün istifadə olunur. Mil sinirinin və bazu arteriyasının zədələnməsindən ehtiyat etmək lazımdır. Xəstədən xahiş etmək lazımdır ki, əlini belinə qoysun."
+          ]
+        },
+        {
+          "tip": "ol",
+          "basliq": "Əzələ-daxili inyeksiyanın icra edilmə texnikası. İşin ardıcıllığı",
+          "maddeler": [
+            "Aseptika qaydalarına riayət edərək əllərinizi yuyun.",
+            "Xəstəyə özünüzü təqdim edin. Xəstəyə üsul haqqında məlumat verin.",
+            "Xəstənin inyeksiyaya qarşı reaksiyasının olub-olmadığını öyrənin.",
+            "Xəstənin razılığını alın.",
+            "Xəstəyə uyğun vəziyyət verin.",
+            "Steril əlcək, maska geyinin.",
+            "Dərmanı şprisə çəkməzdən öncə dərmanın reseptlə (təyinatla) uyğunluğunu yoxlayın.",
+            "Şprisin yararlıq tarixini və hermetikliyini yoxlayın.",
+            "Dərman preparatının adını, yararlıq tarixini, dozasını yoxlayın.",
+            "Şprisi açıb, steril şəkildə iynəsini taxın və steril ləyənə qoyun.",
+            "Ampulun ağzını 2 steril pambıq kürəciklə silin, kəsin və açın.",
+            "Şprisin qapağını açın, iynəsini ampulun içinə salın və xəstənin yanında dərmanı şprisə çəkin.",
+            "Şprisi dik tutub yüngülcə vuraraq hava qabarcıqlarının üst tərəfdə toplanmasını təmin edin və porşeni yüngülcə basaraq havanı çıxarın, şprisi steril ləyənə qoyun.",
+            "Əlcəkləri 70%-li spirtlə isladılmış kürəciklə silin və istifadə olunmuş materialları yığmaq üçün ləyənə atın.",
+            "Steril pinsetlə 3 pambıq kürəcik götürün.",
+            "İnyeksiya bölgəsini təyin edin və spirtli kürəciklə 4-5 sm ölçüdə içəridən bayıra dairəvi şəkildə bir dəfə silin. İkinci kürəciklə bilavasitə iynə vurulacaq yeri silin. Spirtin qurumasını gözləyin.",
+            "Kürəcikləri istifadə olunmuş materialları yığmaq üçün ləyənə atın.",
+            "Sol əlin 1-ci və 2-ci barmaqları ilə inyeksiya bölgəsini təyin edərək, şprisi və iynənin açıq ucunu görərik şərtilə şprisi dik olaraq (90 dərəcə), qələm kimi sağ əldə tutun, sağ əlin biləyini sol əlin baş barmağının üstünə qoyun. İynə əzələnin içərisində olarkən şprisi bir əllə tərpətmədən sabit saxlayın.",
+            "Şprisin porşenini bir əllə geriyə çəkərək iynənin əzələ daxilində olduğunu yoxlayın.",
+            "Dərmanı ehmallıca əzələyə təzyiq yaratmayacaq şəkildə yeridin (1 ml/san sürətlə).",
+            "Steril kürəciklə basaraq şprisi eyni şəkildə və sürətlə çıxarın, şprisin qapağını bağlayın.",
+            "Xəstənin əhvalını soruşun, dərmana qarşı reaksiyasını yoxlayın.",
+            "Əlcəkləri çıxarın. Əlləri yuyun.",
+            "Aparılmış inyeksiya barədə qeydiyyat aparın."
+          ]
+        }
+      ],
+      "sekiller": [
+        {
+          "src": "/skills/ezele-daxili-inyeksiya.svg",
+          "alt": "Əzələ-daxili inyeksiya nahiyələri sxemi",
+          "izah": "Şəkil 4. Sağrının yuxarı bayır kvadrantı, 90° bucaqla yeridilmə və digər əzələdaxili nahiyələr."
+        }
+      ]
+    },
+    {
+      "slug": "vena-daxili-inyeksiya",
+      "nomre": "Mövzu 5",
+      "basliq": "Vena daxili inyeksiyanın icra edilmə texnikası",
+      "qisa": "Venaların seçilməsi, təchizat, 22 addımlıq icra texnikası, ağırlaşmalar və venapunksiya növləri.",
+      "menbe": "səhifə 149–153",
+      "bloklar": [
+        {
+          "tip": "p",
+          "metn": "Bütün inyeksiyalar həkim təyinatına uyğun icra edilir. İnyeksiyanı yerinə yetirməzdən əvvəl əlləri gigiyena qaydalarına riayət edərək yumaq, dərini dezinfeksiya etmək, şprislərin və onların içərisindəki maddənin sterilliyinə əmin olmaq lazımdır."
+        },
+        {
+          "tip": "h",
+          "metn": "Venalar palpasiya edilmə dərəcəsinə və dəri altından görünmə tipinə görə 3 qrupa bölünür"
+        },
+        {
+          "tip": "ol",
+          "maddeler": [
+            "Konturları aydın görünən venalar dəri səthindən qalxır, həcmlidir və qalındır, ön və yan divarları aydın seçilir. Daxili divarı istisna olmaqla vena bütünlükdə yaxşı palpasiya (əllənir) edilir.",
+            "Konturları zəif görünən venalar dəri səthindən qalxmır, lakin nisbətən yaxşı görünür. Təkcə ön divarı palpasiya edilir.",
+            "Konturları bilinməyən venalar praktik olaraq görünmür, yalnız təcrübəli mütəxəssisin icra etdiyi palpasiya zamanı aşkara çıxa bilər. Palpasiya edilməyən və ümumiyyətlə görünməyən venalar da bura aiddir."
+          ]
+        },
+        {
+          "tip": "h",
+          "metn": "Venalar həm də təsbit olunmuş və sürüşən venalara bölünür"
+        },
+        {
+          "tip": "ul",
+          "maddeler": [
+            "Təsbit olunmuş vena dəri altında yerini çox zəif dəyişir və ya heç dəyişmir.",
+            "Sürüşən vena dəri altında öz yerini asanlıqla dəyişir."
+          ]
+        },
+        {
+          "tip": "p",
+          "metn": "Venanın seçilməsi: konturları aydın görünən, təsbit olunmuş və ya konturları aydın görünən qalın divarlı sürüşən venaları seçmək lazımdır. Digər seçimlər əlverişli deyil. Konturları zəif görünən venalar barmaqla təsbit edilib çox nazik iynə ilə aparılmalıdır."
+        },
+        {
+          "tip": "table",
+          "cedvel": [
+            [
+              "Məqsəd",
+              "Müalicəvi"
+            ],
+            [
+              "Göstəriş",
+              "Həkim təyinatı"
+            ],
+            [
+              "Vurulduğu yer",
+              "Bədəndə olan bütün venalar venadaxili inyeksiya üçün istifadə oluna bilər. Adətən venadaxili inyeksiya üçün dirsək çuxurunda olan venalar istifadə olunur. Onlar böyük ölçülü və yerini az dəyişəndirlər."
+            ],
+            [
+              "Lazımi şərait",
+              "Tibb müəssisələrində prosedura otaqlarında aparılır."
+            ]
+          ]
+        },
+        {
+          "tip": "h",
+          "metn": "Təchizat"
+        },
+        {
+          "tip": "table",
+          "cedvel": [
+            [
+              "1",
+              "Sabun, fərdi dəsmal"
+            ],
+            [
+              "2",
+              "Steril əlcəklər, maska"
+            ],
+            [
+              "3",
+              "Dərman ampulları, ampul kəsən"
+            ],
+            [
+              "4",
+              "Venoz turna, müşəmbəli yastıqca, kiçik ölçülü mələfə"
+            ],
+            [
+              "5",
+              "Şprislər üçün steril ləyən və steril pinset"
+            ],
+            [
+              "6",
+              "İstifadə olunmuş materiallar üçün konteyner"
+            ],
+            [
+              "7",
+              "Steril birdəfəlik şprislər və steril salfetlər"
+            ],
+            [
+              "8",
+              "Steril material və alətlər yığılmış biks, steril pambıq kürəciklər, 70%-li etil spirti"
+            ],
+            [
+              "9",
+              "Dəri üçün antiseptik məhlulu (Lizərin və s.)"
+            ],
+            [
+              "10",
+              "HIV/QİÇS əleyhinə dərman qutusu"
+            ],
+            [
+              "11",
+              "Şok əleyhinə dəst, birdəfəlik şprislər"
+            ],
+            [
+              "12",
+              "Tonometr, fonendoskop"
+            ]
+          ]
+        },
+        {
+          "tip": "p",
+          "metn": "İnyeksiyadan əvvəl xəstəyə özünüzü təqdim edin, onu psixoloji hazırlayın, manipulyasiya haqqında ona məlumat verin, işlədiləcək dərmana qarşı həssaslığını və qandan qorxub-qorxmadığını öyrənin, xəstənin razılığını alın."
+        },
+        {
+          "tip": "ol",
+          "basliq": "Venadaxili inyeksiyanın icra edilmə texnikası",
+          "maddeler": [
+            "Əlləri gigiyena qaydalarına riayət edərək yuyun. Fərdi dəsmalla silin, dəri üçün antiseptik məhlulu ilə işləyin, steril əlcəkləri geyinin, maska taxın.",
+            "İnyeksiyanı icra etməzdən əvvəl həkimin təyinatını nəzərdən keçirin, təyinat vərəqi ilə dərmanın etiketinin uyğunluğunu yoxlayın.",
+            "Şprisin istifadə tarixini və hermetikliyini yoxlayın. Şprisi açın, yığın və steril ləyənə qoyun.",
+            "Dərmanın adını, istifadə müddətini və dozasını, fiziki xassələrini yoxlayın.",
+            "Steril pinsetlə 2 spirtli pambıq kürəciyi götürün, əllərinizi silin, ampulun boynunu silin, tamponla dəstəkləyib ampul kəsənlə kəsin və ampulu qırın.",
+            "Şprisə dərmanın lazım olan miqdarını yığın, şprisdə hava qabarcıqlarının olmamasına diqqət edin, şprisin qoruyucu qapağını təkrar taxın.",
+            "Boş ampulu istifadə olunmuş materialları yığmaq üçün ləyənə atın (güclü təsirli və narkotik təsirə malik dərman preparatları istisna olmaqla).",
+            "Şprisi steril ləyənə qoyun, steril ləyənə ən az 4 ədəd steril salfet qoyun.",
+            "Xəstəyə uyğun vəziyyət verin (oturaq və ya uzanmış), hər iki qoluna baxın, sizə uyğun venaları seçin. Punksiya ediləcək venanı dəqiqləşdirdikdən sonra xəstənin qoluna rahat vəziyyət verin. Artıq dəqiqləşdirilmiş nahiyənin altına müşəmbəli yastıqca qoyun, nəbzi yoxlayın.",
+            "Bazunun orta 1/3-nə rezin turna qoyun (steril salfetin üzərinə), turnanı arterial qan axınına mane olmayacaq, venoz qan axınını isə saxlayacaq şəkildə bağlayın.",
+            "Xəstəyə bir neçə dəfə əlini yumub-açmağı (əl venalarının qanla daha yaxşı dolması üçün) və əlini yumruq kimi büküb saxlamalı olduğunu söyləyin, sizin komandanızı gözləməsini tapşırın.",
+            "Təyin edilmiş, daha yaxşı dolğunluqda olan venanı palpasiya edin, spirtli steril salfetlə iynə vurulacaq nahiyəni əvvəlcə geniş, daha sonra isə bilavasitə iynə vurulacaq yeri aşağıdan yuxarıya doğru silin. Sol əllə punksiya sahəsinin dərisini özünə tərəf və bir qədər yana çəkmək lazımdır.",
+            "Venaya giriləcək sahənin 1 sm altından, əvvəlcə venaya paralel 30-45° bucaq altında dəriyə girdikdən sonra, 15°-dərəcəli bucaq altında venaya girin. Şprisi sağ əldə tutaraq, şəhadət barmağı iynənin konyulasının üstünə qoyun, iynənin uc kəsiyi yuxarı olmaq şərtilə səthə paralel, dərini və venanı deşin (bir momentli və iki momentli) və iynənin 1/3 hissəsini venaya yeridin. Bu zaman sanki boşluğa düşmə hissi yaranır və ya şprisdə qan görünür.",
+            "Porşeni özünüzə elə çəkin ki, porşenin silindrində qan görünsün.",
+            "Turnanı açın, xəstədən əlini açmağı xahiş edin, iynənin venada olduğuna əmin olmaq üçün porşeni bir dəfə də özünüzə doğru geriyə çəkin.",
+            "Şprisin vəziyyətini dəyişmədən dərmanı yavaş-yavaş yeridin.",
+            "İnyeksiya yerinə steril salfet və ya steril pambıq qoyun, basın və iynəni eyni bucaq altında sürətlə venadan çıxarın.",
+            "Pasiyentə əlini dirsək oynağında bükməyi tapşırın, iynə yerində pambığı bir neçə dəqiqə saxlayın.",
+            "Xəstədən özünü necə hiss etdiyini soruşun, inyeksiyaya qarşı reaksiyasının olub-olmadığını diqqət edin, hər hansı reaksiya baş verdikdə mütləq həkimi çağırın.",
+            "İstifadə olunmuş materialları xüsusi zibil qutusuna atın.",
+            "Əlcəkləri çıxarın.",
+            "Əllərinizi yuyun."
+          ]
+        },
+        {
+          "tip": "h",
+          "metn": "Venadaxili inyeksiyanın icra edilməsi zamanı baş verə biləcək ağırlaşmalar"
+        },
+        {
+          "tip": "ul",
+          "maddeler": [
+            "Kövrək venaların anatomik xüsusiyyətlərindən biridir. Vizual və palpator olaraq kövrək (tez qırılan, partlayan) venalar adi venalardan heç nə ilə fərqlənmir. Punksiyanı çətinləşdirir, iynənin venaya normal, düzgün daxil olmasına baxmayaraq hemotoma qısa bir vaxtda əmələ gəlir.",
+            "İynənin venada fiksasiya texnikasının pozulması da ağırlaşmaya səbəb ola bilər. Zəif təsbİt olunmuş iynə damara əlavə travma verir, bu adətən yaşlı adamlarda daha çox rast gəlinir. Bu halda venaya dərmanın yeridilməsi dayandırılır və başqa vena punksiya edilir. Hemotoma olan sahəyə kip sarğı qoyulur.",
+            "Bəzən məhlul venaya yox, dərialtı toxumaya daxil olur. Bəzi hallarda iynə venanı deşib keçir, belə olduqda məhlul həm venaya, həm də dərialtı toxumaya düşür.",
+            "Pasiyentdə periferik və mərkəzi qan dövranı pozğunluğu olduqda damarlar yapıxdığından venaların punksiyası çox çətinliklə yerinə yetirilir. Hər hansı bir ağırlaşma baş verdikdə dərhal həkimə müraciət etmək lazımdır."
+          ]
+        },
+        {
+          "tip": "h",
+          "metn": "Venapunksiya növləri"
+        },
+        {
+          "tip": "p",
+          "metn": "Bir momentli venapunksiya zamanı dəri və vena divarı eyni anda deşilir, iynə venanın mənfəzinə 5-10 mm dərinliyə yeridilir. İki momentli venapunksiya zamanı əvvəlcə venanın üstündəki dəri deşilir, sonra iynə venanın mənfəzinə 5-10 mm dərinliyə yeridilir. Qan göründükdə iynə 5-10 mm dərinliyə yeridilir."
+        }
+      ],
+      "sekiller": [
+        {
+          "src": "/skills/vena-daxili-inyeksiya.svg",
+          "alt": "Vena daxili inyeksiya texnikası sxemi",
+          "izah": "Şəkil 5. Venoz turna, venaya 15–30° bucaqla giriş və əsas texnika qaydaları."
+        }
+      ]
+    },
+    {
+      "slug": "derinici-inyeksiya",
+      "nomre": "Mövzu 6",
+      "basliq": "Dəriniçi inyeksiyanın icra edilmə texnikası",
+      "qisa": "Məqsəd, nahiyələr, ləvazimat, manipulyasiyaya hazırlıq və 14 addımlıq icra texnikası (18.11.2014 əlavəsi).",
+      "menbe": "səhifə 153–156",
+      "bloklar": [
+        {
+          "tip": "p",
+          "metn": "18.11.2014-cü il tarixində əlavə olunmuşdur. Müxtəlif uzunluqda iynələrlə (5 mm, 8 mm, 12,7 mm) inyeksiyanın aparılma texnikası. Həkim tərəfindən təyin edilmiş dəriniçi inyeksiya çox vaxt dərman və ya allergik sınaq aparmaq məqsədi daşıyır. Amma bəzən dəriniçinə dərman maddələri də yeridilir."
+        },
+        {
+          "tip": "table",
+          "cedvel": [
+            [
+              "Məqsəd",
+              "Diaqnostik (tuberkulin testi, müxtəlif maddələrə qarşı allergik reaksiyanın aşkar edilməsi və s.); ağrısızlaşdırma; müalicəvi"
+            ],
+            [
+              "Göstəriş",
+              "Həkim təyin edir"
+            ],
+            [
+              "Yeridilmə nahiyələri",
+              "Saidin daxili səthinin orta üçdə biri (diaqnostik məqsədlə); bədənin istənilən nahiyəsi (ağrısızlaşdırma məqsədilə)"
+            ]
+          ]
+        },
+        {
+          "tip": "ul",
+          "basliq": "Dəriniçi inyeksiya bədənin aşağıdakı nahiyələrinə vurula bilər",
+          "maddeler": [
+            "Saidin daxili səthinin orta üçdə biri",
+            "Bazunun xarici səthinin orta üçdə biri",
+            "Budun ön-yan səthi",
+            "Kürəkaltı nahiyə",
+            "Qarnın yan səthi"
+          ]
+        },
+        {
+          "tip": "ol",
+          "basliq": "Ləvazimat",
+          "maddeler": [
+            "Sabun, fərdi dəsmal",
+            "Əlcək, maska",
+            "Dərman ampulu, ampul kəsən",
+            "Steril salfetlə örtülmüş steril ləyən və pinset, işlənmiş materialları yığmaq üçün ləyən",
+            "Həcmi 1 ml olan birdəfəlik şpris",
+            "70% spirtli pambıq kürəciklər",
+            "Dəri antiseptiki (Lizərin və s.)",
+            "“Anti-HIV” dərman qutusu",
+            "Dezinfeksiyaedici məhlullar (3% xloramin məhlulu, 5% xloramin məhlulu)"
+          ]
+        },
+        {
+          "tip": "ol",
+          "basliq": "Manipulyasiyaya hazırlıq",
+          "maddeler": [
+            "Xəstəyə manipulyasiyanın gedişatını izah edin, manipulyasiyanın yetirilməsi üçün xəstənin razılığını alın.",
+            "Əlləri gigiyena qaydalarına uyğun olaraq yuyun.",
+            "Xəstəyə rahat vəziyyət almağı təklif edin (oturmaq, uzanmaq)."
+          ]
+        },
+        {
+          "tip": "p",
+          "metn": "Dəriniçi inyeksiya aparılan zaman pasiyentin vəziyyətindən və inyeksiya sahəsindən asılı olaraq pasiyent otura, dura və ya uzana bilər. Xəstənin dərisi bir az qurumalıdır ki, inyeksiya yerinə spirtin düşməsi baş verməsin. Dəriniçi sınaqları yerinə yetirən zaman bu yalançı və ya şübhəli nəticələrin alınmasına səbəb ola bilər."
+        },
+        {
+          "tip": "ol",
+          "basliq": "Dəriniçi inyeksiyanın aparılma texnikası",
+          "maddeler": [
+            "Şprisin yararlıq tarixini və hermetikliyini yoxlayın. Qablaşdırmanı açıb şprisi yığın və steril ləyənə qoyun.",
+            "Dərmanın yararlıq müddətini, adını, fiziki xüsusiyyətlərini, dozasını yoxlayın. Təyinat vərəqi ilə tutuşdurun.",
+            "Steril pinsetlə iki spirtli pambıq kürəcik götürün, ampulun boynunu silin, ampulu kəsin.",
+            "Şprisə lazımi miqdarda dərmanı yığın, içərisindəki havanı çıxarıb steril ləyənə qoyun.",
+            "Əlcəkləri geyinin və 70%-li spirtlə kürəciklərlə əlcək geyindiyiniz əllərinizi silin, kürəcikləri işlənmiş materiallar olan ləyənə atın.",
+            "Steril pinsetlə iki pambıq kürəciyi çıxarıb steril ləyənə qoyun.",
+            "Birinci kürəciklə mərkəzdən kənar istiqamətdə və ya (aşağıdan yuxarı) böyük dəri sahəsini silin, ikinci kürəciklə isə bilavasitə punksiya sahəsini silin və spirtin qurumasını gözləyin.",
+            "Kürəcikləri işlənmiş materiallar üçün olan ləyənə atın.",
+            "Sağ əllə iynəli şprisi götürün, sol əllə pasiyentin said nahiyəsinin xarici səthini tutun (aşağıdan) və dərini fiksə edin.",
+            "İynənin kəsiyini dəriyə paralel olaraq yuxarı tutmaq şərti ilə dəriyə ancaq iynənin ucunu yeridin.",
+            "İkinci barmaqla iynəni dəriyə sıxmaqla fiksə edin.",
+            "Sol əllə porşeni tutun və porşenə təzyiq etməklə dərman vasitəsini yeridin.",
+            "İnyeksiya sahəsindən iynəni basmadan çıxarın.",
+            "Xəstənin özünü yaxşı hiss etməsinə əmin olun."
+          ]
+        }
+      ],
+      "sekiller": [
+        {
+          "src": "/skills/derinici-inyeksiya.svg",
+          "alt": "Dəriniçi inyeksiya texnikası sxemi",
+          "izah": "Şəkil 6. Dərinin derma qatına 5–15° bucaqla yeridilmə, qabarcıq və iynə uzunluqları."
+        }
+      ]
+    }
+  ]
+}

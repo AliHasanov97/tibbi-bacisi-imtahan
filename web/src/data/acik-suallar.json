@@ -1,0 +1,1064 @@
+{
+ "basliq": "Tibbi bacısı ixtisası üzrə yeni nümunəvi suallar (açıq suallar)",
+ "qeyd": "25.01.2014-cü il tarixində əlavə olunub. Səhifə 127–140. Kitabda 12 nömrəli sual buraxılıb.",
+ "sual_sayi": 151,
+ "suallar": [
+  {
+   "id": 1,
+   "nomre": 1,
+   "sual": "Həll edilmiş BCJ, qızılca, məxmərək, parotit vaksinlərinin istifadə müddəti maksimum nə qədərdir?",
+   "cavab": "BCJ, qızılca, məxmərək, parotit vaksinlərini həll etdikdən sonra +2 +8 temperaturda 6 saatdan çox olmamaq şərti ilə soyuducuda saxlamaq olar, sonra məhv edilməlidir.",
+   "menbe": "səhifə 127"
+  },
+  {
+   "id": 2,
+   "nomre": 2,
+   "sual": "İmmun çatışmazlığı virusuna yoluxmuş uşaqlarda hansı yaşda qızılca əleyhinə peyvəndin aparılması düzgündür?",
+   "cavab": "İmmun çatışmazlığı virusuna yoluxmuş uşaqların immunobioloji müqaviməti çox aşağı olduğuna görə belə uşaqlara qızılcaya qarşı vaksini heç vaxt vurmaq olmaz.",
+   "menbe": "səhifə 127"
+  },
+  {
+   "id": 3,
+   "nomre": 3,
+   "sual": "Cansız vaksinlərin yeridilməsindən sonra hansı yerli reaksiya müşahidə olunur?",
+   "cavab": "Cansız vaksinlərlə vaksinasiyadan sonra bəzən uşaqlarda yüngül reaksiyalar inyeksiya yerində ağrı və şişkinlik baş verir. Bu əlamətlər 2-3 günə keçib gedir.",
+   "menbe": "səhifə 127"
+  },
+  {
+   "id": 4,
+   "nomre": 4,
+   "sual": "Uşaqda qlomerulonefritin yaranmasına səbəb olan xəstəlik hansıdır?",
+   "cavab": "Qlomerulonefrit zamanı mikrobun toksini qana keçərək böyrək toxumasına təsir edir – nəticədə qlomerulonefrit yaranır. Angina və skarlatinanın törədiciləri isə β-hemolitik streptokokklardır.",
+   "menbe": "səhifə 127"
+  },
+  {
+   "id": 5,
+   "nomre": 5,
+   "sual": "Pielonefrit xəstəliyi olan uşağın qidası necə olmalıdır?",
+   "cavab": "Pielonefrit – böyrək ləyəni və toxumasının iltihabıdır. Xəstəlik zamanı sidik ifrazı pozulur, ödem müşahidə olunur. Sidikdə zülal tapılır. Bədən zülal itirdiyinə görə belə xəstələrə zülalla zəngin qidalar verilməlidir.",
+   "menbe": "səhifə 127"
+  },
+  {
+   "id": 6,
+   "nomre": 6,
+   "sual": "Hemofiliyanın ən xarakter əlaməti nədir?",
+   "cavab": "Hemofiliya qanda laxtalanma amillərinin (VIII-IX-XI) çatışmazlığı nəticəsində qarşılıqlı çətin alınan qanaxma ilə özünü biruzə verən irsi qan xəstəliyidir. Əsas əlaməti qanaxmadır.",
+   "menbe": "səhifə 127"
+  },
+  {
+   "id": 7,
+   "nomre": 7,
+   "sual": "Qlomerulonefrit zamanı Zimnitski sınağının aparılmasında məqsəd nədir?",
+   "cavab": "Qlomerulonefrit böyrək toxumasının iltihabi xəstəliyidir. Xəstəlik zamanı sidik ifrazı azalır. Sifətdə ödem əmələ gəlir, sidikdə zülal tapılır. Xəstəyə dəqiq diaqnoz qoymaq üçün bir sıra sınaqlardan istifadə edilir. Onlardan ən dəqiqi Zimnitski sınağıdır.",
+   "menbe": "səhifə 127"
+  },
+  {
+   "id": 8,
+   "nomre": 8,
+   "sual": "Anus ətrafında qaşınma hansı qurd xəstəliyi üçün xarakterikdir?",
+   "cavab": "Anus ətrafında qaşınma bizquyruq qurdların törətdiyi Enterobioz üçün xarakterikdir. Çünki bu qurdlar anus ətrafında yumurta qoyur və bu da qaşınmaya səbəb olur.",
+   "menbe": "səhifə 127"
+  },
+  {
+   "id": 9,
+   "nomre": 9,
+   "sual": "Difteriya xəstəliyi hansı yolla yayılır?",
+   "cavab": "Difteriya xəstəliyi yoluxucu xəstəlikdir. Xəstəliyin törədicisi Löffler çöpləridir. Hava-damcı yolu ilə yayılır, daxil olduğu yerdə fibrinoz iltihab əmələ gətirir.",
+   "menbe": "səhifə 127"
+  },
+  {
+   "id": 10,
+   "nomre": 10,
+   "sual": "Difteriya xəstəliyi zamanı uşaqlarda hansı əlamət baş verir?",
+   "cavab": "Difteriya xəstəliyi olan uşaqlarda tədricən tənəffüsün çətinləşməsi, uzaqdan eşidilən səsli tənəffüs, sianoz, tərləmə, taxikardiya əlamətləri baş verir. İntoksikasiya əlamətləri artır və yardım edilməzsə qırtlağın stenozu nəticəsində həqiqi inaq baş verir.",
+   "menbe": "səhifə 127"
+  },
+  {
+   "id": 11,
+   "nomre": 11,
+   "sual": "Su çiçəyi zamanı səpkilər hansı xarakterdə olur?",
+   "cavab": "Su çiçəyi yoluxucu xəstəlik olub, səpkilərin xarakterinə görə fərqlənir. Təzə səpkilər papula şəklində, əvvəlki səpkilər isə vezikula və qabıqlanma formasında olur. Ona görə də polimorfizm adlanır.",
+   "menbe": "səhifə 127–128"
+  },
+  {
+   "id": 12,
+   "nomre": 13,
+   "sual": "Bağırsaq infeksiyasına yoluxmuş uşağın müalicəsi zamanı ilk tədbir nədir?",
+   "cavab": "Bağırsaq infeksiyaları mədə-bağırsaq sisteminin selikli qişasını zədələyib intoksikasiya yaradır. Bu səbəbdən də ilkin olaraq Çay-su fasiləsi və müalicəvi qida təyin edilir.",
+   "menbe": "səhifə 128"
+  },
+  {
+   "id": 13,
+   "nomre": 14,
+   "sual": "Eksudativ kataral diatezli uşaqlarda hansı əlamətlər olur?",
+   "cavab": "Eksudativ-kataral diatez bir sindrom olaraq irsi xarakter daşıyır. Uşaqlarda bəzən qidalara qarşı allergiya baş verir. Nəticədə uşağın dəri və selikli qişalarında zədələnmələr baş verir. Belə uşaqlara allergiya törədən qidalar verilməməli, qida rejiminə düzgün riayət edilməlidir.",
+   "menbe": "səhifə 128"
+  },
+  {
+   "id": 14,
+   "nomre": 15,
+   "sual": "Raxitin hansı dövründə vegetativ sinir sisteminin pozğunluğu baş verir?",
+   "cavab": "Raxit uşaqlar arasında ən çox rast gələn xəstəlikdir. Xəstəlik orqanizmdə D vitaminin çatışmazlığı nəticəsində baş verir. Xəstəliyin başlanğıc dövründə uşaqda narahatlıq başlayır. Uşaq ağlağan olur, yuxusu pozulur, çox tərləmə və qaşınma baş verir. Uşaq başını yastığa sürtdüyü üçün ənsə nahiyyəsinin tükləri tökülür.",
+   "menbe": "səhifə 128"
+  },
+  {
+   "id": 15,
+   "nomre": 16,
+   "sual": "“Raxit bilərzikləri”, “toyuq döş qəfəsi”, “kraniotabes” raxit xəstəliyinin hansı dövründə əmələ gəlir?",
+   "cavab": "Raxitin kəskin dövründə uşaq fiziki və psixomotor inkişafdan geri qalır, tərlilik artır. Uşaqda zəiflik və tez yorulma olur, skeletdə dəyişikliklər meydana çıxır. Skeletdə baş verən bu dəyişikliklər raxit bilərzikləri, toyuq döş qəfəsi və kraniotabes adlanır.",
+   "menbe": "səhifə 128"
+  },
+  {
+   "id": 16,
+   "nomre": 17,
+   "sual": "Uşaqlarda hansı helmint xolesistitin əmələ gəlməsinə səbəb olur?",
+   "cavab": "Lyambliyalar 12 barmaq bağırsaqda və nazik bağırsağın yuxarı hissəsində yaşayır. Öd yollarının diskineziyasını əmələ gətirir və xolesistitin yaranmasına səbəb olur.",
+   "menbe": "səhifə 128"
+  },
+  {
+   "id": 17,
+   "nomre": 18,
+   "sual": "Spazmofiliyanın profilaktikası necə aparılır?",
+   "cavab": "Spazmofiliya xəstəliyinin qarşısını almaq üçün profilaktik tədbirlər aparılmalıdır. İlk növbədə raxitin profilaktikası və müalicəsi düzgün aparılmalı, uşağın qida rejimi düzgün qurulmalıdır.",
+   "menbe": "səhifə 128"
+  },
+  {
+   "id": 18,
+   "nomre": 19,
+   "sual": "Uşaqlarda bronxial astma tutması zamanı hansı preparatdan istifadə etmək olar?",
+   "cavab": "Bronxial astma xəstəliyinin tutmaları zamanı xəstənin vəziyyəti ağırlaşır. Öskürək əziyyətverici, səsli olur, xəstə döş qəfəsində ağrı hiss edir, təngnəfəslik yaranır. Bu zaman eufillin, efedrin və digər preparatlardan istifadə edərək xəstənin vəziyyətini yaxşılaşdırmaq lazımdır.",
+   "menbe": "səhifə 128"
+  },
+  {
+   "id": 19,
+   "nomre": 20,
+   "sual": "Uşaqlarda plevrit hansı əlamətlərlə xarakterizə olunur?",
+   "cavab": "Uşaqlar arasında plevritə bütün yaş dövrlərində rast gəlinir. Plevra boşluğuna maye və irin yığıldığına görə hərarət yüksəlir, dərindən nəfəs aldıqda, nəfəs verdikdə, uşaq öskürdükdə şiddətli ağrı əmələ gəlir.",
+   "menbe": "səhifə 128"
+  },
+  {
+   "id": 20,
+   "nomre": 21,
+   "sual": "Uşaqlarda anadangəlmə ürək qüsurlarının yaranmasına səbəb nədir?",
+   "cavab": "Anadangəlmə ürək qüsurları yenidoğulmuşlar arasında təsadüf edilən inkişaf anomaliyaları arasında geniş yer tutur. Əsas səbəblərdən biri bətnxədaxili infeksiyalardır.",
+   "menbe": "səhifə 128"
+  },
+  {
+   "id": 21,
+   "nomre": 22,
+   "sual": "Uşaqlarda lyambliozun müalicəsində hansı preparat işlədilir?",
+   "cavab": "Lyambliyalar 12 barmaq bağırsaqda və nazik bağırsağın yuxarı hissəsində yaşayır. Uşağın qarnında, əsasən göbək ətrafında tutma şəklində ağrılar, ürəkbulanma, bəzən qusma olur. Xəstəliyin müalicəsində furazolidondan istifadə olunur.",
+   "menbe": "səhifə 128"
+  },
+  {
+   "id": 22,
+   "nomre": 23,
+   "sual": "Uşaqlarda larinqotraxeitin əlamətləri necə başlayır?",
+   "cavab": "Larinqotraxeit qırtlaq və nəfəs borusunun selikli qişasının iltihabi prosesidir. İltihabi proses nəticəsində ödem baş verir, uşağın səsi xırıltılı olur, bəzən batır. Tədricən tənəffüs çətinləşir, boğulma da baş verə bilər.",
+   "menbe": "səhifə 129"
+  },
+  {
+   "id": 23,
+   "nomre": 24,
+   "sual": "Uşaqlarda kəskin bronxitin müalicəsində hansı preparatlar işlədilir?",
+   "cavab": "Uşaqlarda kəskin bronxit zamanı bronxların selikli qişası şişir, selik ifrazı artır. Belə xəstələrdə bəlğəmli öskürək olur, hərarət qalxır və təngnəfəslik baş verir. Müalicə zamanı antibiotiklərdən, bəlğəmgətiricilərdən və hərarətsalıcı preparatlardan istifadə olunur.",
+   "menbe": "səhifə 129"
+  },
+  {
+   "id": 24,
+   "nomre": 25,
+   "sual": "Uşaqlarda sadə diarreyayanın (dispepsiya) əmələ gəlmə səbəbi nədir?",
+   "cavab": "Sadə diarreya kəskin həzm pozğunluğudur. Uşağın qida rejimi düzgün qurulmadıqda, onu çox yedizdirdikdə, suyu az verdikdə baş verir. Uşaqda qusma və ishal olur. Düzgün qulluq nəticəsində xəstə tez sağalır.",
+   "menbe": "səhifə 129"
+  },
+  {
+   "id": 25,
+   "nomre": 26,
+   "sual": "Uşaqlarda toksik diarreya (dispepsiya) zamanı çay-su fasiləsi neçə saat təyin olunur?",
+   "cavab": "Uşaqlarda toksik diarreya zamanı infeksiyaların toksinləri əmələ gətirdiyi üçün arasıkəsilməz qusma və ishal olur. Nəticədə orqanizmdə susuzluq (eksikoz) və toksinlərin təsirindən toksikoz əlamətləri baş verir. Bu vəziyyətdə uşağa kömək etmək məqsədilə 24 saat çay-su fasiləsi təyin edilir.",
+   "menbe": "səhifə 129"
+  },
+  {
+   "id": 26,
+   "nomre": 27,
+   "sual": "Ensefalopatiyalı uşaqda qıcolmanın qarşısını almaq üçün hansı preparat istifadə edilə bilər?",
+   "cavab": "Ensefalopatiya mərkəzi sinir sisteminin və beyin toxumasının zədələnməsidir. Müalicəsi erkən aparılmalı və kompleksli olmalıdır. Orqanizmin müqavimətini artırmaq üçün vitaminlər təyin edilir. Qıcolmanın qarşısını almaq üçün isə uşağa fenobarbital verilir.",
+   "menbe": "səhifə 129"
+  },
+  {
+   "id": 27,
+   "nomre": 28,
+   "sual": "Duodenal zondlama zamanı A, B, C porsiyası nəyi bildirir?",
+   "cavab": "Duodenal zondlama zamanı 3 porsiya öd alınır. Duodenal öd A porsiyası, öd kisəsindən alınan öd B porsiyası, qaraciyər öd yollarından alınan öd isə C porsiyası adlanır.",
+   "menbe": "səhifə 129"
+  },
+  {
+   "id": 28,
+   "nomre": 29,
+   "sual": "Uşaqlarda Hemofiliya xəstəliyini başqa xəstəliklərdən necə fərqləndirmək olar?",
+   "cavab": "Hemofiliyalı xəstələri başqa xəstəliklərdən fərqli olaraq zədələnmədən qorumaq lazımdır. Çünki belə uşaqlar zədələnərkən bədənində göyərmələr baş verir, bu isə qanaxmaya səbəb olur. Belə uşaqlardan müayinə üçün qan götürdükdə qanaxma baş verir.",
+   "menbe": "səhifə 129"
+  },
+  {
+   "id": 29,
+   "nomre": 30,
+   "sual": "Hemofiliyalı uşaq kim tərəfindən daim nəzarətdə saxlanılmalıdır?",
+   "cavab": "Hemofiliya ilə xəstə olan uşaqlar daim müalicə almalıdır. Belə uşaqlar dispanser qeydiyyata götürülməli və daim hematoloqun nəzarətində olmalıdır.",
+   "menbe": "səhifə 129"
+  },
+  {
+   "id": 30,
+   "nomre": 31,
+   "sual": "Uşaqlara hansı xəstəlik zamanı əlillik verilir?",
+   "cavab": "Hemofiliya irsi xəstəlik olub, tez-tez təkrarlanan və ağır gedişli qanaxmalarla davam edən bir xəstəlikdir. Belə xəstələrə daim qan köçürmək lazım gəlir. Belə xəstələrə əlillik verilir.",
+   "menbe": "səhifə 129"
+  },
+  {
+   "id": 31,
+   "nomre": 32,
+   "sual": "Yenidoğulmuşda sepsisin olduğuna şübhə olarsa tibb bacısının taktikası necə olmalıdır?",
+   "cavab": "Yenidoğulmuşlarda sepsis ağır gedişə malik olur, immun sistemi zəiflədir. Əgər tibb bacısı uşaqda sepsis olduğundan şübhələnərsə həkim çağırmalı və xəstəni stasionara köçürmək üçün hazırlamalıdır.",
+   "menbe": "səhifə 129"
+  },
+  {
+   "id": 32,
+   "nomre": 33,
+   "sual": "Uşaqda kəskin qarın sindromu olarsa tibb bacısı nə etməlidir?",
+   "cavab": "Kəskin qarın sindromu müxtəlif səbəblərdən – qarın boşluğu orqanlarının zədələnməsi, iltihabi xəstəliklər və s. nəticəsində baş verə bilər. Tibb bacısı xəstənin qarın nahiyəsinə soyuq qoyaraq təcili hospitalizasiya etməlidir.",
+   "menbe": "səhifə 129"
+  },
+  {
+   "id": 33,
+   "nomre": 34,
+   "sual": "Uşaqlarda revmatizm residivinin qarşısını almaq üçün tibb bacısı ilk növbədə nəyi məsləhət görməlidir?",
+   "cavab": "Revmatizm xəstəliyinin törədicisi olan streptokokklar badamcıqlarda məskunlaşaraq, uşaqda tez-tez anginanın əmələ gəlməsinə səbəb olur. Bu isə öz növbəsində revmatizmin yaranmasına səbəb olur. Bu səbəbdən residivin qarşısını almaq üçün badamcıqların və digər infeksiya mənbəyinin sanasiyası aparılmalıdır.",
+   "menbe": "səhifə 130"
+  },
+  {
+   "id": 34,
+   "nomre": 35,
+   "sual": "Dizenteriya xəstəliyi olan uşaq nədən şikayət edir?",
+   "cavab": "Dizenteriya xəstəliyi ilə 3 yaşa qədər uşaqlar daha çox xəstələnir. Xəstədə intoksikasiya əlamətləri və kolikit sindrom olur. Nəcis ifrazı sutkada 10 dəfə və daha çox olur. Xəstə uşaq qarnının aşağı hissəsində sancı şəkilli ağrı tutmalarından şikayət edir.",
+   "menbe": "səhifə 130"
+  },
+  {
+   "id": 35,
+   "nomre": 36,
+   "sual": "Yenidoğulmuşlar şöbəsində xəstəxanadaxili salmonelloz xəstəliyinin infeksiya mənbəyi hansıdır?",
+   "cavab": "Salmonelloz xəstəliyini salmonella növündən olan bakteriyalar törədir. Xəstəliyin infeksiya mənbəyi xəstə insan və bakteriya gəzdirənlərdir. Xəstəxana daxilində uşaqlar bu xəstəliyə bakteriya gəzdirənlərin və tibb bacısının əllərindən yoluxur.",
+   "menbe": "səhifə 130"
+  },
+  {
+   "id": 36,
+   "nomre": 37,
+   "sual": "Uşağın 2 yaşı var, qriplə xəstələnib. Uşaq öskürür, öskürəklə yanaşı xırıltı və fit verici nəfəsvemə müşahidə edilir. Xəstəyə hansı ilkin diaqnozu qoymaq olar?",
+   "cavab": "Obstruktiv bronxitə daha çox kiçik yaşlı uşaqlar arasında rast gəlinir. Xəstəlik rinit, faringit, qrip əlamətləri ilə başlayır. Öskürəklə yanaşı ağciyərlərdə xırıltılar baş verir. Hərdənbir nəfəsvemə zamanı fitverici tənəffüs olur.",
+   "menbe": "səhifə 130"
+  },
+  {
+   "id": 37,
+   "nomre": 38,
+   "sual": "10 günlük yenidoğulmuşun göbək yarasından irinli ifrazat gəlir. Uşaq döşü zəif götürür. Hərarəti 38-39⁰-dir. Göbək ətrafında qızartı və şişkinlik var. Nədən şübhələnmək olar?",
+   "cavab": "Yuxarıdakı əlamətlər uşaqda omfəlitin baş verdiyini göstərir. Omfalit göbəyin iltihabıdır. Bu göbəyə düzgün və gigiyenik qulluq edilmədikdə əmələ gəlir. Ona görə göbəyə qulluq edərkən aseptika və antiseptika qaydalarına ciddi əməl edilməlidir.",
+   "menbe": "səhifə 130"
+  },
+  {
+   "id": 38,
+   "nomre": 39,
+   "sual": "Uşaq 7 aylıqdır, inək südü, mannı sıyığı ilə qidalanır. 3200 qr. çəki ilə doğulub hazırda 6000 qramdır, oturmur, dişləri yoxdur. Boynunu 3 aylıqdan duz tutur, döş qəfəsi bir qədər batıqdır. Hansı xəstəlikdən şübhələnmək olar?",
+   "cavab": "Uşaq süni qidalanıb, çəkisi pis artıb, döş qəfəsi batıqdır, dişi yoxdur. Boynunu gec saxlayıb və s. Bunlar raxitə məxsus əlamətlərdir.",
+   "menbe": "səhifə 130"
+  },
+  {
+   "id": 39,
+   "nomre": 40,
+   "sual": "Uşağın 1 yaşı var. Hərarəti 38⁰ C-dir. Tez-tez selikli-qanlı nəcis ifraz edir. Uşaqda teneznlər var. Dəri avazımış, əzələ tonusu azalmış, ümumi arıqlama görünür. Hansı xəstəliyin olmasından şübhələnmək olar?",
+   "cavab": "Selik-qanlı nəcis ifrazı və teneznlər (gücənmə) dizenteriya infeksiyasına xas olan əlamətdir.",
+   "menbe": "səhifə 130"
+  },
+  {
+   "id": 40,
+   "nomre": 41,
+   "sual": "5 aylıq uşaqdır. Hərarəti 39⁰ C-dir. Tənəffüsü çətinləşib, ağız-burun ətrafında göyərmə var, dəri solğundur, ağciyər üzərində quru və yaş xırıltılar eşidilir. İlk növbədə hansı xəstəlikdən şübhələnmək olar?",
+   "cavab": "Hərarət, təngnəfəslik, öskürək, ağız-burun ətrafında sianoz, ağciyərlər üzərində xırıltılar pnevmoniya üçün xarakterikdir.",
+   "menbe": "səhifə 130"
+  },
+  {
+   "id": 41,
+   "nomre": 42,
+   "sual": "Uşaq 3 günlükdür. 2000 qr çəki ilə doğulub. Anadangəlmə refleksləri zəifdir, döşü tuta bilmir. Dərisi sianozlu və tüklüdür, Dərialtı piy qatı sifət və ətraflarda azdır. Bu uşaq haqqında aşağıdakı fikirlərdən hansı doğrudur?",
+   "cavab": "Yuxarıda qeyd edilən əlamətlər çəki azlığı, reflekslərin zəifliyi, dərinin sianozlu və tüklü olması və s vaxtından əvvəl doğulmuş uşağa aiddir.",
+   "menbe": "səhifə 130"
+  },
+  {
+   "id": 42,
+   "nomre": 43,
+   "sual": "5 aylıq uşağın boyu və çəkisi nə qədər olmalıdır?",
+   "cavab": "Birinci yarımilldə çəkinin aylıq artımı 600 qr, boyun artımı isə hər kvartala 6-7 sm təşkil edir. Buna əsasən 5 aylıq uşağın çəkisi 6500-6600 qr, boyu isə 60-65 sm olmalıdır.",
+   "menbe": "səhifə 130"
+  },
+  {
+   "id": 43,
+   "nomre": 44,
+   "sual": "Qəbula 9 yaşlı uşaq gətirilib. Uşaq ürək bulanma, iştahsızlıq və qarında ağrıdan şikayət edir. Yuxusu pozulub, əsəbidir, gecələr ağzından su gəlir. Bu zaman uşaqda nədən şübhələnmək olar?",
+   "cavab": "Yuxarıda qeyd edilən əlamətlər helmintoza məxsusdur.",
+   "menbe": "səhifə 131"
+  },
+  {
+   "id": 44,
+   "nomre": 45,
+   "sual": "Qəbula 7 yaşlı uşaq gətirilib, sifətin dərisi solğundur, göz qapaqları şişkindir. Sidik ifrazı azalıb. Ananın dediyinə görə sidiyi bulanıqdır, uşağın iştahası pisdir, ürək bulanma və baş ağrısı var. A/T yüksəlib. Hansı xəstəlikdən şübhələnmək olar?",
+   "cavab": "7 yaşlı uşaqda müşahidə edilən bu əlamətlər qlomerulonefrit xəstəliyinin əlamətləridir.",
+   "menbe": "səhifə 131"
+  },
+  {
+   "id": 45,
+   "nomre": 46,
+   "sual": "Uşağın 8 yaşı var. Ananın dediyinə görə uşağın iştahası pisdir, tez yorulur, nəcisi rəngsizləşib, sidiyi tündləşib. Müayinədə dəridə sarılıq görünür, qaraciyər 3 sm böyüyüb. Hansı xəstəlikdən şübhələnmək olar?",
+   "cavab": "Uşaqda olan əlamətlər – dərinin saralması, qaraciyər böyüməsi, sidik və nəcisdəki dəyişiklik virus hepatitinin əlamətləridir.",
+   "menbe": "səhifə 131"
+  },
+  {
+   "id": 46,
+   "nomre": 47,
+   "sual": "Uşaq 3 aylıqdır. Hər gün uşaqda qaytarma və qusma olur. Uşaq ana südü ilə qidalanır. Çəkisi 3650 qrdır (doğulanda çəkisi 3600 qr). Belə bir vəziyyətin yaranmasının səbəbi nədir?",
+   "cavab": "Qusma və qaytarma uşağın 2-3 həftəliyindən baş verir. Uşaq yedizdirildikdən sonra fəvvarə şəklində qusma baş verir. Belə hal təkrarlandıqda uşaq çəkisini itirir. Hipotrofiya baş verir. Bu vəziyyət pilorostenoz adlanır. Müalicəsi cərrahi üsulladır.",
+   "menbe": "səhifə 131"
+  },
+  {
+   "id": 47,
+   "nomre": 48,
+   "sual": "Uşağın 7 yaşı var. Yağlı yeməkdən sonra ürəkbulanmadan, sağ qabırğaaltı nahiyədə ağrıdan şikayət edir. Hansı xəstəlikdən şübhələnmək olar?",
+   "cavab": "Yağlı yeməkdən sonra ürəkbulanma və sağ qabırğaaltı nahiyədə ağrı xolesistit üçün xarakterikdir. Xolesistit zamanı qaraciyərin öd ifraz etmə funksiyası pozulur. İfraz olunan ödün miqdarı azaldığına görə yağlı qidaların həzmi çətinləşir. Nəticədə xəstədə ürəkbulanma, sağ qabırğaaltı nahiyədə ağrı əmələ gəlir.",
+   "menbe": "səhifə 131"
+  },
+  {
+   "id": 48,
+   "nomre": 49,
+   "sual": "Qəbula 10 aylıq uşaq gətirilib. Ananın dediyinə görə iştahası, yuxusu pisdir, uşaqda dəri və selikli qişalar solğundur, əzələ tonusu zəifdir. Auskultasiyada ürəkdə sistolik küy eşidilir. Dəri və selikli qişalar qurudur, ağız bucaqlarında çatlar var.",
+   "cavab": "Yuxarıda göstərilən əlamətlər dəmir defisitli anemiya üçün xarakterdir.",
+   "menbe": "səhifə 131"
+  },
+  {
+   "id": 49,
+   "nomre": 50,
+   "sual": "Uşağın 6 yaşı var, 1 gün əvvəl xəstələnib. Boğazında ağrı var. Hərarət 38⁰C-dir. Dəridə nöqtəvari səpkilər var. Hansı xəstəlikdən şübhələnmək olar?",
+   "cavab": "Yuxarıda qeyd edilən əlamətlər skarlatina üçün xarakterdir.",
+   "menbe": "səhifə 131"
+  },
+  {
+   "id": 50,
+   "nomre": 51,
+   "sual": "Xəstəxanaya 5 aylıq uşaq gətirilib. Süni qidalanır. 3 gündür xəstədir. Sutkada 5-6 dəfə qusma, 8-10 dəfə sulu duru nəcis ifrazı olur. Hərarət 38⁰C. Uşağın vəziyyəti ağırdır, çəki 800 qr itirilib, əzələ tonusu və dərinin turqoru azalıb. Hansı xəstəlikdən şübhələnmək olar?",
+   "cavab": "Yuxarıda göstərilən əlamətlər toksik dispepsiyaya məxsus klinik əlamətlərdir.",
+   "menbe": "səhifə 131"
+  },
+  {
+   "id": 51,
+   "nomre": 52,
+   "sual": "Xəstəxanaya 10 yaşlı uşaq gətirilib. Huşu itib, nəbzin dəqiqəlik sayı 140, tənəffüsün dəqiqəlik sayı 35-dir. 3 gündür xəstədir. Xəstəlik qusma ilə başlayıb. Sidiyin müayinəsində şəkər və aseton tapılıb. Klinik diaqnoz aşağıdakılardan hansı ola bilər?",
+   "cavab": "Yuxarıda qeyd edilən əlamətlərdən məlum olur ki, uşaqda şəkərli diabet var. Hiperqlikemik koma qanda şəkərin miqdarının normadan yüksək olması nəticəsində əmələ gəlir. Bunun baş vermə səbəbi insulin çatışmazlığıdır. Məhz buna görə də ilk yardım olaraq insulin vurulmalıdır.",
+   "menbe": "səhifə 131"
+  },
+  {
+   "id": 52,
+   "nomre": 53,
+   "sual": "Uşaq 3 yaşındadır. Bağçaya gedir. Xəstəliyi kəskin başlayıb, hərarəti 38,5⁰C, qarnında ağrı var, 1 dəfə qusub. Uşaqda tez-tez selik və qanla qarışıq nəcis ifrazı var, uşaq narahatdır, gücənir, defekasiya ağrılıdır. Uşaq hansı xəstəlikdən əziyyət çəkir?",
+   "cavab": "Anamneza və şikayətlərinə görə: qarında ağrı, 1 dəfə qusma, tezləşmiş və selikli-qanlı nəcis ifrazı, gücənmə, narahatlıq və s. əlamətlərə əsasən dizenteriyanın olmasından şübhələnmək olar. Bu zaman xəstəni hospitalizasiya etmək lazımdır.",
+   "menbe": "səhifə 131–132"
+  },
+  {
+   "id": 53,
+   "nomre": 54,
+   "sual": "Ana 5 yaşlı uşağının bədənində səpkilər olduğundan şikayət edir. Uşaq bağçaya gedir, oradakı bütün uşaqlarda da belə səpkilər olduğunu qeyd edir. Uşağın temperaturu normaldır, üzündə, bədənində və ətrafında xırda papulyoz çəhrayı səpkilər var, dərinin rəngi dəyişib. Boyun arası limfa vəziləri əllənir, ağrısızdır. Əsnək qızarmışdır. Hansı xəstəlikdən şübhələnmək olar?",
+   "cavab": "Uşağın vəziyyəti kafidir. Epidemik vəziyyətə, xəstənin şikayəti və anamnezə əsasən məxmərək diaqnozu qoymaq olar. Bütün bədəndə normal temperaturda xırda papulyoz çəhrayı səpkilərin olması, boyunətrafı limfa vəzilərinin böyüməsi, ağrısız olması kimi simptomlar məxmərək üçün xarakterikdir.",
+   "menbe": "səhifə 132"
+  },
+  {
+   "id": 54,
+   "nomre": 55,
+   "sual": "Pasternatski simptomu hansı üsulla yoxlanılır?",
+   "cavab": "Pasternatski simptomu pielonefrit xəstəliyi zamanı yoxlanılır və müsbət olur. Pielonefrit zamanı iltihabı prosesə böyrək ləyəni və kanalı da cəlb olunduğuna görə belə ağrılar olur. Xəstənin bel nahiyəsini döyəclədikdə bu ağrı daha da artır.",
+   "menbe": "səhifə 132"
+  },
+  {
+   "id": 55,
+   "nomre": 56,
+   "sual": "Qlomerulonefrit xəstəliyi keçirmiş uşaqlar neçə il dispanser nəzarətdə saxlanılır?",
+   "cavab": "Qlomerulonefrit immunoallergik xəstəlikdir, bu zaman prosesə böyrək toxuması qoşulur. β hemolitik streptokokkların A-qrupu xəstəliyi törədir. Uşaqlarda ağır gedişli olur. Belə uşaqlar stasionar və ambulator müalicədən sonra 5 il müddətində dispanser qeydiyyatında saxlanılır və 3 ayda bir müayinədən keçirir.",
+   "menbe": "səhifə 132"
+  },
+  {
+   "id": 56,
+   "nomre": 57,
+   "sual": "Qlomerulonefrit xəstəliyi ilə stasionardan evə yazılan uşaq neçə müddət ambulator müalicə almalıdır?",
+   "cavab": "Qlomerulonefrit uşaqda ağır gedişli olduğuna və residiv verici xüsusiyyətə malik olduğu üçün, belə uşaq stasionardan sonra 6-10 aydan 2-3 yaşa kimi ambulator müalicə almalıdır. 5 il isə dispanser qeydiyyatında olur.",
+   "menbe": "səhifə 132"
+  },
+  {
+   "id": 57,
+   "nomre": 58,
+   "sual": "Yenidoğulmuş uşağın çəkisi ən az nə neçə qramdan aşağı olduqda bağlı küvezə qoyulur?",
+   "cavab": "Çəkisi 1500 qr-dan az olan və ağır vəziyyətdə olan yenidoğulmuş ilk günündən qapalı küvezə qoyulur. Bu zaman küvezin temperaturu 30-35⁰ C olur.",
+   "menbe": "səhifə 132"
+  },
+  {
+   "id": 58,
+   "nomre": 59,
+   "sual": "Uşaqlarda disbakteriozun müalicəsində nə təyin edilir?",
+   "cavab": "Uşaqlarda antibakterial müalicədən, əsasən mədə-bağırsaq infeksiyalarından sonra bağırsaq florası pozulur, disbakterioz əmələ gəlir. Bunun qarşısını almaq üçün bioloji preparatlar: bifidobakterin, bifikol, kolibakterin və s. təyin olunur.",
+   "menbe": "səhifə 132"
+  },
+  {
+   "id": 59,
+   "nomre": 60,
+   "sual": "Felling sınağı hansı xəstəliyin diaqnostikası məqsədilə aparılır?",
+   "cavab": "Fenilketonuriya maddələr mübadiləsi pozğunluğu olub, fenilalaninin tirozinə keçməsinə kömək edən fermentin defisiti zamanı baş verir. Nəticədə bu fermentin qanda miqdarı artır, fenilpirouzüm şəklində sidikdə xaric olur. Bu isə Felling sınağı vasitəsilə aşkar edilir. Bunun üçün sidiyə və ya sidikli əşkiyə 10% li dəmir-xlorid məhlulu əlavə edilir, yaşılımtıl göy rəng sınağın müsbət olduğunu göstərir.",
+   "menbe": "səhifə 132"
+  },
+  {
+   "id": 60,
+   "nomre": 61,
+   "sual": "Uşaqlarda revmatik xoreya özünü hansı şəkildə biruzə verir?",
+   "cavab": "Revmatik xoreya – Beynin revmatik zədələnməsi nəticəsində baş verir. Adətən tədricən başlayır: ümumi vəziyyət pisləşir, uşaq ağlağan, əsəbi olur, yuxusu pozulur. Xoreyanın əsas əlaməti olan hiperkinezler baş verir: ayrı-ayrı əzələ qruplarında qeyri-iradi hərəkətlər edir.",
+   "menbe": "səhifə 132"
+  },
+  {
+   "id": 61,
+   "nomre": 62,
+   "sual": "Revmatizmin ikincili profilaktikası hansı preparatla aparılır?",
+   "cavab": "Revmatizmin ikincili profilaktikası residivlərin qarşısını almaq üçün aparılır. Bu məqsədlə bisilin-5 və ya asetil salisil turşusu təyin edilir və xəstə uşaq dispanser qeydiyyata götürülür.",
+   "menbe": "səhifə 132–133"
+  },
+  {
+   "id": 62,
+   "nomre": 63,
+   "sual": "İntoksikasiya, qarında və beldə ağrı, Pasternadski simptomunun (+) olması böyük yaşlı uşaqlarda hansı xəstəliyin mövcud olduğunu göstərir.",
+   "cavab": "Kəskin pielonefritdə temperatur 38-40⁰C-yə qədər yüksəlir, iştaha pozulur, bəzən mədə-bağırsaq pozğunluqları aşkara çıxır, sidik ifrazı çətinləşir. Uşaq qarnında və belində ağrılardan şikayət edir. Pasternadski simptomu müsbət olur.",
+   "menbe": "səhifə 133"
+  },
+  {
+   "id": 63,
+   "nomre": 64,
+   "sual": "Dehidratasiya zamanı uşağa per os nə təyin olunur?",
+   "cavab": "Bağırsaq infeksiyaları zamanı uşaqda baş verən dehidratasiya nəticəsində orqanizmdə su-duz mübadiləsi pozulur, K və Na elementlərinin defisiti baş verir. Dehidratasiya zamanı uşağa “Oralit”, “Rehidron” verilir.",
+   "menbe": "səhifə 133"
+  },
+  {
+   "id": 64,
+   "nomre": 65,
+   "sual": "Aşağıdakılardan hansı yenidoğulmuş üçün xarakterikdir?",
+   "cavab": "Yenidoğulmuş uşağın ayağı çətinliklə bükülür, əzələ gərginliyi olur. Bu isə yenidoğulmuş uşaqda hükücü əzələlərin hipertoniyası olduğunu göstərir.",
+   "menbe": "səhifə 133"
+  },
+  {
+   "id": 65,
+   "nomre": 66,
+   "sual": "Uşaqlarda süd dişlərinin daimi dişlərlə əvəz olunması nə vaxt başa çatır?",
+   "cavab": "Uşaqlarda dişlər 6-7 aylıqdan çıxmağa başlayır. 5-7 yaşdan isə süd dişləri daimi dişlərlə əvəz olunmağa başlayır. Bu proses 11-12 yaşda başa çatır.",
+   "menbe": "səhifə 133"
+  },
+  {
+   "id": 66,
+   "nomre": 67,
+   "sual": "Uşaqlarda pankreatit necə xəstəlikdir?",
+   "cavab": "Uşaqlarda pankreatit iltihabi-distrofik xəstəlik olub, tədricən başlayır, uzun gedişli olur və ciddi müalicə tələb edir.",
+   "menbe": "səhifə 133"
+  },
+  {
+   "id": 67,
+   "nomre": 68,
+   "sual": "Sol döş qəfəsinə irradiasiya edən kəmərvari ağrı hansı xəstəlik üçün xarakterikdir?",
+   "cavab": "Pankreatit mədəaltı vəzin iltihabi xəstəliyi olub, klinik əlaməti qarnın yuxarı hissəsində ağrının olmasıdır. Uşaq narahat olur, qarına sıxılmış və ya sol böyrü üstə bükülmüş vəziyyət alır. Bu ağrılar tutma şəkilli olur. Kəmərvari ağrı sol qola, sol döş qəfəsinə irradiasiya edir.",
+   "menbe": "səhifə 133"
+  },
+  {
+   "id": 68,
+   "nomre": 69,
+   "sual": "Pielonefrit zamanı xəstəliyin hansı dövründə ciddi yataq rejimi təyin edilir?",
+   "cavab": "Pielonefrit xəstəliyində əsasən müalicə infeksiya əleyhinə aparılır. Xəstəliyin kəskin dövründə kompleks müalicə ilə yanaşı xəstəyə ciddi yataq rejimi təyin edilir.",
+   "menbe": "səhifə 133"
+  },
+  {
+   "id": 69,
+   "nomre": 70,
+   "sual": "Follikulyar anginanın diaqnostikası məqsədilə nə etmək lazımdır?",
+   "cavab": "Difteriya xəstəliyinin əsas simptomlarından biri follikulyar anginadır. Ona görə də uşaqda follikulyar angina diaqnozu qoyulubsa, mütləq badamcıqlardan yaxma götürülür. Difteriya xəstəliyini differensasiya etmək üçün yaxmada Löffler çöplərinin olub-olması yoxlanılır.",
+   "menbe": "səhifə 133"
+  },
+  {
+   "id": 70,
+   "nomre": 71,
+   "sual": "Bağırsaq infeksiyası aşkar olunmuş ocaqda neçə gün karantin saxlanılır?",
+   "cavab": "Bağırsaq infeksiyası ilə xəstələnmiş uşaqla təmasda olan uşaqlar 7 gün nəzarətə götürülür və bir dəfə bakterioloji müayinə aparılır.",
+   "menbe": "səhifə 133"
+  },
+  {
+   "id": 71,
+   "nomre": 72,
+   "sual": "Uşaqlarda öd kisəsi və öd yollarının birgə iltihabı necə adlanır?",
+   "cavab": "Öd kisəsinin iltihabı xolesistit, öd yollarının iltihabı xolangit, onların birgə iltihabı isə xolesistoxolangit adlanır.",
+   "menbe": "səhifə 133"
+  },
+  {
+   "id": 72,
+   "nomre": 73,
+   "sual": "Qızdırma, təngnəfəslik, öskürək hansı xəstəlik üçün xarakterikdir?",
+   "cavab": "Pnevmoniya polietiologiyalı xəstəlik olub, uşaqlar arasında geniş yayılmışdır. Gedişinə görə kəskin və xroniki olur. Kəskin pnevmoniya üçün qızdırma, təngnəfəslik və öskürək xarakterikdir.",
+   "menbe": "səhifə 133"
+  },
+  {
+   "id": 73,
+   "nomre": 74,
+   "sual": "Doğuş travması nəticəsində mərkəzi sinir sisteminin zədələnməsinin əsas səbəbi nədir?",
+   "cavab": "Doğuş travması nəticəsində mərkəzi sinir sisteminin zədələnməsinin əsas səbəbi hipoksiyadır. Səbəbi antenatal və intranatal dövrdə qısa, uzun müddətdə dölün oksigen aclığı və doğuş vaxtı aldığı zədə ola bilər.",
+   "menbe": "səhifə 134"
+  },
+  {
+   "id": 74,
+   "nomre": 75,
+   "sual": "Döşdə qalan südün sağılmasında məqsəd nədir?",
+   "cavab": "Uşaq əmizdirildikdən sonra döşdə qalan süd sağılmalıdır ki, süd ifrazı artsın. Əks hal südün azalmasına, yəni hipoqalaktivə səbəb ola bilər.",
+   "menbe": "səhifə 134"
+  },
+  {
+   "id": 75,
+   "nomre": 76,
+   "sual": "Yenidoğulmuş qızlarda sidik kanalının uzunluğu neçə sm-dir?",
+   "cavab": "Yenidoğulan qızlarda sidik kanalının uzunluğu 1-2 sm. olur.",
+   "menbe": "səhifə 134"
+  },
+  {
+   "id": 76,
+   "nomre": 77,
+   "sual": "Yenidoğulmuş oğlan uşağında sidik kanalının uzunluğu neçə sm olur?",
+   "cavab": "Yenidoğulmuş oğlan uşağında fizioloji olaraq sidik kanalının uzunluğu 5-6 sm olur.",
+   "menbe": "səhifə 134"
+  },
+  {
+   "id": 77,
+   "nomre": 78,
+   "sual": "Anadangəlmə ürək qüsurunun əsas müalicəsi necə aparılır?",
+   "cavab": "Anadangəlmə ürək qüsurunun əsas müalicəsi cərrahi yolladır.",
+   "menbe": "səhifə 134"
+  },
+  {
+   "id": 78,
+   "nomre": 79,
+   "sual": "Revmatik endokarditdə ürəyin hansı qapaqları zədələnir?",
+   "cavab": "Revmatizm ürəyin bütün qişalarını zədələyir – nəticədə endokardit, miokardit, perikardit əmələ gəlir. Endokardit daxili qişanın iltihabıdır. Endokardit nəticəsində ürəyin mitral qapaqları zədələnir.",
+   "menbe": "səhifə 134"
+  },
+  {
+   "id": 79,
+   "nomre": 80,
+   "sual": "Uşaqda arterial təzyiqin aşağı olması nə ilə əlaqədardır?",
+   "cavab": "Uşaqlarda arterial təzyiqin aşağı olması, ürək-damar sisteminin anatomik-fizioloji xüsusiyyəti ilə əlaqədardır. Uşaqlarda arteriyalar geniş, sol mədəciyin həcmin kiçik olduğundan ürəyin qanvurma qabiliyyəti zəif olur. Bu səbəbdən də uşaqlarda arterial təzyiq aşağı olur.",
+   "menbe": "səhifə 134"
+  },
+  {
+   "id": 80,
+   "nomre": 81,
+   "sual": "Uşaqlarda döş kifozu necə aylıqda əmələ gəlir?",
+   "cavab": "Bir yaşa qədər uşaqlarda sümük toxuması su və üzvi maddələrlə zəngin, mineral maddələr isə az olur. Bu səbəbdən də uşaq oturmağa, yeriməyə, gəzməyə başlarkən onun onurğa sütununda əyriliklər əmələ gəlir. Döş kifozu uşağın 6-7 aylığında baş verir.",
+   "menbe": "səhifə 134"
+  },
+  {
+   "id": 81,
+   "nomre": 82,
+   "sual": "Südəmər uşaqlarda rinit zamanı tənəffüsün pozulması nə ilə müşahidə olunur?",
+   "cavab": "Rinit burnun selikli qişasının iltihabı xəstəliyi olduğuna görə, bu zaman selikli qişa şişir. Uşağın burnu tutulduğundan, əmmə zamanı nəfəs alma çətinləşdiyi üçün döşü əmə bilmir.",
+   "menbe": "səhifə 134"
+  },
+  {
+   "id": 82,
+   "nomre": 83,
+   "sual": "Larinqotraxeitin ağırlaşması nədir?",
+   "cavab": "Larinqotraxeit – qırtlağın və nəfəs borusunun birgə iltihabıdır. Bu zaman qırtlağın selikli qişası və səs telləri şişir, qırtlaq daralır, tənəffüs çətinləşir – yalançı inaq əmələ gəlir.",
+   "menbe": "səhifə 134"
+  },
+  {
+   "id": 83,
+   "nomre": 84,
+   "sual": "Uşaqlarda burun-udlaq keçəçəyinin iltihabı necə adlanır?",
+   "cavab": "Nazofaringit burun-udlaq keçəçəyinin iltihabıdır. Uşaqlarda orqan və sistemlər müəyyən yaşa qədər funksional cəhətdən tam yetişmədiyinə görə bir orqan zədələndikdə, digəri də bu prosesə qoşulur. Məsələn: uşaqda burun boşluğunun iltihabına burun-udlaq keçəçəyi də qoşulur ki, nəticədə nazofaringit əmələ gəlir.",
+   "menbe": "səhifə 134"
+  },
+  {
+   "id": 84,
+   "nomre": 85,
+   "sual": "Mərkəzi sinir sisteminin zədələnməsi zamanı ürək fəaliyyətini tənzimləmək üçün hansı istifadə olunur?",
+   "cavab": "Korqlükon ürək qlikozidlərindən biri olub ürək fəaliyyətini normallaşdırmaq üçün geniş tətbiq edilən preparatdır. Ən güclü kardiotonik təsirə malikdir.",
+   "menbe": "səhifə 134–135"
+  },
+  {
+   "id": 85,
+   "nomre": 86,
+   "sual": "Travma zamanı yalnız sınığa xas olan əlamət hansıdır?",
+   "cavab": "Sınıq nahiyəsi palpasiya edildikdə sınmış sümük qırıntıları qar xışıltısına bənzər xarakterik səs yaradır və bu krepetasiya adlanır.",
+   "menbe": "səhifə 135"
+  },
+  {
+   "id": 86,
+   "nomre": 87,
+   "sual": "Bədxassəli şişə məxsus əlamət hansıdır?",
+   "cavab": "Xoş xassəli şişlər məhdud nahiyəni əhatə edir, ətraf toxumalara yayılmır. Bəd xassəli şişlər isə ətraf toxumalara sirayət edərək metastaz verir.",
+   "menbe": "səhifə 135"
+  },
+  {
+   "id": 87,
+   "nomre": 88,
+   "sual": "Trizm hansı xəstəliyə məxsusdur?",
+   "cavab": "Tetanus zamanı çeynəmə əzələlərinin qıcolması baş verir ki, bu əlamət trizm adlanır.",
+   "menbe": "səhifə 135"
+  },
+  {
+   "id": 88,
+   "nomre": 89,
+   "sual": "İrinli yaraya drenaj boru nə üçün qoyulur?",
+   "cavab": "İrinli yaraların sağalması üçün yara möhtəviyyatı xaric olunmalıdır ki, bu da drenaj borular vasitəsilə həyata keçirilir.",
+   "menbe": "səhifə 135"
+  },
+  {
+   "id": 89,
+   "nomre": 90,
+   "sual": "“Eynək” simptomu nə zaman baş verir?",
+   "cavab": "Kəllə əsasının sümüklərinin sınığı zamanı göz çuxurlarına qansızma baş verir və bu (eynək şəklində) “eynək” simptomu adlanır.",
+   "menbe": "səhifə 135"
+  },
+  {
+   "id": 90,
+   "nomre": 91,
+   "sual": "III dərəcəli donma üçün xarakterik xüsusiyyətlər hansıdır?",
+   "cavab": "III⁰-li dərəcəli donmalarda I-II dərəcəli donmalardan fərqli olaraq dərinin üst qatlarında nekrotik proses əmələ gəlir.",
+   "menbe": "səhifə 135"
+  },
+  {
+   "id": 91,
+   "nomre": 92,
+   "sual": "Paronixiya nəyin iltihabıdır?",
+   "cavab": "İltihab dırnaqətrafı yastıqda, dırnaq və dırnaq yatağında olduqda paronixiya adlanır.",
+   "menbe": "səhifə 135"
+  },
+  {
+   "id": 92,
+   "nomre": 93,
+   "sual": "Kəskin osteomielit nədir?",
+   "cavab": "Sümük və sümük iliyində baş verən iltihabı proses osteomielit adlanır.",
+   "menbe": "səhifə 135"
+  },
+  {
+   "id": 93,
+   "nomre": 94,
+   "sual": "II dərəcəli yanıqların fərqləndirici xüsusiyyəti hansıdır?",
+   "cavab": "II dərəcəli yanıqlarda I dərəcəli yanıqlardan fərqli olaraq hiperemiya fonunda suluqlar əmələ gəlir.",
+   "menbe": "səhifə 135"
+  },
+  {
+   "id": 94,
+   "nomre": 95,
+   "sual": "Kəllə əsası sümüklərinin sınıqları nə ilə müşayət olunur?",
+   "cavab": "Kəllə əsası sümüklərinin sınıqları zamanı qulaqdan və burundan əvvəlcə qanlı, sonra şəffaf beyin mayesi, likvor xaric olur.",
+   "menbe": "səhifə 135"
+  },
+  {
+   "id": 95,
+   "nomre": 96,
+   "sual": "Hidradenit hansı vəzilərin irinli iltihabıdır?",
+   "cavab": "Adətən gigiyenaya əməl olunmadıqda tər vəzilərində iltihabı proses baş verir ki, bu hidradenit adlanır. Ən çox qoltuqaltı nahiyədə rast gəlinir.",
+   "menbe": "səhifə 135"
+  },
+  {
+   "id": 96,
+   "nomre": 97,
+   "sual": "Abses nədir?",
+   "cavab": "Kəskin cərrahi infeksiyalar nəticəsində, çox vaxt inyeksiya zamanı sterilliyə əməl etmədikdə toxumalarda məhdud nahiyyədə irinli iltihab yaranır ki, bu abses adlanır.",
+   "menbe": "səhifə 135"
+  },
+  {
+   "id": 97,
+   "nomre": 98,
+   "sual": "Hansı hallarda qanqrenaya əleyhinə zərdabdan istifadə olunur?",
+   "cavab": "Aşağı ətrafın çirklənmiş yaralanmalarında anaerob infeksiya təhlükəsi olduğuna görə qanqrenanın profilaktikası məqsədilə qanqrena əleyhinə zərdab vurulmalıdır.",
+   "menbe": "səhifə 135"
+  },
+  {
+   "id": 98,
+   "nomre": 99,
+   "sual": "Pararenal blokada üçün novokainin neçə %-li məhlulundan istifadə olunur?",
+   "cavab": "Pararenal blokada zamanı çox miqdarda novokain istifadə olunduğu üçün zəhərlənmə əmələ gəlməsin deyə yalnız novokainin 0,25%-li məhlulundan istifadə olunur.",
+   "menbe": "səhifə 135–136"
+  },
+  {
+   "id": 99,
+   "nomre": 100,
+   "sual": "Furunkul nədir?",
+   "cavab": "Furunkul tük follikulunun iltihabıdır kəskin cərrahi yerli infeksiyalara aid olub tük follikulunun iltihabıdır.",
+   "menbe": "səhifə 136"
+  },
+  {
+   "id": 100,
+   "nomre": 101,
+   "sual": "Fleqmonanın yumşalma mərhələsində hansı müalicə növündən istifadə olunur?",
+   "cavab": "Fleqmonanın yumşalma stadiyasında irinin xaric olunması üçün geniş kəsik aparılır və drenaj qoyulur.",
+   "menbe": "səhifə 136"
+  },
+  {
+   "id": 101,
+   "nomre": 102,
+   "sual": "Hidradenit ən çox harada lokalizə olunur?",
+   "cavab": "Hidradenit tər vəzilərinin iltihabı olduğu üçün tər vəzilərinin ən çox yerləşdiyi qoltuqaltı nahiyədə daha çox rast gəlinir.",
+   "menbe": "səhifə 136"
+  },
+  {
+   "id": 102,
+   "nomre": 103,
+   "sual": "Karbunkul zamanı kəsik apararkən anesteziyanın hansı növündən istifadə olunur?",
+   "cavab": "Karbunkul zamanı irinli proses daha dərin və böyük olduğuna görə kəsik aparılarkən anesteziya məqsədilə venadaxili narkozdan istifadə olunur.",
+   "menbe": "səhifə 136"
+  },
+  {
+   "id": 103,
+   "nomre": 104,
+   "sual": "Flukutasiya nədir?",
+   "cavab": "İnfiltrativ proses inkişaf etdikcə infiltrasiyanın mərkəzində yumşalma əmələ gəlir. Yumşalma nahiyyəsinə ehtiyatla əllə toxunduqda zəif dalğavari hərəkət əmələ gəlir ki, bu fluktuasiya adlanır.",
+   "menbe": "səhifə 136"
+  },
+  {
+   "id": 104,
+   "nomre": 105,
+   "sual": "Pandaktilit nəyin iltihabıdır?",
+   "cavab": "Pandaktilit barmağın bütün toxumalarının iltihabıdır. Adətən paronixiyalardan sonra inkişaf edir.",
+   "menbe": "səhifə 136"
+  },
+  {
+   "id": 105,
+   "nomre": 106,
+   "sual": "Paraproktit zamanı hansı yerli əlamət olur?",
+   "cavab": "Paraproktit anus ətrafı vəzilərin iltihabı xəstəliyidir. Anus ətrafında defekasiya zamanı güclənən ağrı ilə müşayiət olunur.",
+   "menbe": "səhifə 136"
+  },
+  {
+   "id": 106,
+   "nomre": 107,
+   "sual": "Donmaların hansı dərəcələri ambulator şəraitdə müalicə oluna bilər?",
+   "cavab": "I və II dərəcəli donmalar yüngül donmalar sayıldığına görə və nekrotik proses inkişaf etmədiyinə görə ambulator şəraitdə müalicə oluna bilər.",
+   "menbe": "səhifə 136"
+  },
+  {
+   "id": 107,
+   "nomre": 108,
+   "sual": "Donor qanına laxtalanmaması məqsədi ilə nə əlavə olunur?",
+   "cavab": "Natrium sitrat məhlulu laxtalanmanın qarşısını aldığına görə donor qanının konservləşdirilməsi zamanı laxtalanmaması məqsədilə qana 2, 6%-li Natrium-sitrat əlavə olunur.",
+   "menbe": "səhifə 136"
+  },
+  {
+   "id": 108,
+   "nomre": 109,
+   "sual": "Süd vəzisinin xərçənginə şübhə olduqda hansı müayinə aparılır?",
+   "cavab": "Süd vəzinin xərçəngində şübhə olduqda xəstə biopsiya, mamaqrafiya, palpasiya, həmçinin ultra səs müayinəsi aparılmalıdır.",
+   "menbe": "səhifə 136"
+  },
+  {
+   "id": 109,
+   "nomre": 110,
+   "sual": "“Qatranvari” nəcisi olan xəstəyə nə etmək lazımdır?",
+   "cavab": "“Qatranvari” nəcis mədə qanaxmasının əlaməti olduğuna görə xəstə təcili hospitalizasiya olunmalıdır.",
+   "menbe": "səhifə 136"
+  },
+  {
+   "id": 110,
+   "nomre": 111,
+   "sual": "2%-li “Lizetol”-AF məhlulunda metal alətlər neçə dəqiqə saxlanılmalıdır?",
+   "cavab": "Metal və şüşədən hazırlanmış alətlər 60 dəqiqə müddətində 2%-li lizetol məhlulunda saxlanılmalıdır.",
+   "menbe": "səhifə 136"
+  },
+  {
+   "id": 111,
+   "nomre": 112,
+   "sual": "Lizetol məhlulundan neçə gün istifadə etmək olar?",
+   "cavab": "Lizetol məhlulu müvafiq faizlə hazırlandıqdan sonra 7 gün istifadə üçün yararlıdır.",
+   "menbe": "səhifə 136"
+  },
+  {
+   "id": 112,
+   "nomre": 113,
+   "sual": "Metal alətləri sterilizasiyaya hazırlayarkən korroziya əleyhinə nədən istifadə edilir?",
+   "cavab": "Axar su altında alətlər yarım dəqiqə yuyulduqdan sonra 7 saata qədər dezinfeksiyaedici məhlulda saxlanılır. Korroziya əleyhinə 1%-li natrium benzoat məhlulundan istifadə edilir.",
+   "menbe": "səhifə 137"
+  },
+  {
+   "id": 113,
+   "nomre": 114,
+   "sual": "70%-li spirt neçə gündən bir dəyişdirilməlidir?",
+   "cavab": "70%-li spirt ağzı bağlı tünd rəngli şüşə qabda olur. Spirt hər 3 gündən bir dəyişdirilməlidir.",
+   "menbe": "səhifə 137"
+  },
+  {
+   "id": 114,
+   "nomre": 115,
+   "sual": "Ağzı bağlı qabda steril spirtli pambıq kürəciklərdən neçə gün istifadə etmək olar?",
+   "cavab": "Spirtə qənaət məqsədilə şüşə qablara steril pambıq kürəciklər sıx yerləşdirilərək üzərinə spirt əlavə edilir. Bu spirtli kürəciklərdən 1 gündən artıq istifadə etmək düzgün deyil.",
+   "menbe": "səhifə 137"
+  },
+  {
+   "id": 115,
+   "nomre": 116,
+   "sual": "Xəstəxananın aptekində hazırlanmış steril məhlullar hansı rənglə nişanlanır?",
+   "cavab": "Xəstəxananın aptekində hazırlanmış dərman vasitələrinin flakonlarının üzərində məhlulun hazırlandığı tarix, hazırlayanın soyadı və istifadə üçün rəng nişanı olmalıdır. Steril məhlullar mavi rənglə rənglənir.",
+   "menbe": "səhifə 137"
+  },
+  {
+   "id": 116,
+   "nomre": 117,
+   "sual": "Ağciyərin süni ventilyasiya aparatına qoşulmuş xəstədə tənəffüsün sayı bir dəqiqədə neçə olmalıdır?",
+   "cavab": "Uzanqlı, sakit vəziyyətdə insanın 1 dəqiqə ərzində tənəffüsün sayı 12-yə bərabər, bu da təxminən hər 5 saniyədən bir baş verir. Bu prinsip nəzərə alınmaqla süni tənəffüs aparatına qoşulmuş xəstələrdə bu qayda ilə aparılır.",
+   "menbe": "səhifə 137"
+  },
+  {
+   "id": 117,
+   "nomre": 118,
+   "sual": "Ətraflara yumşaq bint sarğıları qoyularkən ilk dövrə hansı sarğı ilə başlanır?",
+   "cavab": "Ətraflara sarğı qoyulduqda ona orta fizioloji vəziyyət verilməli, saat əqrəbi istiqamətində soldan sağa sarınmalıdır. Sarğının növündən asılı olmayaraq ilk dövrə bu qayda ilə yeni dairəvi-sirkulyar sarğı ilə başlanır.",
+   "menbe": "səhifə 137"
+  },
+  {
+   "id": 118,
+   "nomre": 119,
+   "sual": "Diz və dirsək oynağına qoyulan tısbağavari sarğının neçə forması var?",
+   "cavab": "Tısbağavari sarğı dirsək və diz oynaqlarını sarımaq üçün münasibdir və qoyulma üsulundan asılı olaraq 2 forması: yaxınlaşan və uzaqlaşan formaları işlədilir. Yaxınlaşan sarğıda bint oynaqdan yuxarıda və aşağıda dairəvi sarınaraq, oynaq çuxurunda çarpazlaşdırılır. Uzaqlaşan sarğıda isə bintin birinci dolağı oynağın ortasından aparılaraq sonrakı dolaqlar biri-birinin ücdə iki hissəsini örtməklə oynaqdan yuxarıda və aşağıda aralanıb uzaqlaşır.",
+   "menbe": "səhifə 137"
+  },
+  {
+   "id": 119,
+   "nomre": 120,
+   "sual": "Koxer üsulu ilə çıxıq yerinə salınarkən neçə ardıcıl mərhələ var?",
+   "cavab": "Çıxmış sümüyün yerinə salınma texnikası 4 ardıcıl mərhələ yerinə yetirilir.",
+   "menbe": "səhifə 137"
+  },
+  {
+   "id": 120,
+   "nomre": 121,
+   "sual": "Appendektomiya əməliyyatına neçə metr tənzif işlədilir?",
+   "cavab": "Appendektomiya əməliyyatı üçün eni 1 metr, uzunluğu 7-8 metr tənzifdən müxtəlif ölçülü salfetlər, tamponlar və kürəciklər hazırlanır. Steril material əməliyyatda istifadə edilir.",
+   "menbe": "səhifə 137"
+  },
+  {
+   "id": 121,
+   "nomre": 122,
+   "sual": "Kəsici cərrahi alətləri əməliyyatdan əvvəl neçə saat spirt də saxlamaq lazımdır?",
+   "cavab": "Kəsici cərrahi alətlər (skalpel və qayçılar) termiki üsulla kütləşdiyi üçün 30 dəq müddətində 96%-li etil spirtində saxlanılır.",
+   "menbe": "səhifə 137"
+  },
+  {
+   "id": 122,
+   "nomre": 123,
+   "sual": "Biksin əməliyyat üçün yığımının neçə üsulu var?",
+   "cavab": "Biksin əməliyyat üçün yığımının 3 üsulu var. 1. Universal yığım 2. Məqsəd yönlü yığım 3. Çeşidlənmiş yığım",
+   "menbe": "səhifə 137"
+  },
+  {
+   "id": 123,
+   "nomre": 124,
+   "sual": "Termiki üsulla sterilizasiya olunmayan endoskopik alətlər necə sterilizasiya olunur?",
+   "cavab": "Termiki üsulla sterilizasiyası mümkün olmayan endoskopik, torakoskopik, laparoskopik, alət və vasitələr xüsusi qaz sterilizatorlarında 16 saat 18°C-də sterilizə olunur.",
+   "menbe": "səhifə 137–138"
+  },
+  {
+   "id": 124,
+   "nomre": 125,
+   "sual": "Adi ketqut sapları neçə vaxtdan sonra sorulur?",
+   "cavab": "İri və xırda buynuzlu heyvanların nazik bağırsağından və ya vətərindən hazırlanan ketqut sapları daxili orqanlarda aparılan əməliyyatlarda işlədilir. Sorulma müddəti 15-20 gündür.",
+   "menbe": "səhifə 138"
+  },
+  {
+   "id": 125,
+   "nomre": 126,
+   "sual": "Çıxığın yerinə salınmasında anesteziya məqsədilə novokainin neçə faizli məhlulu işlədilir?",
+   "cavab": "Çıxığın yerinə salınmasından əvvəl yerli anesteziya məqsədilə 40-60 ml 1%-li novokain məhlulu uzun iynə ilə oynaq boşluğuna yeridilir.",
+   "menbe": "səhifə 138"
+  },
+  {
+   "id": 126,
+   "nomre": 127,
+   "sual": "Optik alətlərin paroformalin şkaflarda sterilizasiya müddəti neçə saatdan az olmamalıdır?",
+   "cavab": "Optik alətlər paroformalin şkaflarda 48 saatdan az olmayaraq saxlanılmalıdır. Çıxarıldıqdan sonra 10-20 dəqiqə müddətində civa-oksician (1:1000) məhlulunda və ya 95%-li spirtdə saxlanılmalıdır.",
+   "menbe": "səhifə 138"
+  },
+  {
+   "id": 127,
+   "nomre": 128,
+   "sual": "Xromosistoskopiya zamanı vena daxilinə aşağıdakılardan hansı işlədilir?",
+   "cavab": "Xromosistoskopiya uroloji praktikada diaqnostika məqsədilə tez-tez işlədilir. Bu prosedurada adi sistoskopiyaya, vena daxilinə göy rəngli maddə – indiqokarminin yeridilməsi əlavə edilir. Vena daxilinə vurulmuş indiqokarmin böyrəklər vasitəsilə ifraz olunur. Bu proses sistoskop vasitəsilə izlənir.",
+   "menbe": "səhifə 138"
+  },
+  {
+   "id": 128,
+   "nomre": 129,
+   "sual": "Dolu sidik kisəsindən sidik ləngimələrində sidik kateterlə neçə dəqiqə müddətinə boşaldılmalıdır?",
+   "cavab": "Sidik kisəsindən sidik birdən boşaldıqda qanın kiçik çanağı axması sürətlənir ki, bu da beynin kəskin qar sıxlaşmasına və kollapsa səbəb olur. Ona görə də sidik porsiyalarla 15-20 dəqiqə müddətində boşaldılır.",
+   "menbe": "səhifə 138"
+  },
+  {
+   "id": 129,
+   "nomre": 130,
+   "sual": "Yemək borusunun yanıqlarında rentgenoloji müayinə nə vaxt aparılır?",
+   "cavab": "Yemək borusu yanıqlarında rentgenoloji müayinə 15-20 gündən sonra aparılır. Bu müddət ərzində patoloji prosesin kəskin dövrü keçir və xəstə kontrast maddəni uda bilir.",
+   "menbe": "səhifə 138"
+  },
+  {
+   "id": 130,
+   "nomre": 131,
+   "sual": "Kəskin appendisit zamanı həkiməqədərki tibbi yardıma nə aiddir?",
+   "cavab": "Qarın boşluğunun kəskin destruktiv xəstəlikləri zamanı klinik simptomların itməməsi üçün heç bir dərman müdaxiləsilə yol vermək olmaz. Sağ qalça çuxuruna buz qovuğu qoyub, təcili cərrahi şöbəyə çatdırmaq lazımdır.",
+   "menbe": "səhifə 138"
+  },
+  {
+   "id": 131,
+   "nomre": 132,
+   "sual": "Boyun venalarından qanaxma zamanı təhlükəli, zərərçəkmişin ölümünə səbəb nədir?",
+   "cavab": "İri vena damarları zədələndikdə baş verən qorxulu ağırlaşma hava emboliyasıdır. Bu zaman hava emboliyası ürək, ağciyər, beyin və başqa orqanların qan damarlarının mənfəzini qapayır ki, bu da ölümlə nəticələnir.",
+   "menbe": "səhifə 138"
+  },
+  {
+   "id": 132,
+   "nomre": 133,
+   "sual": "İlan sancması zamanı hansı tədbiri həyata keçirmək olmaz?",
+   "cavab": "İlan sancması zamanı ilk yardım məqsədilə dişlənmiş yara nahiyəsinə kalium permanqanat məhlulu ilə isladılmış aseptik sarğı qoyularaq, immobilizasiya şinalarından istifadə edilir. Sonra əzələ daxilinə ilan zəhərinə qarşı spesifik zərdab (10-30 ml) vurulur. Heparin işlədilməsi əks göstərişdir.",
+   "menbe": "səhifə 138"
+  },
+  {
+   "id": 133,
+   "nomre": 134,
+   "sual": "Yanıq şoku zamanı ağrıkəsici təsirli narkotik preparatların hansı nahiyyəyə yeridilməsi məqsədəuyğundur?",
+   "cavab": "Yanıq şoku zamanı ağrıkəsici narkotiklər morfin, omnopon, promedol, fentanil işlədilir. Şok zamanı toxumalardan dərmanların sorulması ləng getdiyi üçün bu preparatların vena daxilinə yeridilməsi məqsədə uyğundur. Yaşlı insanlara və 3 yaşına qədər uşaqlara vena daxilinə işlədilməsi təhlükəlidir.",
+   "menbe": "səhifə 138"
+  },
+  {
+   "id": 134,
+   "nomre": 135,
+   "sual": "Qələvilərlə yanıq sahəsini neytrallaşdırmaq məqsədilə sirkə turşusunun neçə faizli məhlulundan istifadə edilir?",
+   "cavab": "Qələvilərlə yanıq sahəsini neytrallaşdırmaq məqsədilə sirkə turşusunun 1%-li məhlulundan və ya 0,5%-li bor turşusu məhlulundan istifadə edilir.",
+   "menbe": "səhifə 139"
+  },
+  {
+   "id": 135,
+   "nomre": 136,
+   "sual": "Bayılmanın obyektiv əlamətlərinə hansı aid deyil?",
+   "cavab": "Bayılma labil, sinir sisteminə malik qadınlarda daha çox rast gəlinir. Yaranmasına səbəb damar tonusunun kəskin pozulmasıdır ki, buda hipotenziyaya səbəb olur (yəni arterial təzyiq kəskin düşür). Obyektiv olaraq dəri örtüyünün kəskin avazıması ətrafların soyuması, bəbəyin genişlənməsi baş verir. Dəri örtüyünün qızarması (hiperemiya) bayılma üçün xarakterik deyil.",
+   "menbe": "səhifə 139"
+  },
+  {
+   "id": 136,
+   "nomre": 137,
+   "sual": "Kimyəvi yanığın ağırlığı hansı faktordan asılı deyil?",
+   "cavab": "Kimyəvi yanığın ağırlıq dərəcəsi kimyəvi maddənin tərkibindən, temperaturundan, qatılığından və təsir müddətindən asılıdır. Havanın temperaturundan asılı deyil.",
+   "menbe": "səhifə 139"
+  },
+  {
+   "id": 137,
+   "nomre": 138,
+   "sual": "Yaranın birincili sağalması neçə gün davam edir?",
+   "cavab": "Birincili olaraq o, yaralar sağalır ki, yara kiçik, kənarları hamar və dərin olmasın. Yara aseptik qaydalara uyğun nəzarət altında olduqda ilk bitişmə ilə bütün sağalma prosesi 5-8 günə qədər günə davam edir.",
+   "menbe": "səhifə 139"
+  },
+  {
+   "id": 138,
+   "nomre": 139,
+   "sual": "Ağciyərin zədələnmələrində hansı simptoma rast gəlinmir?",
+   "cavab": "Ağciyərin zədələnməsi üçün (onu əmələ gətirən səbəblərdən asılı olmayaraq) 4 simptom xarakterikdir. 1. Qanhayxırma 2. Dərialtı emfizema 3. Hematoraks 4. Pnevmotoraks Disfagiya bu simptomlar kompleksinə aid deyil.",
+   "menbe": "səhifə 139"
+  },
+  {
+   "id": 139,
+   "nomre": 140,
+   "sual": "Sınıqların ümumi klinik əlamətlərinə aid deyil?",
+   "cavab": "Sınıqların əsas simptomları ağrı funksiyanın pozulması deformasiya travmatik ödəm və krepetasiyadır. Şiddətli ağrı nəticəsində baş verən travmatik şok, kollaps ümumi simptomlardır. Asfiksiya bu simptomlar kompleksinə aid deyil.",
+   "menbe": "səhifə 139"
+  },
+  {
+   "id": 140,
+   "nomre": 141,
+   "sual": "Dərinin funksiyasına nə aid deyil?",
+   "cavab": "Dərinin tənəffüsdə, orqanizmin immun müdafiəsində, istilik tənzimləmədə və piqment əmələgətmədə iştirak etməsi, D vitamini sintezi onun funksiyalarına aiddir. Hormonal tənzimləmə onun funksiyalarına aid deyil.",
+   "menbe": "səhifə 139"
+  },
+  {
+   "id": 141,
+   "nomre": 142,
+   "sual": "Dərinin hansı sahələrində piy vəziləri mövcud deyil?",
+   "cavab": "Piy vəziləri dəri örtüyünün ovuc və ayaqaltı istisna olmaqla hər yerində rast gəlir və tük follikulları ilə sıx kontaktda olur. Piy vəziləri dərinin funksiyalarının saxlanmasında böyük rol oynayır.",
+   "menbe": "səhifə 139"
+  },
+  {
+   "id": 142,
+   "nomre": 143,
+   "sual": "Köpüşük nədir?",
+   "cavab": "Dəri səpkiləri birincili və ikincili olmaqla 2 yerə bölünür. Birincili morfoloji elementlər daxili və xaricə qıcığa qarşı ilkin reaksiya kimi, ikincili elementlər isə müvafiq olaraq birincili elementlərin təkamülü nəticəsində onların yerində əmələ gəlir.",
+   "menbe": "səhifə 139"
+  },
+  {
+   "id": 143,
+   "nomre": 144,
+   "sual": "Dərinin elastikliyini itirməsi nəticəsində aşağıdakılardan hansı əmələ gəlir?",
+   "cavab": "Çat dərinin xətti defekti olub – dərinin II morfoloji elementlərinə aiddir. Daha çox dəri büküşlərində əmələ gəlir və ağrılı olur. Səthi çatlar ekzemada, neyrodermitdə rast gələ bilər.",
+   "menbe": "səhifə 139"
+  },
+  {
+   "id": 144,
+   "nomre": 145,
+   "sual": "Qartmaq nədir?",
+   "cavab": "Qovuq, qovuqcuq, eroziya, xəbələ eroziya və yara ifrazatı – eksudasiya məhsulları quruduqda qartmaq əmələ gəlir. Qartmaq II morfoloji elementlərə aiddir.",
+   "menbe": "səhifə 139–140"
+  },
+  {
+   "id": 145,
+   "nomre": 146,
+   "sual": "Epidermis və derma arasında az miqdarda maye toplanması ilə xarakterizə olunur.",
+   "cavab": "Qovuqcuq I morfoloji elementlərə aiddir və boşluqlu elementlərdəndir. Digər səpkilər – ləkə, düyüncük, köpüşük və qabarcıq isə boşluğu olmayan elementlərdir.",
+   "menbe": "səhifə 140"
+  },
+  {
+   "id": 146,
+   "nomre": 147,
+   "sual": "Dəri xəstəliklərinin müalicə üsullarına aiddir.",
+   "cavab": "Bu usul diatermiya aparatından alınan cərəyanla toxumanın yandırılmasına əsaslanır, dermatologiyada ziyillərin, papillomaların, teleangiektaziyaların müalicəsində işlədilir.",
+   "menbe": "səhifə 140"
+  },
+  {
+   "id": 147,
+   "nomre": 148,
+   "sual": "Kəpəklənən (rəngbərəng) dəmrov üçün xarakterikdir.",
+   "cavab": "Kəpəklənən (rəngbərəng) dəmrov – keratomikozlar qrupundan olan göbələk xəstəliyidir. Törədiciləri Pityrosporum orbiculare keratomikozlar qrupuna aiddir, bunlar adətən dərinin səthi zədələnməsini (epidermis səviyyəsində) törədir.",
+   "menbe": "səhifə 140"
+  },
+  {
+   "id": 148,
+   "nomre": 149,
+   "sual": "Pedikulyoz törədicisinin hansı mikroorqanizmlərə aid olduğunu göstərin.",
+   "cavab": "Baş biti (Pediculus capitis) qanla qidalanan tipik parazit olub, bütün ömrünü insan bədənində – daha çox qızların və qadınların başının tüklü hissəsində keçirir. Pedikulyoz həmişə qaşınma ilə müşayiət olunur.",
+   "menbe": "səhifə 140"
+  },
+  {
+   "id": 149,
+   "nomre": 150,
+   "sual": "Sadə herpesin müalicəsində daha effektlidir:",
+   "cavab": "Sadə herpes (Herpes simplex) virus etiologiyalı xəstəlikdir. Xəstəliyin çox rast gəldiyi yerlər burun-dodaq nahiyəsidir. Müalicəsində virusəleyhinə preparat – asiklovir 200 mq dozada gündə 5 dəfə daxilə 5-10 gün, yerli məqsədilə isə asiklovir məlhəmi bir neçə gün təyin edilir.",
+   "menbe": "səhifə 140"
+  },
+  {
+   "id": 150,
+   "nomre": 151,
+   "sual": "Vulqar (adi) sızanaqların lokalizasiya yerlərini göstərin.",
+   "cavab": "Vulqar (adi) sızanaqlar piy vəziləri ətrafında səthi və dərin yerləşir. Dərin (dermada) yerləşdikdə yerində yara və ya çapıq qalır, səthi yerləşdikdə iz qoymur.",
+   "menbe": "səhifə 140"
+  },
+  {
+   "id": 151,
+   "nomre": 152,
+   "sual": "Qonoreyanın inkubasiya dövrü orta hesabla neçə gündür?",
+   "cavab": "Qonoreya infeksion zöhrəvi xəstəlik olub xəstənin sidik-cinsiyyət üzvlərinin selikli qişasını zədələyir. Törədiciləri – qonokokklardır. İnkubasiya dövrü 3-5 gündür.",
+   "menbe": "səhifə 140"
+  }
+ ]
+}
