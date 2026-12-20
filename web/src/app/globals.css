@@ -1959,6 +1959,72 @@ ul {
   color: var(--ink);
 }
 
+/* ---------- real imtahan qaydaları ---------- */
+.segmented--3 button {
+  padding: 10px 4px;
+  font-size: 12.5px;
+  white-space: nowrap;
+}
+
+.real-rules {
+  display: grid;
+  gap: 10px;
+  margin-top: 4px;
+}
+
+.real-rule {
+  display: flex;
+  align-items: flex-start;
+  gap: 14px;
+  padding: 14px;
+  border: 1px solid var(--line);
+  border-radius: 10px;
+  background: #fafafa;
+}
+
+.real-rule-num {
+  display: grid;
+  place-items: center;
+  flex: none;
+  min-width: 46px;
+  height: 46px;
+  padding: 0 8px;
+  border-radius: 10px;
+  background: var(--brand);
+  color: #fff;
+  font-size: 19px;
+  font-weight: 800;
+  letter-spacing: -0.02em;
+}
+
+.real-rule:nth-child(3) .real-rule-num {
+  background: #1b1b1b;
+}
+
+.real-rule.is-pending .real-rule-num {
+  background: var(--warn-bg);
+  color: var(--warn);
+  border: 1px dashed var(--warn-line);
+}
+
+.real-rule strong {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  flex-wrap: wrap;
+  font-size: 14px;
+  font-weight: 700;
+  color: var(--ink);
+  margin-bottom: 2px;
+}
+
+.real-rule small {
+  display: block;
+  font-size: 12.5px;
+  line-height: 1.5;
+  color: var(--muted);
+}
+
 /* ================= quiz ================= */
 .quiz-top {
   display: flex;
@@ -2321,6 +2387,80 @@ ul {
   font-size: 11px;
   line-height: 1.45;
   color: var(--muted);
+}
+
+/* ---------- real imtahan: suallar alt-alta ---------- */
+.real-top {
+  position: sticky;
+  top: 68px;
+  z-index: 40;
+  background: rgba(245, 245, 245, 0.94);
+  backdrop-filter: blur(10px);
+  padding: 10px 0;
+  margin: -10px 0 8px;
+  border-bottom: 1px solid var(--line);
+}
+
+.real-intro {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+  flex-wrap: wrap;
+  margin-bottom: 14px;
+  font-size: 13.5px;
+}
+
+.real-list {
+  display: grid;
+  gap: 14px;
+}
+
+.real-q-card {
+  padding: 22px 24px;
+  scroll-margin-top: 150px;
+}
+
+.real-index {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  height: 26px;
+  padding: 0 10px;
+  border-radius: 6px;
+  background: #1b1b1b;
+  color: #fff;
+  font-size: 11.5px;
+  font-weight: 700;
+  white-space: nowrap;
+}
+
+.real-q-card .q-meta {
+  margin-bottom: 12px;
+}
+
+.real-q-card .options {
+  margin-top: 16px;
+}
+
+.real-end {
+  margin-top: 16px;
+  padding: 20px 24px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 16px;
+  flex-wrap: wrap;
+}
+
+.real-end strong {
+  font-size: 15.5px;
+  color: var(--ink);
+}
+
+.real-end p {
+  margin-top: 3px;
+  font-size: 13px;
 }
 
 /* ================= result ================= */
@@ -3495,5 +3635,43 @@ ul {
 
   .homepage-content {
     margin-top: -60px;
+  }
+
+  .segmented--3 button {
+    padding: 9px 2px;
+    font-size: 11.5px;
+  }
+
+  .real-rule {
+    padding: 12px;
+    gap: 11px;
+  }
+
+  .real-rule-num {
+    min-width: 42px;
+    height: 42px;
+    font-size: 17px;
+  }
+
+  .real-top {
+    position: static;
+    padding: 0;
+    margin: 0 0 8px;
+    background: transparent;
+    backdrop-filter: none;
+    border-bottom: 0;
+  }
+
+  .real-q-card {
+    padding: 18px 14px;
+    scroll-margin-top: 20px;
+  }
+
+  .real-end {
+    padding: 16px 14px;
+  }
+
+  .real-end .btn {
+    width: 100%;
   }
 }

@@ -20,6 +20,12 @@ import {
 
 const SESSION_KEY = "imtahan_session_v1";
 const HISTORY_KEY = "imtahan_history_v1";
+const REAL_TEST_COUNT = 60;
+const REAL_OPEN_COUNT = 5;
+
+function modeTitle(mode: ExamMode): string {
+  return mode === "real" ? "Real imtahan" : mode === "exam" ? "İmtahan rejimi" : "Öyrənmə rejimi";
+}
 
 type CountChoice = 10 | 20 | 50 | "all" | "custom";
 type ReviewFilter = "wrong" | "all" | "correct";
@@ -115,6 +121,9 @@ export default function ExamClient() {
     if (!restored) {
       try {
         const params = new URLSearchParams(window.location.search);
+        if (params.get("rejim") === "real") {
+          setMode("real");
+        }
         const bolme = params.get("bolme");
         if (bolme && bolme !== "all" && sections.some((s) => s.name === bolme)) {
           setSelected([bolme]);
@@ -210,10 +219,17 @@ export default function ExamClient() {
   };
 
   const startExam = () => {
-    if (selected.length === 0 || availableCount === 0 || !rangeValid || plannedCount < 1)
-      return;
-    const ordered = shuffleOn ? shuffle(pool) : [...pool];
-    const picked = ordered.slice(0, plannedCount);
+    let picked: Question[];
+    if (mode === "real") {
+      // Real imtahan: bütün bankdan təsadüfi 60 test sualı (açıq suallar hələlik yoxdur)
+      picked = shuffle(questions).slice(0, REAL_TEST_COUNT);
+    } else {
+      if (selected.length === 0 || availableCount === 0 || !rangeValid || plannedCount < 1)
+        return;
+      const ordered = shuffleOn ? shuffle(pool) : [...pool];
+      picked = ordered.slice(0, plannedCount);
+    }
+    if (picked.length === 0) return;
     setSession({
       mode,
       questionIds: picked.map((q) => q.id),
@@ -303,13 +319,14 @@ export default function ExamClient() {
     session && session.mode === "practice" && currentQuestion && currentAnswer,
   );
   const canGoNext = Boolean(
-    session && (session.mode === "exam" || session.answers[session.questionIds[session.current]]),
+    session &&
+      (session.mode !== "practice" || session.answers[session.questionIds[session.current]]),
   );
 
   const goNext = useCallback(() => {
     if (!session) return;
     if (session.current >= session.questionIds.length - 1) {
-      if (session.mode === "exam" || session.answers[session.questionIds[session.current]]) {
+      if (session.mode !== "practice" || session.answers[session.questionIds[session.current]]) {
         finishSession(session);
       }
       return;
@@ -342,9 +359,17 @@ export default function ExamClient() {
     finishSession(session);
   };
 
+  const selectRealAnswer = useCallback((qid: number, key: OptionKey) => {
+    setSession((prev) =>
+      prev && !prev.finishedAt
+        ? { ...prev, answers: { ...prev.answers, [qid]: key } }
+        : prev,
+    );
+  }, []);
+
   // keyboard shortcuts during quiz
   useEffect(() => {
-    if (!inQuiz || !session) return;
+    if (!inQuiz || !session || session.mode === "real") return;
     const handler = (e: KeyboardEvent) => {
       const target = e.target as HTMLElement | null;
       if (target && ["INPUT", "TEXTAREA", "SELECT"].includes(target.tagName)) return;
@@ -397,57 +422,106 @@ export default function ExamClient() {
 
         <div className="setup-grid">
           <section className="card setup-card setup-sections">
-            <h2>Bölmələri seç</h2>
-            <p className="hint">Ən azı bir bölmə seçilməlidir.</p>
-            <div className="check-list">
-              {sections.map((s) => {
-                const on = selected.includes(s.name);
-                return (
-                  <button
-                    key={s.name}
-                    type="button"
-                    className={`check-item${on ? " is-on" : ""}`}
-                    onClick={() => toggleSection(s.name)}
-                    aria-pressed={on}
-                  >
-                    <span className="check-box" aria-hidden="true">
-                      ✓
-                    </span>
-                    <span className="check-item-body">
-                      <strong>{s.name}</strong>
+            {mode === "real" ? (
+              <>
+                <h2>Real imtahan qaydaları</h2>
+                <p className="hint">
+                  Real imtahan rejimi hazır test parametrləri ilə işləyir.
+                </p>
+                <div className="real-rules">
+                  <div className="real-rule">
+                    <span className="real-rule-num">{REAL_TEST_COUNT}</span>
+                    <div>
+                      <strong>Qarışıq test sualı</strong>
                       <small>
-                        № {s.firstId}–{s.lastId} · {s.count} sual
+                        Bütün {sections.length} bölmədən təsadüfi seçilir, cavablar sonda
+                        yoxlanılır.
                       </small>
-                    </span>
+                    </div>
+                  </div>
+                  <div className="real-rule is-pending">
+                    <span className="real-rule-num">{REAL_OPEN_COUNT}</span>
+                    <div>
+                      <strong>
+                        Açıq sual <span className="badge badge-warn">tezliklə</span>
+                      </strong>
+                      <small>
+                        Açıq suallar əlavə olunana qədər rejim yalnız {REAL_TEST_COUNT}{" "}
+                        test sualı ilə keçirilir.
+                      </small>
+                    </div>
+                  </div>
+                  <div className="real-rule">
+                    <span className="real-rule-num">∞</span>
+                    <div>
+                      <strong>İstənilən an yekunlaşdırma</strong>
+                      <small>
+                        Cavabsız suallar “boş” sayılır, nəticə və izahlar dərhal
+                        göstərilir.
+                      </small>
+                    </div>
+                  </div>
+                </div>
+              </>
+            ) : (
+              <>
+                <h2>Bölmələri seç</h2>
+                <p className="hint">Ən azı bir bölmə seçilməlidir.</p>
+                <div className="check-list">
+                  {sections.map((s) => {
+                    const on = selected.includes(s.name);
+                    return (
+                      <button
+                        key={s.name}
+                        type="button"
+                        className={`check-item${on ? " is-on" : ""}`}
+                        onClick={() => toggleSection(s.name)}
+                        aria-pressed={on}
+                      >
+                        <span className="check-box" aria-hidden="true">
+                          ✓
+                        </span>
+                        <span className="check-item-body">
+                          <strong>{s.name}</strong>
+                          <small>
+                            № {s.firstId}–{s.lastId} · {s.count} sual
+                          </small>
+                        </span>
+                      </button>
+                    );
+                  })}
+                </div>
+                <div className="browse-actions">
+                  <button
+                    type="button"
+                    className="btn btn-ghost btn-sm"
+                    onClick={() => setSelected(sections.map((s) => s.name))}
+                  >
+                    Hamısını seç
                   </button>
-                );
-              })}
-            </div>
-            <div className="browse-actions">
-              <button
-                type="button"
-                className="btn btn-ghost btn-sm"
-                onClick={() => setSelected(sections.map((s) => s.name))}
-              >
-                Hamısını seç
-              </button>
-              <button
-                type="button"
-                className="btn btn-ghost btn-sm"
-                onClick={() => setSelected([])}
-              >
-                Seçimi təmizlə
-              </button>
-            </div>
+                  <button
+                    type="button"
+                    className="btn btn-ghost btn-sm"
+                    onClick={() => setSelected([])}
+                  >
+                    Seçimi təmizlə
+                  </button>
+                </div>
+              </>
+            )}
           </section>
 
           <div className="setup-side">
             <section className="card setup-card setup-config">
-              <h2>Rejim və sual sayı</h2>
-              <p className="hint">Rejimi və sual sayını tənzimlə.</p>
+              <h2>{mode === "real" ? "Real imtahan" : "Rejim və sual sayı"}</h2>
+              <p className="hint">
+                {mode === "real"
+                  ? "Real imtahan rejimi hazır parametrlərlə işləyir."
+                  : "Rejimi və sual sayını tənzimlə."}
+              </p>
 
               <span className="field-label">Rejim</span>
-              <div className="segmented" role="group" aria-label="Rejim">
+              <div className="segmented segmented--3" role="group" aria-label="Rejim">
                 <button
                   type="button"
                   className={mode === "practice" ? "is-on" : ""}
@@ -462,13 +536,24 @@ export default function ExamClient() {
                 >
                   İmtahan
                 </button>
+                <button
+                  type="button"
+                  className={mode === "real" ? "is-on" : ""}
+                  onClick={() => setMode("real")}
+                >
+                  Real imtahan
+                </button>
               </div>
               <p className="hint" style={{ marginBottom: 0 }}>
                 {mode === "practice"
                   ? "Hər cavabdan sonra düzgün cavab və izah dərhal göstərilir."
-                  : "Cavabları sərbəst dəyişmək olar; izahlar yalnız nəticədə açılır."}
+                  : mode === "real"
+                    ? "60 qarışıq test sualı (5 açıq sual tezliklə). Cavablar sonda yoxlanılır."
+                    : "Cavabları sərbəst dəyişmək olar; izahlar yalnız nəticədə açılır."}
               </p>
 
+              {mode !== "real" ? (
+                <>
               <span className="field-label">Sual sayı</span>
               <div className="count-row">
                 {([10, 20, 50, "all", "custom"] as CountChoice[]).map((c) => (
@@ -566,30 +651,47 @@ export default function ExamClient() {
                 />
               </div>
 
-              <div className="setup-summary">
-                {useRange ? (
-                  <>
-                    Aralıq: <b>№ {rangeFromNum}–{rangeToNum}</b> ·{" "}
-                  </>
-                ) : null}
-                Seçilib: <b>{selected.length}</b> bölmə · mövcud <b>{availableCount}</b>{" "}
-                sual · veriləcək <b>{plannedCount}</b> sual
-              </div>
+                </>
+              ) : null}
+
+              {mode === "real" ? (
+                <div className="setup-summary">
+                  Real imtahan: <b>{REAL_TEST_COUNT}</b> qarışıq test sualı ·{" "}
+                  <b>{sections.length}</b> bölmə · açıq suallar:{" "}
+                  <b>{REAL_OPEN_COUNT} (tezliklə)</b>
+                </div>
+              ) : (
+                <div className="setup-summary">
+                  {useRange ? (
+                    <>
+                      Aralıq: <b>№ {rangeFromNum}–{rangeToNum}</b> ·{" "}
+                    </>
+                  ) : null}
+                  Seçilib: <b>{selected.length}</b> bölmə · mövcud <b>{availableCount}</b>{" "}
+                  sual · veriləcək <b>{plannedCount}</b> sual
+                </div>
+              )}
 
               <button
                 type="button"
                 className="btn btn-primary"
                 style={{ width: "100%", marginTop: 16 }}
                 disabled={
-                  selected.length === 0 ||
-                  availableCount === 0 ||
-                  !rangeValid ||
-                  plannedCount < 1 ||
-                  (countChoice === "custom" && !customValid)
+                  mode === "real"
+                    ? false
+                    : selected.length === 0 ||
+                      availableCount === 0 ||
+                      !rangeValid ||
+                      plannedCount < 1 ||
+                      (countChoice === "custom" && !customValid)
                 }
                 onClick={startExam}
               >
-                {mode === "practice" ? "Öyrənməyə başla →" : "İmtahana başla →"}
+                {mode === "practice"
+                  ? "Öyrənməyə başla →"
+                  : mode === "real"
+                    ? "Real imtahana başla →"
+                    : "İmtahana başla →"}
               </button>
             </section>
 
@@ -609,8 +711,8 @@ export default function ExamClient() {
                           {formatDate(h.date)} · {h.sections.join(", ")}
                         </div>
                       </div>
-                      <span className={`badge ${h.mode === "exam" ? "badge-brand" : ""}`}>
-                        {h.mode === "exam" ? "İmtahan" : "Öyrənmə"}
+                      <span className={`badge ${h.mode !== "practice" ? "badge-brand" : ""}`}>
+                        {h.mode === "practice" ? "Öyrənmə" : h.mode === "real" ? "Real imtahan" : "İmtahan"}
                       </span>
                     </div>
                   ))}
@@ -677,9 +779,7 @@ export default function ExamClient() {
           </div>
           <div style={{ minWidth: 0 }}>
             <div className="q-meta">
-              <span className="badge badge-brand">
-                {session.mode === "exam" ? "İmtahan rejimi" : "Öyrənmə rejimi"}
-              </span>
+              <span className="badge badge-brand">{modeTitle(session.mode)}</span>
               <span className="badge">Vaxt: {formatTime(seconds)}</span>
             </div>
             <h1 className="result-title">{title}</h1>
@@ -824,6 +924,95 @@ export default function ExamClient() {
             })}
           </div>
         )}
+      </div>
+    );
+  }
+
+  /* ---------------- REAL EXAM (bütün suallar alt-alta) ---------------- */
+  if (session.mode === "real") {
+    const total = session.questionIds.length;
+    const answeredCount = session.questionIds.filter((id) => session.answers[id]).length;
+    const elapsed = Math.max(0, Math.round((now - session.startedAt) / 1000));
+
+    return (
+      <div className="container page real-page">
+        <div className="quiz-top real-top">
+          <div className="quiz-top-left">
+            <span className="badge badge-brand">Real imtahan</span>
+            <span className="badge">
+              Cavablandırılıb: {answeredCount} / {total}
+            </span>
+            <span className="badge">Vaxt: {formatTime(elapsed)}</span>
+          </div>
+          <div className="quiz-top-left">
+            <button type="button" className="btn btn-ghost btn-sm" onClick={resetToSetup}>
+              Çıxış
+            </button>
+            <button type="button" className="btn btn-dark btn-sm" onClick={finishExamManually}>
+              İmtahanı yekunlaşdır
+            </button>
+          </div>
+        </div>
+
+        <div className="quiz-progress" aria-hidden="true">
+          <i style={{ width: `${total ? (answeredCount / total) * 100 : 0}%` }} />
+        </div>
+
+        <div className="real-intro">
+          <p className="muted">
+            Bütün suallar alt-alta verilib. Cavabları dəyişmək olar; imtahanı
+            yekunlaşdırdıqdan sonra nəticə və izahlar göstəriləcək.
+          </p>
+          <span className="badge">Bütün bölmələr</span>
+        </div>
+
+        <div className="real-list">
+          {session.questionIds.map((id, i) => {
+            const q = questionById.get(id);
+            if (!q) return null;
+            const chosen = session.answers[id];
+            return (
+              <article key={id} id={`real-q-${id}`} className="card real-q-card">
+                <div className="q-meta">
+                  <span className="real-index">
+                    {i + 1} / {total}
+                  </span>
+                  <span className="badge">Sual № {q.id}</span>
+                  <span className="badge badge-brand">{q.bolme}</span>
+                </div>
+                <QuestionStem q={q} />
+                <div className="options" role="group" aria-label={`Sual ${i + 1} variantları`}>
+                  {OPTION_KEYS.map((k) => (
+                    <button
+                      key={k}
+                      type="button"
+                      className={`option${chosen === k ? " is-selected" : ""}`}
+                      aria-pressed={chosen === k}
+                      onClick={() => selectRealAnswer(id, k)}
+                    >
+                      <span className="option-key">{k}</span>
+                      <span className="option-text">{q.variantlar[k]}</span>
+                    </button>
+                  ))}
+                </div>
+              </article>
+            );
+          })}
+        </div>
+
+        <div className="card real-end">
+          <div>
+            <strong>
+              Cavablandırılıb: {answeredCount} / {total}
+            </strong>
+            <p className="muted">
+              İstənilən an yekunlaşdıra bilərsən. Cavabsız suallar “boş” sayılacaq.
+            </p>
+          </div>
+          <button type="button" className="btn btn-primary btn-lg" onClick={finishExamManually}>
+            İmtahanı yekunlaşdır →
+          </button>
+        </div>
       </div>
     );
   }

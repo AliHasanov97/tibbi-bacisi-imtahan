@@ -31,9 +31,10 @@ Layihə **SQL verilənlər bazası olmadan** işləyir — bütün məlumat stat
 - **Sual sayı** — hazır variantlar (10 / 20 / 50 / hamısı) və **“Özün seç”** ilə istənilən say (1–mövcud sual sayı).
 - **Sual aralığı** — “Sual aralığını özün seç” açarı ilə № başlanğıc və № son daxil edərək yalnız həmin aralıqdakı sualları götürmək (məs. 100–250). Səhv aralıqda canlı xəta mesajı göstərilir.
 - **Qarışdırma** — sualları təsadüfi sıraya salmaq və ya kitab sırası ilə saxlamaq.
-- **İki rejim:**
+- **Üç rejim:**
   - **Öyrənmə** — variant seçilən kimi düzgün/səhv cavab və izah dərhal göstərilir.
-  - **İmtahan** — cavabları sərbəst dəyişmək olar; düzgün cavablar və izahlar yalnız nəticədə açılır.
+  - **İmtahan** — suallar bir-bir göstərilir, cavabları sərbəst dəyişmək olar; düzgün cavablar və izahlar yalnız nəticədə açılır.
+  - **Real imtahan** (aşağıya bax) — 60 qarışıq test sualı alt-alta.
 - **İstənilən an yekunlaşdırma** — həm yuxarıda, həm də sual palitrasında “Sınağı yekunlaşdır / İmtahanı yekunlaşdır” düyməsi həmişə aktivdir; təsdiq pəncərəsi yoxdur, cavabsız suallar “boş” sayılır.
 - **Sual palitrası** — cavablandırılmış, cari və boş sualları görmək və istənilən suala keçmək.
 - **Taymer və irəliləyiş zolağı.**
@@ -41,6 +42,15 @@ Layihə **SQL verilənlər bazası olmadan** işləyir — bütün məlumat stat
 - **Nəticə tarixçəsi** — son 10 cəhd (faiz, düzgün sayı, vaxt, bölmələr) cihazda saxlanılır.
 - **Nəticə ekranı** — faiz halqası, düzgün/səhv/boş statistikası, “Səhv və boş / Hamısı / Doğru” filtrləri ilə sualların izahlı təhlili.
 - **Nəticəni PDF kimi yükləmə** — bax: [PDF ixracı](#pdf-ixracı).
+
+### Real imtahan rejimi (`/exam?rejim=real`)
+
+- **60 qarışıq test sualı** — bütün 7 bölmədən təsadüfi seçilir.
+- **Suallar alt-alta** — bütün suallar bir səhifədə, kağız imtahanı kimi ardıcıl göstərilir; cavabları sərbəst dəyişmək olar.
+- **5 açıq sual** — tezliklə əlavə olunacaq; hələlik rejim yalnız 60 test sualı ilə işləyir.
+- **Taymer, cavablandırılan sualların sayı** və istənilən an “İmtahanı yekunlaşdır” imkanı.
+- Yekunlaşdırdıqdan sonra adi nəticə ekranı: faiz, düzgün/səhv/boş statistikası, izahlı təhlil və PDF yükləmə.
+- Ana səhifədəki **“Real imtahana başla →”** düyməsi və ya `/exam` səhifəsindəki rejim seçimi ilə açılır.
 
 ### Sual bankı (`/browse`)
 
@@ -70,6 +80,10 @@ Layihə **SQL verilənlər bazası olmadan** işləyir — bütün məlumat stat
 |---|---|
 | ![Sual bankı](docs/screenshots/browse.png) | ![Mobil](docs/screenshots/mobile-home.png) |
 
+| Real imtahan (60 sual alt-alta) | Real imtahan — mobil |
+|---|---|
+| ![Real imtahan](docs/screenshots/real-exam.png) | ![Real imtahan mobil](docs/screenshots/mobile-real-exam.png) |
+
 ## Texnologiyalar
 
 | Təbəqə | İstifadə olunan |
@@ -87,6 +101,8 @@ Layihə **SQL verilənlər bazası olmadan** işləyir — bütün məlumat stat
 ```text
 Imtahan/
 ├── README.md                  # Bu fayl
+├── Dockerfile                 # Çoxmərhələli production Docker image (repo kökü)
+├── .dockerignore
 ├── docker-compose.yml         # Docker Compose konfiqurasiyası
 ├── questions.json             # Birləşdirilmiş 1001 sual (əsas məlumat faylı)
 ├── netice.md                  # Transkripsiya hesabatı, qeydlər və açarla tutuşdurma
@@ -97,8 +113,6 @@ Imtahan/
 │   └── sehide-001.md …        # Səhifə üzrə xam mətn (123 fayl)
 ├── docs/screenshots/          # README üçün ekran görüntüləri
 └── web/                       # Next.js tətbiqi
-    ├── Dockerfile             # Çoxmərhələli production Docker image
-    ├── .dockerignore
     ├── package.json
     ├── next.config.ts         # output: "standalone"
     ├── scripts/sync-data.mjs  # ../questions.json → src/data/questions.json
@@ -146,13 +160,15 @@ npm start
 
 ## Docker ilə işə salma
 
-Layihədə çoxmərhələli (`deps → builder → runner`) **Dockerfile** var. Runtime mərhələsi yalnız Next.js `standalone` çıxışını və statik faylları ehtiva edir, konteyner **qeyri-root `nextjs` istifadəçisi** ilə işləyir.
+Layihənin kök qovluğunda çoxmərhələli (`deps → builder → runner`) **`Dockerfile`** var (Docker build konteksti — repo kökü `.`). Runtime mərhələsi yalnız Next.js `standalone` çıxışını və statik faylları ehtiva edir, konteyner **qeyri-root `nextjs` istifadəçisi** ilə işləyir.
+
+> **Dokploy / PaaS:** standart ayarlarla (Build Type: Dockerfile, Docker File: `Dockerfile`, Docker Context Path: `.`) birbaşa işləyir — Dockerfile repo kökündə yerləşir.
 
 ### Docker CLI
 
 ```bash
-# 1. Image qur
-docker build -t tibbi-bacisi-imtahan:latest ./web
+# 1. Image qur (repo kökündən)
+docker build -t tibbi-bacisi-imtahan:latest .
 
 # 2. Konteyneri işə sal
 docker run -d --name imtahan -p 3000:3000 --restart unless-stopped tibbi-bacisi-imtahan:latest
@@ -182,9 +198,11 @@ docker compose down              # dayandır
 
 | Mərhələ | Nə edir |
 |---|---|
-| `deps` | `package.json` və `package-lock.json` əsasında `npm ci` |
-| `builder` | Mənbəni kopyalayır, `npm run build` ilə `standalone` çıxışı yaradır |
+| `deps` | `web/package.json` və `web/package-lock.json` əsasında `npm ci` |
+| `builder` | `web/` mənbəyini və kök `questions.json` faylını kopyalayır, `npm run build` ilə `standalone` çıxışı yaradır |
 | `runner` | Yalnız `public`, `.next/standalone` və `.next/static` kopyalanır; `node server.js` işlədilir |
+
+Kök `.dockerignore` faylı `web/node_modules`, `web/.next`, `docs`, `data`, `xam` kimi lazımsız qovluqların build kontekstinə düşməsinin qarşısını alır.
 
 > Build zamanı `next/font/google` Montserrat şriftini endirir — Docker build mühitində internet çıxışı olmalıdır.
 

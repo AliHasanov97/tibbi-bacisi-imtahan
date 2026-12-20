@@ -396,7 +396,8 @@ export function createExamResultPdf(input: ExamPdfInput): jsPDF {
   doc.text("ÜMUMİ NƏTİCƏ", PAGE_W - M, 116, { align: "right" });
 
   // meta row
-  const modeText = mode === "exam" ? "İmtahan rejimi" : "Öyrənmə rejimi";
+  const modeText =
+    mode === "real" ? "Real imtahan rejimi" : mode === "exam" ? "İmtahan rejimi" : "Öyrənmə rejimi";
   const metaText = fitText(
     doc,
     `${dateText}  ·  ${modeText}  ·  ${total} sual  ·  Vaxt ${formatDuration(seconds)}`,

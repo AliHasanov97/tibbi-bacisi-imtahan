@@ -33,7 +33,7 @@ export interface SectionInfo {
   accent: string;
 }
 
-export type ExamMode = "practice" | "exam";
+export type ExamMode = "practice" | "exam" | "real";
 
 export interface ExamSession {
   mode: ExamMode;

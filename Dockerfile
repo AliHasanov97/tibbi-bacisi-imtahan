@@ -2,8 +2,7 @@
 FROM node:22-alpine AS deps
 WORKDIR /app
 
-# package-lock.json əsasında təmiz quraşdırma
-COPY package.json package-lock.json ./
+COPY web/package.json web/package-lock.json ./
 RUN npm ci
 
 # ---------- 2. Build ----------
@@ -13,10 +12,10 @@ WORKDIR /app
 ENV NEXT_TELEMETRY_DISABLED=1
 
 COPY --from=deps /app/node_modules ./node_modules
-COPY . .
+COPY web/ ./
+# Kök questions.json (əsas məlumat mənbəyi) build zamanı sinxronlaşdırılır
+COPY questions.json ./questions.json
 
-# next/font Montserrat şriftini build zamanı endirir;
-# standalone çıxış .next/standalone/server.js yaradır
 RUN npm run build
 
 # ---------- 3. Runtime ----------
@@ -31,7 +30,6 @@ ENV HOSTNAME=0.0.0.0
 RUN addgroup --system --gid 1001 nodejs \
   && adduser --system --uid 1001 nextjs
 
-# Statik fayllar və standalone server
 COPY --from=builder /app/public ./public
 COPY --from=builder --chown=nextjs:nodejs /app/.next/standalone ./
 COPY --from=builder --chown=nextjs:nodejs /app/.next/static ./.next/static

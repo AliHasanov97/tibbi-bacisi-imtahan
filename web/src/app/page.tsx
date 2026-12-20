@@ -61,14 +61,14 @@ export default function HomePage() {
               təhlil et və ya sual bankında istədiyini tez tap.
             </p>
             <div className="hero-features">
+              <span className="hero-feature">Real imtahan: 60 test sualı</span>
               <span className="hero-feature">Öyrənmə rejimi</span>
-              <span className="hero-feature">İmtahan rejimi</span>
               <span className="hero-feature">Sual aralığı seçimi</span>
               <span className="hero-feature">İzahlı təhlil</span>
             </div>
             <div className="hero-cta">
-              <Link href="/exam" className="btn btn-white btn-lg">
-                İmtahana başla →
+              <Link href="/exam?rejim=real" className="btn btn-white btn-lg">
+                Real imtahana başla →
               </Link>
               <Link href="/browse" className="btn btn-outline-light btn-lg">
                 Sual bankına bax
@@ -224,33 +224,34 @@ export default function HomePage() {
         <section className="promo-band">
           <div className="promo-inner">
             <div>
-              <span className="promo-kicker">Qarışıq imtahan</span>
-              <h2>Bütün bölmələri əhatə edən sınaq imtahanı</h2>
+              <span className="promo-kicker">Real imtahan rejimi</span>
+              <h2>60 qarışıq test sualı ilə real imtahan sınağı</h2>
               <p>
-                Təsadüfi seçilmiş suallarla özünü real imtahan şəraitində sınaqdan
-                keçir. Vaxtı izlə, cavabları sonda yoxla və hər səhvin izahını oxu.
+                Bütün bölmələrdən təsadüfi 60 test sualı alt-alta verilir. Cavabları
+                sərbəst dəyişmək olar, imtahanı istənilən an yekunlaşdırıb nəticəni və
+                izahları görə bilərsən. 5 açıq sual tezliklə əlavə olunacaq.
               </p>
               <div className="promo-actions">
-                <Link href="/exam?bolme=all" className="btn btn-primary btn-lg">
-                  Qarışıq imtahana başla →
+                <Link href="/exam?rejim=real" className="btn btn-primary btn-lg">
+                  Real imtahana başla →
                 </Link>
                 <Link href="/exam" className="btn btn-outline-light btn-lg">
-                  İmtahan qur
+                  Digər imtahan növləri
                 </Link>
               </div>
             </div>
             <div className="promo-stats" aria-hidden="true">
               <div className="promo-stat">
-                <strong>2</strong>
-                <span>rejim: öyrənmə və imtahan</span>
+                <strong>60</strong>
+                <span>qarışıq test sualı</span>
               </div>
               <div className="promo-stat">
-                <strong>1001</strong>
-                <span>sual bankı</span>
+                <strong>5</strong>
+                <span>açıq sual (tezliklə)</span>
               </div>
               <div className="promo-stat">
                 <strong>7</strong>
-                <span>tematik bölmə</span>
+                <span>bütün bölmələr</span>
               </div>
             </div>
           </div>
